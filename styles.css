@@ -43,7 +43,7 @@
 
   /* Layout */
   --container-max: 1200px;
-  --header-height: 98px;
+  --header-height: 74px;
 }
 
 /* Reset & Base */
@@ -242,7 +242,7 @@ button {
 }
 
 .brand-logo {
-  width: 62px;
+  width: 50px;
   height: auto;
 }
 
@@ -268,23 +268,19 @@ button {
 .header-right {
   flex: 1;
   display: flex;
-  flex-direction: column;
-  align-items: flex-end;
-}
-
-.header-top-row {
-  width: 100%;
-  display: flex;
+  flex-direction: row;
+  align-items: center;
   justify-content: flex-end;
-  padding-bottom: 6px;
-  margin-bottom: 4px;
-  border-bottom: 1px solid var(--border-subtle);
+  gap: 14px;
 }
 
 .header-socials {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
+  padding-left: 14px;
+  border-left: 1px solid var(--border-subtle);
+  flex-shrink: 0;
 }
 
 .header-social-link {
@@ -311,9 +307,9 @@ button {
 .nav-list {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-end;
-  gap: 4px;
+  gap: 2px;
   list-style: none;
   margin: 0;
   padding: 0;
@@ -324,9 +320,10 @@ button {
   display: inline-flex;
   align-items: center;
   min-height: 40px;
-  padding: 0 11px;
-  font-size: 0.9rem;
+  padding: 0 9px;
+  font-size: 0.875rem;
   font-weight: 600;
+  white-space: nowrap;
   color: var(--teal-700);
   transition: color var(--dur-fast) ease;
 }
@@ -334,8 +331,8 @@ button {
 .nav-link::after {
   content: '';
   position: absolute;
-  left: 11px;
-  right: 11px;
+  left: 9px;
+  right: 9px;
   bottom: 4px;
   height: 2.5px;
   border-radius: 2px;
@@ -1395,19 +1392,16 @@ button {
 /* ==========================================================================
    Responsive Breakpoints (Tablet <= 1024px, Mobile <= 768px)
    ========================================================================== */
-@media (max-width: 1024px) {
-  :root {
-    --header-height: 76px;
-  }
+@media (max-width: 1140px) {
   .header-right {
     display: none;
-  }
-  .brand-logo {
-    width: 50px;
   }
   .menu-toggle {
     display: inline-flex;
   }
+}
+
+@media (max-width: 1024px) {
   .hero-strip-grid {
     grid-template-columns: repeat(2, 1fr);
   }
