@@ -1,0 +1,600 @@
+/* ==========================================================================
+   Pondok Pesantren Modern Al Husniyyah — Elementor + WPCode Additional CSS
+   Pasang di: WPCode -> Add Snippet -> CSS Snippet -> Site Wide Header
+   Aman untuk Elementor Free & Pro (tanpa wildcard font yang merusak eicon)
+   ========================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --ah-teal-900: #102A2C;
+  --ah-teal-800: #164247;
+  --ah-teal-700: #236167;
+  --ah-emerald-600: #2E8B6E;
+  --ah-gold-500: #F5C43D;
+  --ah-gold-600: #DDA91F;
+  --ah-surface-white: #FFFFFF;
+  --ah-surface-mint: #F4F8F7;
+  --ah-border-subtle: #DCE7E5;
+  --ah-text-muted: #4A6062;
+  --ah-ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
+}
+
+/* Explicit typography scoping (menghindari wildcard * agar eicon Elementor aman) */
+.ah-site-header h1, .ah-site-header h2, .ah-site-header h3, .ah-site-header p, .ah-site-header a, .ah-site-header button,
+.ah-hero h1, .ah-hero h2, .ah-hero h3, .ah-hero p, .ah-hero a, .ah-hero button,
+.ah-section h1, .ah-section h2, .ah-section h3, .ah-section p, .ah-section a, .ah-section li, .ah-section button,
+.ah-section-teal h1, .ah-section-teal h2, .ah-section-teal h3, .ah-section-teal p, .ah-section-teal a, .ah-section-teal button,
+.ah-cta-banner h1, .ah-cta-banner h2, .ah-cta-banner p, .ah-cta-banner a, .ah-cta-banner button,
+.ah-site-footer p, .ah-site-footer a, .ah-site-footer li {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* Button Vertical Alignment & Hover Polish */
+.ah-btn-gold .elementor-button,
+.ah-btn-teal .elementor-button,
+.ah-btn-glass .elementor-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  line-height: 1 !important;
+  transition: transform 180ms var(--ah-ease-expo), background-color 180ms ease, box-shadow 180ms ease, border-color 180ms ease !important;
+}
+
+.ah-btn-gold .elementor-button {
+  box-shadow: 0 2px 10px rgba(245, 196, 61, 0.25);
+}
+
+.ah-btn-gold .elementor-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(245, 196, 61, 0.34);
+}
+
+.ah-btn-teal .elementor-button {
+  box-shadow: 0 2px 10px rgba(35, 97, 103, 0.22);
+}
+
+.ah-btn-teal .elementor-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(22, 66, 71, 0.3);
+}
+
+.ah-btn-glass .elementor-button {
+  border: 1px solid rgba(255, 255, 255, 0.34) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.ah-btn-glass .elementor-button:hover {
+  border-color: rgba(255, 255, 255, 0.6) !important;
+  transform: translateY(-2px);
+}
+
+.ah-btn-gold .elementor-button:hover .elementor-button-icon,
+.ah-btn-teal .elementor-button:hover .elementor-button-icon {
+  transform: translateX(4px);
+  transition: transform 180ms var(--ah-ease-expo);
+}
+
+/* ==========================================================================
+   1. STICKY HEADER 1 BARIS (LOGO + 8 MENU + 4 SOSMED)
+   ========================================================================== */
+.ah-site-header {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999;
+  min-height: 74px;
+  background-color: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--ah-border-subtle);
+  transition: box-shadow 300ms ease;
+}
+
+.elementor-editor-active .ah-site-header {
+  position: relative !important;
+}
+
+.ah-site-header.is-scrolled {
+  box-shadow: 0 6px 24px rgba(16, 42, 44, 0.08);
+}
+
+.ah-nav-link .elementor-button {
+  position: relative;
+  white-space: nowrap;
+  font-weight: 600 !important;
+  letter-spacing: -0.005em;
+}
+
+.ah-nav-link .elementor-button::after {
+  content: '';
+  position: absolute;
+  left: 9px;
+  right: 9px;
+  bottom: 2px;
+  height: 2.5px;
+  border-radius: 2px;
+  background-color: var(--ah-gold-500);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 300ms var(--ah-ease-expo);
+}
+
+.ah-nav-link.is-active .elementor-button,
+.ah-nav-link .elementor-button:hover {
+  color: var(--ah-teal-900) !important;
+}
+
+.ah-nav-link.is-active .elementor-button::after,
+.ah-nav-link .elementor-button:hover::after {
+  transform: scaleX(1);
+}
+
+.ah-header-socials {
+  padding-left: 14px;
+  border-left: 1px solid var(--ah-border-subtle);
+  flex-shrink: 0;
+}
+
+.ah-header-socials .elementor-social-icon {
+  transition: transform 180ms ease, color 180ms ease, background-color 180ms ease;
+}
+
+.ah-header-socials .elementor-social-icon:hover {
+  background-color: var(--ah-surface-mint) !important;
+  transform: translateY(-1px);
+}
+
+.ah-menu-toggle {
+  display: none !important;
+}
+
+.ah-menu-toggle .elementor-button {
+  border: 1px solid var(--ah-border-subtle) !important;
+}
+
+/* ==========================================================================
+   2. HERO SECTION (SLIDESHOW KEN BURNS + CINEMATIC SCRIM + TRUST STRIP)
+   ========================================================================== */
+.ah-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(95deg, rgba(16, 42, 44, 0.90) 0%, rgba(22, 66, 71, 0.74) 48%, rgba(16, 42, 44, 0.32) 100%),
+    linear-gradient(180deg, rgba(16, 42, 44, 0.45) 0%, rgba(16, 42, 44, 0.05) 35%, rgba(16, 42, 44, 0.65) 100%);
+}
+
+.ah-hero-content,
+.ah-hero-strip {
+  position: relative;
+  z-index: 3;
+}
+
+.ah-hero-slides-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.ah-hero-slide {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  opacity: 0;
+  transform: scale(1.04);
+  transition: opacity 1200ms ease, transform 7500ms linear;
+}
+
+.ah-hero-slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.ah-hero-eyebrow .elementor-heading-title {
+  letter-spacing: 0.1em;
+}
+
+.ah-hero-title .elementor-heading-title {
+  letter-spacing: -0.03em;
+}
+
+.ah-hero-dots {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 32px;
+}
+
+.ah-hero-dot {
+  width: 28px;
+  height: 4px;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.34);
+  cursor: pointer;
+  transition: width 320ms var(--ah-ease-expo), background-color 320ms ease;
+}
+
+.ah-hero-dot.is-active {
+  width: 48px;
+  background-color: var(--ah-gold-500);
+}
+
+.ah-hero-strip {
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ah-strip-item {
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ah-strip-item:last-child {
+  border-right: 0;
+}
+
+.ah-strip-label .elementor-heading-title {
+  letter-spacing: 0.08em;
+}
+
+/* ==========================================================================
+   3. ARCHITECTURAL 3x3 DIVIDED GRID (KEUNGGULAN)
+   ========================================================================== */
+.ah-eyebrow .elementor-heading-title {
+  letter-spacing: 0.1em;
+}
+
+.ah-pillars-grid {
+  border-top: 1px solid var(--ah-border-subtle);
+  border-left: 1px solid var(--ah-border-subtle);
+}
+
+.ah-pillar-item {
+  position: relative;
+  border-right: 1px solid var(--ah-border-subtle);
+  border-bottom: 1px solid var(--ah-border-subtle);
+  transition: background-color 320ms var(--ah-ease-expo);
+}
+
+.ah-pillar-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-teal-700);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms var(--ah-ease-expo);
+}
+
+.ah-pillar-item:hover {
+  background-color: var(--ah-surface-mint) !important;
+}
+
+.ah-pillar-item:hover::before {
+  transform: scaleX(1);
+}
+
+.ah-pillar-icon .elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  background-color: var(--ah-surface-mint);
+  border: 1px solid var(--ah-border-subtle);
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.ah-pillar-item:hover .ah-pillar-icon .elementor-icon {
+  background-color: var(--ah-teal-700);
+  border-color: var(--ah-teal-700);
+  color: #FFFFFF !important;
+}
+
+.ah-pillar-item:hover .ah-pillar-icon .elementor-icon i,
+.ah-pillar-item:hover .ah-pillar-icon .elementor-icon svg {
+  color: #FFFFFF !important;
+  fill: #FFFFFF !important;
+}
+
+/* ==========================================================================
+   4. SECTION YAYASAN (RUB EL HIZB PATTERN + 4 ELEVATED UNIT CARDS)
+   ========================================================================== */
+.ah-section-teal {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-section-teal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.ah-section-teal > * {
+  position: relative;
+  z-index: 2;
+}
+
+.ah-unit-card {
+  box-shadow: 0 4px 16px rgba(16, 42, 44, 0.08), 0 12px 32px rgba(16, 42, 44, 0.06);
+  transition: transform 320ms var(--ah-ease-expo), box-shadow 320ms ease;
+}
+
+.ah-unit-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(16, 42, 44, 0.18);
+}
+
+.ah-unit-tag .elementor-heading-title {
+  display: inline-block;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background-color: var(--ah-surface-mint);
+}
+
+/* ==========================================================================
+   5. EKOSISTEM TERPADU
+   ========================================================================== */
+.ah-media-primary img,
+.ah-media-secondary img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--ah-border-subtle);
+  box-shadow: 0 6px 24px rgba(16, 42, 44, 0.08);
+  transition: transform 600ms var(--ah-ease-expo);
+}
+
+.ah-media-primary:hover img,
+.ah-media-secondary:hover img {
+  transform: scale(1.03);
+}
+
+.ah-media-secondary {
+  align-self: flex-end;
+}
+
+.ah-media-secondary img {
+  border-top: 4px solid var(--ah-gold-500);
+}
+
+.ah-eco-links {
+  border-top: 1px solid var(--ah-border-subtle);
+  margin-top: 12px;
+}
+
+.ah-eco-link-row {
+  border-bottom: 1px solid var(--ah-border-subtle);
+  transition: background-color 180ms ease, padding-inline 220ms var(--ah-ease-expo);
+}
+
+.ah-eco-link-row:hover {
+  background-color: var(--ah-surface-mint);
+  padding-inline: 16px !important;
+}
+
+.ah-eco-arrow-btn .elementor-button {
+  width: 40px;
+  height: 40px;
+  min-height: 40px;
+  border-radius: 50% !important;
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   6. GALERI 4x2 (HOVER ZOOM + CAPTION OVERLAY)
+   ========================================================================== */
+.ah-gallery-card .elementor-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--ah-border-subtle);
+}
+
+.ah-gallery-card img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 550ms var(--ah-ease-expo);
+}
+
+.ah-gallery-card:hover img {
+  transform: scale(1.06);
+}
+
+.ah-gallery-card .widget-image-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  margin: 0 !important;
+  padding: 26px 14px 12px !important;
+  font-size: 0.85rem !important;
+  font-weight: 600;
+  color: #FFFFFF !important;
+  text-align: left !important;
+  background: linear-gradient(180deg, rgba(16, 42, 44, 0) 0%, rgba(16, 42, 44, 0.86) 100%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   7. INVESTASI & CTA BANNER & FOOTER
+   ========================================================================== */
+.ah-invest-frame .elementor-image {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle);
+  box-shadow: 0 8px 28px rgba(16, 42, 44, 0.1);
+}
+
+.ah-invest-frame .elementor-image::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 5px;
+  background: linear-gradient(90deg, var(--ah-teal-700) 0%, var(--ah-emerald-600) 55%, var(--ah-gold-500) 100%);
+}
+
+.ah-cta-banner {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-cta-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(16, 42, 44, 0.92) 0%, rgba(35, 97, 103, 0.88) 100%);
+}
+
+.ah-cta-banner > * {
+  position: relative;
+  z-index: 2;
+}
+
+.ah-footer-heading .elementor-heading-title {
+  letter-spacing: 0.1em;
+}
+
+.ah-footer-links ul {
+  list-style: none !important;
+  padding-left: 0 !important;
+  margin: 0 !important;
+}
+
+.ah-footer-links a {
+  color: rgba(255, 255, 255, 0.78);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.ah-footer-links a:hover {
+  color: #FFFFFF;
+}
+
+.ah-footer-socials .elementor-social-icon {
+  border-radius: 50% !important;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.ah-footer-socials .elementor-social-icon:hover {
+  background-color: var(--ah-gold-500) !important;
+  border-color: var(--ah-gold-500);
+}
+
+.ah-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.ah-back-to-top a {
+  color: var(--ah-gold-500) !important;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* ==========================================================================
+   8. SCROLL REVEAL MOTION (NEXT.JS / FRAMER MOTION FEEL)
+   ========================================================================== */
+.ah-reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 700ms var(--ah-ease-expo), transform 700ms var(--ah-ease-expo);
+}
+
+.ah-reveal.is-visible,
+.elementor-editor-active .ah-reveal {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ah-delay-1 { transition-delay: 80ms; }
+.ah-delay-2 { transition-delay: 160ms; }
+.ah-delay-3 { transition-delay: 240ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ah-reveal { opacity: 1; transform: none; transition: none; }
+  .ah-hero-slide { transition: opacity 300ms ease; transform: none; }
+}
+
+/* ==========================================================================
+   9. RESPONSIVE (TABLET <= 1140px & MOBILE <= 767px)
+   ========================================================================== */
+@media (max-width: 1140px) {
+  .ah-header-right {
+    display: none !important;
+    position: fixed;
+    top: 74px;
+    left: 0;
+    right: 0;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    background-color: #FFFFFF !important;
+    padding: 18px 24px 24px !important;
+    border-bottom: 1px solid var(--ah-border-subtle);
+    box-shadow: 0 16px 40px rgba(16, 42, 44, 0.14);
+  }
+  .ah-header-right.is-open {
+    display: flex !important;
+  }
+  .ah-nav-list {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    width: 100%;
+  }
+  .ah-header-socials {
+    border-left: 0;
+    padding-left: 0;
+    padding-top: 12px;
+    margin-top: 8px;
+    border-top: 1px solid var(--ah-border-subtle);
+    width: 100%;
+  }
+  .ah-menu-toggle {
+    display: inline-flex !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .ah-strip-item {
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+  .ah-strip-item:last-child {
+    border-bottom: 0;
+  }
+  .ah-media-secondary {
+    width: 100% !important;
+  }
+}
