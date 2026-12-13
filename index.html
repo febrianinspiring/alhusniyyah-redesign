@@ -17,7 +17,7 @@
 <body>
   <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
 
-  <!-- ================= HEADER / NAVBAR ================= -->
+  <!-- ================= HEADER / NAVBAR (POLA 2 BARIS: SOSMED + 8 MENU) ================= -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#beranda" class="brand" aria-label="Beranda Pondok Pesantren Modern Al Husniyyah">
@@ -25,60 +25,83 @@
           src="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp"
           alt="Logo Pondok Pesantren Al Husniyyah"
           class="brand-logo"
-          width="46"
-          height="48"
+          width="62"
+          height="65"
         />
-        <div class="brand-text">
-          <span class="brand-name">AL HUSNIYYAH</span>
-          <span class="brand-sub">Pondok Pesantren Modern</span>
-        </div>
       </a>
 
-      <nav class="primary-nav" aria-label="Navigasi utama">
-        <ul class="nav-list">
-          <li><a href="#beranda" class="nav-link is-active">Beranda</a></li>
-          <li><a href="#yayasan" class="nav-link">Tentang Ponpes</a></li>
-          <li><a href="#ekosistem" class="nav-link">Program</a></li>
-          <li><a href="#galeri" class="nav-link">Fasilitas &amp; Galeri</a></li>
-          <li><a href="#investasi" class="nav-link">Biaya &amp; Beasiswa</a></li>
-          <li><a href="#kontak" class="nav-link">Kontak</a></li>
-        </ul>
-      </nav>
+      <div class="header-right">
+        <div class="header-top-row">
+          <div class="header-socials" aria-label="Media sosial Al Husniyyah">
+            <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram PPM Al Husniyyah">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="TikTok PPM Al Husniyyah">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook Al Husniyyah">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="YouTube PPM Al Husniyyah">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+            </a>
+          </div>
+        </div>
 
-      <div class="header-actions">
-        <a href="#pendaftaran" class="btn btn-gold btn-sm">
-          <span>Info Pendaftaran</span>
-          <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-        </a>
-        <button
-          class="menu-toggle"
-          id="menuToggle"
-          type="button"
-          aria-label="Buka menu navigasi"
-          aria-expanded="false"
-          aria-controls="mobileDrawer"
-        >
-          <span class="menu-bar"></span>
-          <span class="menu-bar"></span>
-          <span class="menu-bar"></span>
-        </button>
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="#beranda" class="nav-link is-active">Beranda</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Tentang Ponpes</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Program</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Fasilitas</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Pusat Informasi</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Prestasi</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Biaya dan Pendaftaran</a></li>
+            <li><a href="#" class="nav-link" data-placeholder-link>Kontak</a></li>
+          </ul>
+        </nav>
       </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
     </div>
 
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer" id="mobileDrawer" hidden>
       <div class="container mobile-drawer-inner">
         <ul class="mobile-nav-list">
-          <li><a href="#beranda" class="mobile-nav-link">Beranda</a></li>
-          <li><a href="#keunggulan" class="mobile-nav-link">Keunggulan</a></li>
-          <li><a href="#yayasan" class="mobile-nav-link">Tentang Ponpes</a></li>
-          <li><a href="#ekosistem" class="mobile-nav-link">Program &amp; Ekosistem</a></li>
-          <li><a href="#galeri" class="mobile-nav-link">Galeri Kegiatan</a></li>
-          <li><a href="#investasi" class="mobile-nav-link">Biaya &amp; Beasiswa</a></li>
-          <li><a href="#kontak" class="mobile-nav-link">Kontak</a></li>
+          <li><a href="#beranda" class="mobile-nav-link is-active">Beranda</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Tentang Ponpes</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Program</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Fasilitas</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Pusat Informasi</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Prestasi</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Biaya dan Pendaftaran</a></li>
+          <li><a href="#" class="mobile-nav-link" data-placeholder-link>Kontak</a></li>
         </ul>
-        <div class="mobile-drawer-cta">
-          <a href="#pendaftaran" class="btn btn-gold btn-full">Lihat Info Pendaftaran</a>
+        <div class="mobile-drawer-socials" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
         </div>
       </div>
     </div>

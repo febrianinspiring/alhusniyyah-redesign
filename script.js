@@ -12,33 +12,22 @@ document.addEventListener('DOMContentLoaded', () => {
   initFooterYear();
 });
 
-/* 1. Sticky Glass Header & Active Section Scroll-Spy */
+/* 1. Sticky Header Shadow & Placeholder Nav Links */
 function initStickyHeader() {
   const header = document.getElementById('siteHeader');
-  const navLinks = Array.from(document.querySelectorAll('.primary-nav .nav-link'));
-  const sections = navLinks
-    .map((link) => {
-      const id = link.getAttribute('href')?.replace('#', '');
-      return id ? { id, el: document.getElementById(id), link } : null;
-    })
-    .filter((item) => item && item.el);
 
   const onScroll = () => {
     if (header) {
-      header.classList.toggle('is-scrolled', window.scrollY > 36);
+      header.classList.toggle('is-scrolled', window.scrollY > 24);
     }
-    const scrollPos = window.scrollY + 140;
-    let active = sections[0];
-    for (const sec of sections) {
-      if (sec.el.offsetTop <= scrollPos) {
-        active = sec;
-      }
-    }
-    navLinks.forEach((l) => l.classList.remove('is-active'));
-    if (active) active.link.classList.add('is-active');
   };
   onScroll();
   window.addEventListener('scroll', onScroll, { passive: true });
+
+  // Sementara halaman lain belum dibuat, klik pada 7 link halaman lain tidak memicu lompatan
+  document.querySelectorAll('[data-placeholder-link]').forEach((link) => {
+    link.addEventListener('click', (e) => e.preventDefault());
+  });
 }
 
 /* 2. Mobile Navigation Drawer */
