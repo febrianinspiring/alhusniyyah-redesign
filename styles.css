@@ -1497,7 +1497,7 @@ button {
    ========================================================================== */
 .ah-subhero {
   position: relative;
-  min-height: 540px;
+  min-height: 680px;
   padding-top: var(--header-height);
   display: flex;
   flex-direction: column;
