@@ -876,3 +876,7 @@
     transform: none !important;
   }
 }
+
+/* Unified Subpage Consistency Overrides */
+.info-section-eyebrow { font-family: var(--font-display-accent); font-size: 0.76rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--emerald-600); margin: 0 0 10px; }
+.info-section-title { font-family: var(--font-sans); font-size: clamp(1.75rem, 3vw, 2.4rem); font-weight: 700; line-height: 1.18; letter-spacing: -0.025em; color: var(--teal-900); margin: 0; }
