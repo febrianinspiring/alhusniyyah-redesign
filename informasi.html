@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informasi dan Artikel | Pondok Pesantren Modern Al Husniyyah</title>
+  <meta name="description" content="Pusat informasi resmi, pengumuman pendaftaran santri baru, agenda kegiatan, dan artikel edukasi Pondok Pesantren Modern Al Husniyyah Muncar, Banyuwangi." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/webp" href="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./informasi.css" />
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER / NAVBAR (GLOBAL PREVIEW) ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Beranda Pondok Pesantren Modern Al Husniyyah">
+        <img
+          src="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp"
+          alt="Logo Pondok Pesantren Al Husniyyah"
+          class="brand-logo"
+          width="50"
+          height="52"
+        />
+      </a>
+
+      <div class="header-right">
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="nav-link">Beranda</a></li>
+            <li><a href="./tentang-ponpes.html" class="nav-link">Tentang Ponpes</a></li>
+            <li><a href="./program.html" class="nav-link">Program</a></li>
+            <li><a href="./fasilitas.html" class="nav-link">Fasilitas</a></li>
+            <li><a href="#informasi-atas" class="nav-link is-active" aria-current="page">Pusat Informasi</a></li>
+            <li><a href="./prestasi.html" class="nav-link">Prestasi</a></li>
+            <li><a href="./biaya-pendaftaran.html" class="nav-link">Biaya dan Pendaftaran</a></li>
+            <li><a href="./kontak.html" class="nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-socials" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="./index.html" class="mobile-nav-link">Beranda</a></li>
+          <li><a href="./tentang-ponpes.html" class="mobile-nav-link">Tentang Ponpes</a></li>
+          <li><a href="./program.html" class="mobile-nav-link">Program</a></li>
+          <li><a href="./fasilitas.html" class="mobile-nav-link">Fasilitas</a></li>
+          <li><a href="#informasi-atas" class="mobile-nav-link is-active">Pusat Informasi</a></li>
+          <li><a href="./prestasi.html" class="mobile-nav-link">Prestasi</a></li>
+          <li><a href="./biaya-pendaftaran.html" class="mobile-nav-link">Biaya dan Pendaftaran</a></li>
+          <li><a href="./kontak.html" class="mobile-nav-link">Kontak</a></li>
+        </ul>
+        <div class="mobile-drawer-socials" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- ================= 1. EDITORIAL HERO ================= -->
+    <section class="info-hero" id="informasi-atas" aria-label="Pengantar Pusat Informasi dan Artikel">
+      <div class="container info-hero-grid">
+        <div class="info-hero-copy">
+          <nav class="info-breadcrumb" aria-label="Breadcrumb">
+            <a href="./index.html">Beranda</a>
+            <span class="sep" aria-hidden="true">/</span>
+            <span>Pusat Informasi</span>
+          </nav>
+
+          <p class="info-eyebrow">PUSAT INFORMASI AL HUSNIYYAH</p>
+          <h1 class="info-hero-title">Informasi dan Artikel</h1>
+          <p class="info-hero-desc">
+            Kabar resmi pesantren, pengumuman pendaftaran santri baru, laporan kegiatan akademik, serta tulisan edukatif seputar pengasuhan dan pendidikan Islam modern di Al Husniyyah Banyuwangi.
+          </p>
+
+          <div class="info-hero-meta">
+            <div class="info-hero-stat">
+              <span class="info-hero-stat-label">Fokus Rubrik</span>
+              <span class="info-hero-stat-val">Pengumuman, Pendidikan &amp; Kepesantrenan</span>
+            </div>
+            <div class="info-hero-stat">
+              <span class="info-hero-stat-label">Unit Tercakup</span>
+              <span class="info-hero-stat-val">PPM, MTs, SMP &amp; MA Al Husniyyah</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-hero-visual">
+          <figure class="info-hero-frame">
+            <img
+              src="./assets/images/lomba%205.webp"
+              alt="Dokumentasi kegiatan dan prestasi santri Pondok Pesantren Modern Al Husniyyah"
+              width="720"
+              height="450"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. FILTER KATEGORI & PENCARIAN ================= -->
+    <section class="info-toolbar-section" aria-label="Filter kategori dan pencarian artikel">
+      <div class="container info-toolbar">
+        <div class="info-tabs" role="tablist" aria-label="Kategori informasi">
+          <button type="button" class="info-tab-btn is-active" role="tab" aria-selected="true" data-cat="all">Semua</button>
+          <button type="button" class="info-tab-btn" role="tab" aria-selected="false" data-cat="pengumuman">Pengumuman</button>
+          <button type="button" class="info-tab-btn" role="tab" aria-selected="false" data-cat="pendidikan">Pendidikan</button>
+          <button type="button" class="info-tab-btn" role="tab" aria-selected="false" data-cat="kepesantrenan">Kepesantrenan</button>
+          <button type="button" class="info-tab-btn" role="tab" aria-selected="false" data-cat="prestasi">Prestasi</button>
+        </div>
+
+        <form class="info-search-form" role="search" id="infoSearchForm">
+          <label class="sr-only" for="infoSearchInput">Cari informasi atau artikel</label>
+          <svg class="info-search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <input
+            type="search"
+            id="infoSearchInput"
+            class="info-search-input"
+            placeholder="Cari pengumuman atau artikel..."
+            autocomplete="off"
+          />
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= 3. SOROTAN UTAMA (FEATURED ANNOUNCEMENT) ================= -->
+    <section class="info-featured-section" aria-label="Pengumuman sorotan utama">
+      <div class="container">
+        <article class="info-featured-card" data-reveal>
+          <div class="info-featured-media">
+            <img
+              src="./assets/images/proses%20penerimaan%20siswa%20baru.webp"
+              alt="Proses pendaftaran santri baru Pondok Pesantren Modern Al Husniyyah"
+              width="760"
+              height="480"
+            />
+          </div>
+          <div class="info-featured-body">
+            <div class="info-meta-row">
+              <span class="info-cat-label">Pengumuman Utama</span>
+              <span>PPDB 2026/2027</span>
+              <span aria-hidden="true">&middot;</span>
+              <span>4 menit baca</span>
+            </div>
+            <h2 class="info-featured-title">
+              Informasi Penerimaan Santri Baru MTs, SMP, dan MA Al Husniyyah Tahun Ajaran 2026/2027
+            </h2>
+            <p class="info-featured-excerpt">
+              Pendaftaran santri baru untuk seluruh unit pendidikan di bawah Yayasan Pondok Pesantren Modern Al Husniyyah telah dibuka. Calon wali santri dapat mempelajari alur seleksi, jadwal daftar ulang, rincian biaya, serta jalur beasiswa prestasi dan tahfidz secara lengkap.
+            </p>
+            <div class="info-featured-actions">
+              <a href="./biaya-pendaftaran.html" class="btn btn-teal">
+                <span>Lihat Syarat &amp; Alur Pendaftaran</span>
+                <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="./kontak.html" class="info-btn-outline">
+                <span>Konsultasi Panitia</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= 4. DAFTAR ARTIKEL (66%) + SIDEBAR INFORMASI SEBELUMNYA (33%) ================= -->
+    <section class="info-feed-section" id="daftar-artikel" aria-label="Daftar artikel terbaru dan arsip informasi">
+      <div class="container info-layout-grid">
+        <!-- Main Column (66%) -->
+        <div class="info-main-col">
+          <div class="info-section-head">
+            <div>
+              <p class="info-section-eyebrow">KABAR &amp; TULISAN TERBARU</p>
+              <h2 class="info-section-title">Artikel &amp; Agenda Pesantren</h2>
+            </div>
+            <p class="info-count-note" id="infoCountNote">Menampilkan 6 informasi</p>
+          </div>
+
+          <div class="info-cards-grid" id="infoCardsGrid">
+            <!-- Card 1 -->
+            <article class="info-card" data-reveal data-cat="kepesantrenan" data-keywords="tahfidz al quran hafalan madrasah setoran santri">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/tahfidzul%20quran.webp"
+                  alt="Santri menyetorkan hafalan pada program Tahfidzul Qur'an Al Husniyyah"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label is-mint">Kepesantrenan</span>
+                  <span>12 Desember 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Pembinaan Tahfidzul Qur'an Terstruktur dengan Pendampingan Halaqah Harian
+                </h3>
+                <p class="info-card-excerpt">
+                  Program tahfidz di Al Husniyyah memadukan setoran hafalan pagi, murajaah terjadwal, dan pembenahan bacaan tartil agar santri menjaga hafalan tanpa mengabaikan pelajaran sekolah formal.
+                </p>
+                <a href="./program.html" class="info-card-link">
+                  <span>Pelajari Program Tahfidz</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="info-card" data-reveal data-delay="60" data-cat="pendidikan" data-keywords="digital learning ruang kelas belajar modern teknologi kurikulum">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/digital%20learning.webp"
+                  alt="Suasana kelas berbasis Digital Learning di Al Husniyyah"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label is-mint">Pendidikan</span>
+                  <span>4 Desember 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Penerapan Digital Learning di Ruang Kelas untuk Penguatan Literasi Sains
+                </h3>
+                <p class="info-card-excerpt">
+                  Pemanfaatan media ajar interaktif dan laboratorium komputer membantu santri MTs, SMP, dan MA memahami materi pelajaran secara kontekstual sekaligus terarah dalam penggunaan teknologi.
+                </p>
+                <a href="./fasilitas.html" class="info-card-link">
+                  <span>Lihat Fasilitas Belajar</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="info-card" data-reveal data-cat="pendidikan" data-keywords="bahasa arab inggris indonesia komunikasi asrama muhadhoroh">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/program%203%20bahasa.webp"
+                  alt="Kegiatan pembiasaan tiga bahasa santri Al Husniyyah"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label is-mint">Pendidikan</span>
+                  <span>26 November 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Membiasakan Komunikasi Tiga Bahasa dalam Keseharian Santri di Asrama
+                </h3>
+                <p class="info-card-excerpt">
+                  Bahasa Arab, Bahasa Inggris, dan Bahasa Indonesia dilatih tidak hanya di kelas, melainkan melalui percakapan harian, latihan pidato muhadhoroh, dan pembinaan kosakata rutin setiap pekan.
+                </p>
+                <a href="./program.html" class="info-card-link">
+                  <span>Lihat Program Bahasa</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="info-card" data-reveal data-delay="60" data-cat="prestasi" data-keywords="prestasi lomba juara kompetisi olimpiade santri banyuwangi">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/lomba%201.webp"
+                  alt="Santri Al Husniyyah meraih prestasi pada ajang kompetisi"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label">Prestasi</span>
+                  <span>18 November 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Ragam Capaian Santri Al Husniyyah di Ajang Akademik, Keagamaan, dan Seni
+                </h3>
+                <p class="info-card-excerpt">
+                  Dukungan pembina ekstrakurikuler dan latihan teratur mengantarkan santri meraih berbagai penghargaan di tingkat kabupaten hingga regional pada bidang sains, qiroah, dan kepanduan.
+                </p>
+                <a href="./prestasi.html" class="info-card-link">
+                  <span>Lihat Galeri Prestasi</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="info-card" data-reveal data-cat="kepesantrenan" data-keywords="kepemimpinan organisasi santri kemandirian karakter asrama">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/pembinaan%20kepemimpinan.webp"
+                  alt="Kegiatan pembinaan kepemimpinan dan kemandirian santri"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label is-mint">Kepesantrenan</span>
+                  <span>9 November 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Latihan Dasar Kepemimpinan dan Kemandirian Pengurus Organisasi Santri
+                </h3>
+                <p class="info-card-excerpt">
+                  Santri dilatih mengelola kegiatan harian, bekerja sama dalam tim, dan mengambil tanggung jawab sosial sebagai bekal karakter pemimpin yang berakhlak di tengah masyarakat.
+                </p>
+                <a href="./tentang-ponpes.html" class="info-card-link">
+                  <span>Kenali Budaya Pesantren</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="info-card" data-reveal data-delay="60" data-cat="pengumuman" data-keywords="wisuda kelulusan santri pengumuman kalender akademik beasiswa">
+              <div class="info-card-media">
+                <img
+                  src="./assets/images/wisuda%20santri.webp"
+                  alt="Prosesi wisuda santri Pondok Pesantren Modern Al Husniyyah"
+                  width="540"
+                  height="338"
+                  loading="lazy"
+                />
+              </div>
+              <div class="info-card-body">
+                <div class="info-meta-row">
+                  <span class="info-cat-label">Pengumuman</span>
+                  <span>28 Oktober 2026</span>
+                </div>
+                <h3 class="info-card-title">
+                  Kalender Akademik, Jadwal Kunjungan Wali Santri, dan Program Beasiswa
+                </h3>
+                <p class="info-card-excerpt">
+                  Panduan agenda semester berjalan bagi wali santri, termasuk jadwal sambang bulanan, ujian tahfidz, serta informasi keringanan biaya bagi santri berprestasi dan yatim dhuafa.
+                </p>
+                <a href="./kontak.html" class="info-card-link">
+                  <span>Hubungi Layanan Wali Santri</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <div class="info-empty-state" id="infoEmptyState" hidden>
+            <h3>Informasi belum ditemukan</h3>
+            <p>Coba gunakan kata kunci lain atau pilih kategori "Semua" untuk melihat seluruh pengumuman dan artikel pesantren.</p>
+          </div>
+        </div>
+
+        <!-- Sidebar Column (33% — Mempertahankan struktur "Informasi Sebelumnya" dari halaman asli) -->
+        <aside class="info-sidebar" aria-label="Informasi sebelumnya dan layanan cepat">
+          <div class="info-side-box" data-reveal>
+            <h3 class="info-side-title">Informasi Sebelumnya</h3>
+            <ul class="info-archive-list">
+              <li class="info-archive-item">
+                <span class="info-archive-date">Oktober 2026 &middot; Pengumuman</span>
+                <a href="./biaya-pendaftaran.html" class="info-archive-link">
+                  Rincian Syarat Administrasi &amp; Perlengkapan Masuk Asrama Santri Baru
+                </a>
+              </li>
+              <li class="info-archive-item">
+                <span class="info-archive-date">September 2026 &middot; Pendidikan</span>
+                <a href="./program.html" class="info-archive-link">
+                  Sinergi Kurikulum Nasional, Pendidikan Diniyah, dan Penguatan Karakter
+                </a>
+              </li>
+              <li class="info-archive-item">
+                <span class="info-archive-date">Agustus 2026 &middot; Fasilitas</span>
+                <a href="./fasilitas.html" class="info-archive-link">
+                  Standar Kebersihan Asrama, Kantin Higienis, dan Layanan UKS 24 Jam
+                </a>
+              </li>
+              <li class="info-archive-item">
+                <span class="info-archive-date">Juli 2026 &middot; Profil</span>
+                <a href="./tentang-ponpes.html" class="info-archive-link">
+                  Sejarah Berdirinya Yayasan Al Husniyyah Muncar sejak Tahun 1995
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="info-side-box info-side-box-teal" data-reveal data-delay="80">
+            <h3 class="info-side-title">Layanan Informasi PPDB</h3>
+            <p>
+              Butuh penjelasan langsung terkait jadwal tes, rincian biaya, atau survei lokasi asrama? Tim kami siap membantu setiap hari kerja.
+            </p>
+            <ul class="info-side-list">
+              <li>Lokasi: Jl. Sultan Agung No. 45, Tembokrejo, Muncar, Banyuwangi</li>
+              <li>Jam Layanan: Senin s.d. Sabtu, 07.30 - 15.00 WIB</li>
+              <li>Kunjungan survei lokasi terbuka bagi calon wali santri</li>
+            </ul>
+            <a href="./kontak.html" class="btn btn-gold info-btn-full">
+              <span>Hubungi Layanan Informasi</span>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 5. PANDUAN INFORMASI PENTING (3-KOLOM ARSITEKTURAL) ================= -->
+    <section class="info-guides-section" aria-label="Panduan informasi penting bagi calon wali santri">
+      <div class="container">
+        <div class="info-guides-header" data-reveal>
+          <p class="info-section-eyebrow">AKSES CEPAT WALI SANTRI</p>
+          <h2 class="info-section-title">Tiga Topik yang Paling Sering Ditanyakan</h2>
+          <p class="info-guides-desc">
+            Ringkasan jalur informasi utama agar orang tua dapat langsung meninjau kesiapan pendidikan, lingkungan asrama, dan dukungan pembiayaan di Al Husniyyah.
+          </p>
+        </div>
+
+        <div class="info-guides-grid">
+          <div class="info-guide-item" data-reveal>
+            <span class="info-guide-num">01 / PENDAFTARAN</span>
+            <h3>Alur &amp; Biaya Pendaftaran</h3>
+            <p>
+              Cek persyaratan berkas, gelombang penerimaan santri baru, estimasi biaya bulanan, serta jadwal seleksi masuk untuk jenjang MTs, SMP, dan MA.
+            </p>
+            <a href="./biaya-pendaftaran.html" class="info-card-link">
+              <span>Buka Halaman Pendaftaran</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <div class="info-guide-item" data-reveal>
+            <span class="info-guide-num">02 / FASILITAS</span>
+            <h3>Fasilitas Sekolah &amp; Asrama</h3>
+            <p>
+              Tinjau langsung ruang kelas Digital Learning, laboratorium IPA dan komputer, mushola, perpustakaan, gedung asrama, hingga kantin dan UKS siaga.
+            </p>
+            <a href="./fasilitas.html" class="info-card-link">
+              <span>Jelajahi Fasilitas Ponpes</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <div class="info-guide-item" data-reveal>
+            <span class="info-guide-num">03 / BEASISWA</span>
+            <h3>Program Beasiswa &amp; Konsultasi</h3>
+            <p>
+              Dapatkan informasi kuota beasiswa tahfidz, prestasi akademik, maupun bantuan keringanan pendidikan melalui narahubung resmi pesantren.
+            </p>
+            <a href="./kontak.html" class="info-card-link">
+              <span>Tanyakan Informasi Beasiswa</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. CTA BANNER PENUTUP (COPYWRITING ASLI) ================= -->
+    <section class="info-cta-section" aria-label="Ajakan konsultasi layanan informasi">
+      <div class="container info-cta-inner" data-reveal>
+        <p class="info-eyebrow">LAYANAN INFORMASI &amp; KONSULTASI</p>
+        <h2 class="info-cta-title">
+          Temukan Jawaban Lengkap Seputar Pendaftaran, Fasilitas, &amp; Beasiswa Pondok Pesantren
+        </h2>
+        <p class="info-cta-desc">
+          Ingin memastikan pendidikan dan lingkungan asrama terbaik untuk buah hati Anda? Mari pelajari seluruh informasi terkini dan konsultasikan langsung kebutuhan putra-putri Anda bersama kami.
+        </p>
+        <div class="info-cta-actions">
+          <a href="./kontak.html" class="btn btn-gold btn-lg">
+            <span>Hubungi Layanan Informasi</span>
+            <svg class="icon-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="./biaya-pendaftaran.html" class="btn btn-glass btn-lg">
+            <span>Lihat Biaya &amp; Pendaftaran</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (GLOBAL PREVIEW) ================= -->
+  <footer class="site-footer" id="kontak">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./index.html" class="brand footer-brand-link">
+          <img
+            src="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp"
+            alt="Logo Pondok Pesantren Al Husniyyah"
+            class="brand-logo"
+            width="52"
+            height="54"
+            loading="lazy"
+          />
+          <div class="brand-text">
+            <span class="brand-name">AL HUSNIYYAH</span>
+            <span class="brand-sub">Pondok Pesantren Modern</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Jl. Sultan Agung No. 45, Tembokrejo, Muncar, Banyuwangi, Jawa Timur
+        </p>
+        <div class="social-links" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Menu Utama</p>
+        <ul class="footer-links">
+          <li><a href="./index.html">Beranda</a></li>
+          <li><a href="./tentang-ponpes.html">Tentang Ponpes</a></li>
+          <li><a href="./program.html">Program Pendidikan</a></li>
+          <li><a href="./fasilitas.html">Fasilitas &amp; Galeri</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Unit Pendidikan</p>
+        <ul class="footer-links">
+          <li><a href="./index.html#yayasan">PPM Al Husniyyah</a></li>
+          <li><a href="./index.html#yayasan">MTs Al Ishlah</a></li>
+          <li><a href="./index.html#yayasan">SMP Al Husniyyah</a></li>
+          <li><a href="./index.html#yayasan">MA Al Husniyyah</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Informasi</p>
+        <ul class="footer-links">
+          <li><a href="#informasi-atas">Pusat Informasi</a></li>
+          <li><a href="./prestasi.html">Prestasi Santri</a></li>
+          <li><a href="./biaya-pendaftaran.html">Biaya &amp; Pendaftaran</a></li>
+          <li><a href="./kontak.html">Kontak Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> Yayasan Pondok Pesantren Modern Al Husniyyah. Seluruh hak cipta dilindungi.</p>
+        <a href="#informasi-atas" class="back-to-top">Kembali ke atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.info-tab-btn'));
+      var cards = Array.prototype.slice.call(document.querySelectorAll('.info-card'));
+      var searchInput = document.getElementById('infoSearchInput');
+      var searchForm = document.getElementById('infoSearchForm');
+      var countNote = document.getElementById('infoCountNote');
+      var emptyState = document.getElementById('infoEmptyState');
+      var activeCat = 'all';
+
+      function applyFilter() {
+        var q = (searchInput ? searchInput.value : '').trim().toLowerCase();
+        var visibleCount = 0;
+
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-cat') || '';
+          var keywords = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent;
+          var matchCat = activeCat === 'all' || cat === activeCat;
+          var matchQuery = !q || keywords.toLowerCase().indexOf(q) !== -1;
+          var show = matchCat && matchQuery;
+          card.classList.toggle('is-hidden', !show);
+          if (show) visibleCount++;
+        });
+
+        if (countNote) {
+          countNote.textContent = 'Menampilkan ' + visibleCount + ' informasi';
+        }
+        if (emptyState) {
+          emptyState.hidden = visibleCount > 0;
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          activeCat = tab.getAttribute('data-cat') || 'all';
+          tabs.forEach(function (t) {
+            var isAct = t === tab;
+            t.classList.toggle('is-active', isAct);
+            t.setAttribute('aria-selected', isAct ? 'true' : 'false');
+          });
+          applyFilter();
+        });
+      });
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilter);
+      }
+      if (searchForm) {
+        searchForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          applyFilter();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

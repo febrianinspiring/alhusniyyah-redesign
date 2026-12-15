@@ -1,0 +1,310 @@
+/* ==========================================================================
+   Halaman Pusat Informasi & Artikel — CSS Tambahan Elementor Free (WPCode)
+   Pasang di: WPCode -> Add Snippet -> CSS Snippet -> Site Wide Header
+   Melengkapi alhusniyyah-additional-styles.css tanpa wildcard font (aman eicon)
+   ========================================================================== */
+
+/* Explicit typography scoping khusus halaman Pusat Informasi */
+.ah-info-hero h1, .ah-info-hero h2, .ah-info-hero h3, .ah-info-hero p, .ah-info-hero a, .ah-info-hero button,
+.ah-info-toolbar a, .ah-info-toolbar button,
+.ah-info-featured h2, .ah-info-featured p, .ah-info-featured a,
+.ah-info-feed h2, .ah-info-feed h3, .ah-info-feed p, .ah-info-feed a, .ah-info-feed li,
+.ah-info-guides h2, .ah-info-guides h3, .ah-info-guides p, .ah-info-guides a {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* 1. Editorial Split Hero (Rub el Hizb subtle pattern, tanpa bentrok .ah-hero slideshow) */
+.ah-info-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-info-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.055;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.ah-info-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+.ah-info-breadcrumb p {
+  margin: 0;
+}
+
+.ah-info-breadcrumb a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.ah-info-breadcrumb a:hover {
+  color: var(--ah-gold-500, #F5C43D);
+}
+
+.ah-info-hero-meta {
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.ah-info-hero-img .elementor-image {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 48px rgba(16, 42, 44, 0.34);
+}
+
+.ah-info-hero-img .elementor-image::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, #F5C43D 0%, #2E8B6E 100%);
+}
+
+.ah-info-hero-img img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 600ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-info-hero-img:hover img {
+  transform: scale(1.03);
+}
+
+/* 2. Category Filter Toolbar */
+.ah-info-toolbar {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-tab .elementor-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  line-height: 1 !important;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5) !important;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease !important;
+}
+
+.ah-info-tab .elementor-button:hover {
+  background-color: #FFFFFF !important;
+  border-color: var(--ah-teal-700, #236167) !important;
+  color: var(--ah-teal-900, #102A2C) !important;
+}
+
+.ah-info-tab.is-active .elementor-button {
+  background-color: var(--ah-teal-800, #164247) !important;
+  border-color: var(--ah-teal-800, #164247) !important;
+  color: #FFFFFF !important;
+}
+
+/* 3. Sorotan Utama (Featured Split Card) */
+.ah-info-featured-card {
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  box-shadow: 0 8px 28px rgba(16, 42, 44, 0.06);
+  transition: border-color 300ms ease, box-shadow 300ms ease;
+}
+
+.ah-info-featured-card:hover {
+  border-color: var(--ah-teal-700, #236167);
+  box-shadow: 0 16px 40px rgba(16, 42, 44, 0.1);
+}
+
+.ah-info-featured-img .elementor-image {
+  overflow: hidden;
+  height: 100%;
+}
+
+.ah-info-featured-img img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 600ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-info-featured-card:hover .ah-info-featured-img img {
+  transform: scale(1.04);
+}
+
+.ah-info-badge-gold .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #FEF7E0;
+  border: 1px solid rgba(221, 169, 31, 0.32);
+  letter-spacing: 0.08em;
+}
+
+.ah-info-badge-mint .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: var(--ah-surface-mint, #F4F8F7);
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  letter-spacing: 0.08em;
+}
+
+.ah-btn-outline .elementor-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  min-height: 50px;
+  line-height: 1 !important;
+  border: 1px solid #B7CECA !important;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)) !important;
+}
+
+.ah-btn-outline .elementor-button:hover {
+  background-color: var(--ah-surface-mint, #F4F8F7) !important;
+  border-color: var(--ah-teal-700, #236167) !important;
+  color: var(--ah-teal-900, #102A2C) !important;
+  transform: translateY(-2px);
+}
+
+/* 4. Feed Artikel (66%) + Sidebar Informasi Sebelumnya (33%) */
+.ah-info-section-head {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-card {
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  box-shadow: 0 4px 16px rgba(16, 42, 44, 0.04);
+  transition: transform 280ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.ah-info-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--ah-teal-700, #236167);
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.1);
+}
+
+.ah-info-card.is-filtered-out {
+  display: none !important;
+}
+
+.ah-info-card-img .elementor-image {
+  overflow: hidden;
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-card-img img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 550ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-info-card:hover .ah-info-card-img img {
+  transform: scale(1.05);
+}
+
+.ah-info-link-btn .elementor-button {
+  display: inline-flex !important;
+  align-items: center;
+  min-height: 44px;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+  line-height: 1 !important;
+  transition: color 180ms ease !important;
+}
+
+.ah-info-link-btn .elementor-button:hover {
+  color: var(--ah-emerald-600, #2E8B6E) !important;
+}
+
+/* Sidebar Boxes */
+.ah-info-side-box {
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-side-heading .elementor-heading-title {
+  display: inline-block;
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--ah-gold-500, #F5C43D);
+}
+
+.ah-info-archive-row {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-archive-row:last-child {
+  border-bottom: 0;
+}
+
+.ah-info-archive-row a {
+  color: var(--ah-teal-900, #102A2C);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 180ms ease;
+}
+
+.ah-info-archive-row a:hover {
+  color: var(--ah-teal-700, #236167);
+}
+
+.ah-info-side-bullets ul {
+  margin: 0 !important;
+  padding-left: 18px !important;
+}
+
+.ah-info-side-bullets li {
+  margin-bottom: 8px;
+}
+
+/* 5. Panduan 3-Kolom Arsitektural (mengikuti .ah-pillars-grid) */
+.ah-info-guides-grid {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-left: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-info-guide-item {
+  position: relative;
+  border-right: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: background-color 280ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-info-guide-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-teal-700, #236167);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-info-guide-item:hover {
+  background-color: var(--ah-surface-mint, #F4F8F7) !important;
+}
+
+.ah-info-guide-item:hover::before {
+  transform: scaleX(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-info-hero-img img,
+  .ah-info-featured-img img,
+  .ah-info-card,
+  .ah-info-card-img img,
+  .ah-info-guide-item,
+  .ah-info-guide-item::before {
+    transition: none !important;
+    transform: none !important;
+  }
+}

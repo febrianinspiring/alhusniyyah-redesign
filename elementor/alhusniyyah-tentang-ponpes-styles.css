@@ -91,28 +91,49 @@
   z-index: 2;
 }
 
+.ah-tp-vision-head {
+  border-right: 1px solid rgba(255, 255, 255, 0.16);
+}
+
 .ah-tp-vision-bar {
   height: 4px !important;
   min-height: 4px !important;
   border-radius: 2px;
 }
 
-.ah-tp-vision-note {
-  border-top: 1px solid rgba(255, 255, 255, 0.16);
-}
-
-/* 5 Misi List (Divided editorial rows) */
-.ah-tp-mission-list {
+/* 5 Misi Grid (Balanced 3x2 Architectural Grid) */
+.ah-tp-mission-grid {
   border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-left: 1px solid var(--ah-border-subtle, #DCE7E5);
 }
 
-.ah-tp-mission-row {
+.ah-tp-mission-intro,
+.ah-tp-mission-card {
+  position: relative;
+  border-right: 1px solid var(--ah-border-subtle, #DCE7E5);
   border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
-  transition: background-color 180ms ease;
+  transition: background-color 240ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
 }
 
-.ah-tp-mission-row:hover {
-  background-color: var(--ah-surface-mint, #F4F8F7);
+.ah-tp-mission-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-teal-700, #236167);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 300ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-tp-mission-card:hover {
+  background-color: #FAFDFC !important;
+}
+
+.ah-tp-mission-card:hover::before {
+  transform: scaleX(1);
 }
 
 /* Footer strip di dalam section Empat Lembaga */
@@ -169,9 +190,9 @@
 }
 
 /* Responsive adjustments */
-@media (max-width: 767px) {
-  .ah-tp-mission-row {
-    flex-direction: row !important;
-    flex-wrap: nowrap !important;
+@media (max-width: 1024px) {
+  .ah-tp-vision-head {
+    border-right: 0;
+    padding-right: 0 !important;
   }
 }

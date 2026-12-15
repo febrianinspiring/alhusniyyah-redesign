@@ -911,7 +911,7 @@
       ]
     },
     {
-      "id": "2091eec",
+      "id": "2ed8bed",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -939,7 +939,7 @@
       },
       "elements": [
         {
-          "id": "5ea820c",
+          "id": "ded32b9",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -975,7 +975,7 @@
           },
           "elements": [
             {
-              "id": "41e08c9",
+              "id": "d8f2d28",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1000,7 +1000,7 @@
               },
               "elements": [
                 {
-                  "id": "c82535c",
+                  "id": "0ccde2f",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1023,7 +1023,7 @@
                   "elements": []
                 },
                 {
-                  "id": "4ac6a13",
+                  "id": "e2bd9ab",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -1053,7 +1053,7 @@
                   "elements": []
                 },
                 {
-                  "id": "493b428",
+                  "id": "259ec99",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1076,7 +1076,7 @@
               ]
             },
             {
-              "id": "570a5d3",
+              "id": "164c078",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -1094,7 +1094,7 @@
               },
               "elements": [
                 {
-                  "id": "6cbf4aa",
+                  "id": "7759d96",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -1137,74 +1137,29 @@
                   },
                   "elements": [
                     {
-                      "id": "410a98f",
-                      "elType": "container",
-                      "isInner": true,
+                      "id": "f5f2a6e",
+                      "elType": "widget",
+                      "widgetType": "heading",
                       "settings": {
-                        "content_width": "full",
-                        "flex_direction": "row",
-                        "flex_justify_content": "space-between",
-                        "flex_align_items": "center",
-                        "padding": {
+                        "title": "2008",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
                           "unit": "px",
-                          "top": "0",
-                          "right": "0",
-                          "bottom": "8",
-                          "left": "0",
-                          "isLinked": false
+                          "size": 32
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.0
                         }
                       },
-                      "elements": [
-                        {
-                          "id": "f5f2a6e",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "2008",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 32
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.0
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "ac3a9c7",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Tonggak 01",
-                            "header_size": "p",
-                            "title_color": "#164247",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 11
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.2
-                            },
-                            "typography_text_transform": "uppercase",
-                            "_css_classes": "ah-tp-step-tag"
-                          },
-                          "elements": []
-                        }
-                      ]
+                      "elements": []
                     },
                     {
-                      "id": "766a13f",
+                      "id": "d584b7c",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1226,11 +1181,121 @@
                       "elements": []
                     },
                     {
-                      "id": "33032ee",
+                      "id": "cbe1e34",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
                         "editor": "<p>Memulai langkah awal pendidikan formal tingkat menengah pertama untuk memberikan fondasi ilmu agama dan akademik yang kuat bagi masyarakat.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "6f0af80",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 14,
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "32",
+                      "bottom": "38",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "22",
+                      "bottom": "28",
+                      "left": "22",
+                      "isLinked": false
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-milestone ah-reveal ah-delay-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "8b998e0",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "2022",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 32
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.0
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0ecb28d",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pendirian PPM Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "428d3da",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Menjawab kekhawatiran orang tua terhadap pergaulan anak dengan menyediakan lingkungan pesantren modern yang bersih, aman, dan berkarakter.</p>",
                         "text_color": "#4A6062",
                         "typography_typography": "custom",
                         "typography_font_family": "Plus Jakarta Sans",
@@ -1288,233 +1353,33 @@
                     },
                     "background_background": "classic",
                     "background_color": "#FFFFFF",
-                    "css_classes": "ah-tp-milestone ah-reveal ah-delay-1"
-                  },
-                  "elements": [
-                    {
-                      "id": "4c37abf",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "row",
-                        "flex_justify_content": "space-between",
-                        "flex_align_items": "center",
-                        "padding": {
-                          "unit": "px",
-                          "top": "0",
-                          "right": "0",
-                          "bottom": "8",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "648342b",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "2022",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 32
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.0
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "cc4708d",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Tonggak 02",
-                            "header_size": "p",
-                            "title_color": "#164247",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 11
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.2
-                            },
-                            "typography_text_transform": "uppercase",
-                            "_css_classes": "ah-tp-step-tag"
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "397e854",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "settings": {
-                        "title": "Pendirian PPM Al Husniyyah",
-                        "header_size": "h3",
-                        "title_color": "#102A2C",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Plus Jakarta Sans",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 19
-                        },
-                        "typography_font_weight": "700",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.3
-                        }
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "44f3658",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "settings": {
-                        "editor": "<p>Menjawab kekhawatiran orang tua terhadap pergaulan anak dengan menyediakan lingkungan pesantren modern yang bersih, aman, dan berkarakter.</p>",
-                        "text_color": "#4A6062",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Plus Jakarta Sans",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 15
-                        },
-                        "typography_font_weight": "400",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.7
-                        }
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "4cfa712",
-                  "elType": "container",
-                  "isInner": true,
-                  "settings": {
-                    "content_width": "full",
-                    "width": {
-                      "unit": "%",
-                      "size": 33.33
-                    },
-                    "width_mobile": {
-                      "unit": "%",
-                      "size": 100
-                    },
-                    "flex_direction": "column",
-                    "flex_gap": {
-                      "unit": "px",
-                      "size": 14,
-                      "column": "14",
-                      "row": "14",
-                      "isLinked": true
-                    },
-                    "padding": {
-                      "unit": "px",
-                      "top": "36",
-                      "right": "32",
-                      "bottom": "38",
-                      "left": "32",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "28",
-                      "right": "22",
-                      "bottom": "28",
-                      "left": "22",
-                      "isLinked": false
-                    },
-                    "background_background": "classic",
-                    "background_color": "#FFFFFF",
                     "css_classes": "ah-tp-milestone ah-reveal ah-delay-2"
                   },
                   "elements": [
                     {
-                      "id": "69f62a3",
-                      "elType": "container",
-                      "isInner": true,
+                      "id": "094f873",
+                      "elType": "widget",
+                      "widgetType": "heading",
                       "settings": {
-                        "content_width": "full",
-                        "flex_direction": "row",
-                        "flex_justify_content": "space-between",
-                        "flex_align_items": "center",
-                        "padding": {
+                        "title": "2025",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
                           "unit": "px",
-                          "top": "0",
-                          "right": "0",
-                          "bottom": "8",
-                          "left": "0",
-                          "isLinked": false
+                          "size": 32
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.0
                         }
                       },
-                      "elements": [
-                        {
-                          "id": "c06de21",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "2025",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 32
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.0
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "03e8300",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Tonggak 03",
-                            "header_size": "p",
-                            "title_color": "#164247",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 11
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.2
-                            },
-                            "typography_text_transform": "uppercase",
-                            "_css_classes": "ah-tp-step-tag"
-                          },
-                          "elements": []
-                        }
-                      ]
+                      "elements": []
                     },
                     {
-                      "id": "baf1bd6",
+                      "id": "699e454",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -1536,7 +1401,7 @@
                       "elements": []
                     },
                     {
-                      "id": "f5d44e7",
+                      "id": "44f3658",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -1565,7 +1430,7 @@
       ]
     },
     {
-      "id": "d21d663",
+      "id": "8dd30cb",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -1574,15 +1439,12 @@
           "unit": "px",
           "size": 1200
         },
-        "flex_direction": "row",
-        "flex_direction_tablet": "column",
-        "flex_direction_mobile": "column",
-        "flex_align_items": "flex-start",
+        "flex_direction": "column",
         "flex_gap": {
           "unit": "px",
-          "size": 56,
-          "column": "56",
-          "row": "56",
+          "size": 36,
+          "column": "36",
+          "row": "36",
           "isLinked": true
         },
         "padding": {
@@ -1608,37 +1470,30 @@
       },
       "elements": [
         {
-          "id": "39382b2",
+          "id": "95cd71e",
           "elType": "container",
           "isInner": true,
           "settings": {
             "content_width": "full",
-            "width": {
-              "unit": "%",
-              "size": 44
-            },
-            "width_tablet": {
-              "unit": "%",
-              "size": 100
-            },
-            "width_mobile": {
-              "unit": "%",
-              "size": 100
-            },
-            "flex_direction": "column",
+            "flex_direction": "row",
+            "flex_direction_tablet": "column",
+            "flex_direction_mobile": "column",
+            "flex_align_items": "center",
+            "flex_align_items_tablet": "flex-start",
+            "flex_align_items_mobile": "flex-start",
             "flex_gap": {
               "unit": "px",
-              "size": 16,
-              "column": "16",
-              "row": "16",
+              "size": 44,
+              "column": "44",
+              "row": "44",
               "isLinked": true
             },
             "padding": {
               "unit": "px",
               "top": "44",
-              "right": "38",
+              "right": "48",
               "bottom": "44",
-              "left": "38",
+              "left": "48",
               "isLinked": false
             },
             "padding_mobile": {
@@ -1662,129 +1517,171 @@
             "background_color_b": "#236167",
             "background_gradient_angle": {
               "unit": "deg",
-              "size": 155
+              "size": 145
             },
             "css_classes": "ah-tp-vision-panel ah-reveal"
           },
           "elements": [
             {
-              "id": "d3798b9",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "ARAH & CITA-CITA",
-                "header_size": "p",
-                "title_color": "#F5C43D",
-                "typography_typography": "custom",
-                "typography_font_family": "Montserrat",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 12
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.4
-                },
-                "_css_classes": "ah-eyebrow"
-              },
-              "elements": []
-            },
-            {
-              "id": "40db162",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "Visi Yayasan",
-                "header_size": "h2",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 36
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.18
-                },
-                "typography_font_size_mobile": {
-                  "unit": "px",
-                  "size": 28
-                }
-              },
-              "elements": []
-            },
-            {
-              "id": "d1a844f",
+              "id": "fcdffe7",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "content_width": "full",
                 "width": {
-                  "unit": "px",
-                  "size": 48
+                  "unit": "%",
+                  "size": 30
                 },
-                "background_background": "classic",
-                "background_color": "#F5C43D",
-                "css_classes": "ah-tp-vision-bar"
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "32",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "css_classes": "ah-tp-vision-head"
               },
-              "elements": []
-            },
-            {
-              "id": "f0db2af",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "“Menjadi Lembaga Pendidikan Unggulan yang Mencetak Generasi Unggul Berkarakter Qurani”",
-                "header_size": "p",
-                "title_color": "#FFFFFF",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 26
+              "elements": [
+                {
+                  "id": "c34d511",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "ARAH & CITA-CITA",
+                    "header_size": "p",
+                    "title_color": "#F5C43D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "_css_classes": "ah-eyebrow"
+                  },
+                  "elements": []
                 },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.38
+                {
+                  "id": "d5c375a",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Visi Yayasan",
+                    "header_size": "h2",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 36
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 28
+                    }
+                  },
+                  "elements": []
                 },
-                "typography_font_size_mobile": {
-                  "unit": "px",
-                  "size": 22
+                {
+                  "id": "e4e74a3",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "px",
+                      "size": 48
+                    },
+                    "background_background": "classic",
+                    "background_color": "#F5C43D",
+                    "css_classes": "ah-tp-vision-bar"
+                  },
+                  "elements": []
                 }
-              },
-              "elements": []
+              ]
             },
             {
-              "id": "fc4335b",
+              "id": "1b71d06",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "content_width": "full",
-                "padding": {
-                  "unit": "px",
-                  "top": "20",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": false
+                "width": {
+                  "unit": "%",
+                  "size": 70
                 },
-                "margin": {
-                  "unit": "px",
-                  "top": "8",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
-                  "isLinked": false
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 100
                 },
-                "css_classes": "ah-tp-vision-note"
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                }
               },
               "elements": [
                 {
-                  "id": "d24d2a8",
+                  "id": "f3aa3e1",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "“Menjadi Lembaga Pendidikan Unggulan yang Mencetak Generasi Unggul Berkarakter Qurani”",
+                    "header_size": "p",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 28
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.38
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 22
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "6b65795",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -1809,821 +1706,711 @@
           ]
         },
         {
-          "id": "c1bb8e7",
+          "id": "62d310f",
           "elType": "container",
           "isInner": true,
           "settings": {
             "content_width": "full",
-            "width": {
-              "unit": "%",
-              "size": 56
-            },
-            "width_tablet": {
-              "unit": "%",
-              "size": 100
-            },
-            "width_mobile": {
-              "unit": "%",
-              "size": 100
-            },
-            "flex_direction": "column",
+            "flex_direction": "row",
+            "flex_wrap": "wrap",
+            "flex_align_items": "stretch",
             "flex_gap": {
               "unit": "px",
-              "size": 14,
-              "column": "14",
-              "row": "14",
+              "size": 0,
+              "column": "0",
+              "row": "0",
               "isLinked": true
             },
-            "css_classes": "ah-reveal ah-delay-1"
+            "css_classes": "ah-tp-mission-grid ah-reveal ah-delay-1"
           },
           "elements": [
             {
-              "id": "ca218a1",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "KOMITMEN PENGELOLAAN",
-                "header_size": "p",
-                "title_color": "#236167",
-                "typography_typography": "custom",
-                "typography_font_family": "Montserrat",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 12
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.4
-                },
-                "_css_classes": "ah-eyebrow"
-              },
-              "elements": []
-            },
-            {
-              "id": "fce9ea8",
-              "elType": "widget",
-              "widgetType": "heading",
-              "settings": {
-                "title": "5 Misi Yayasan",
-                "header_size": "h2",
-                "title_color": "#102A2C",
-                "typography_typography": "custom",
-                "typography_font_family": "Plus Jakarta Sans",
-                "typography_font_size": {
-                  "unit": "px",
-                  "size": 38
-                },
-                "typography_font_weight": "700",
-                "typography_line_height": {
-                  "unit": "em",
-                  "size": 1.18
-                },
-                "typography_font_size_tablet": {
-                  "unit": "px",
-                  "size": 32
-                },
-                "typography_font_size_mobile": {
-                  "unit": "px",
-                  "size": 28
-                }
-              },
-              "elements": []
-            },
-            {
-              "id": "eb0b3f9",
+              "id": "fa69c46",
               "elType": "container",
               "isInner": true,
               "settings": {
                 "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
                 "flex_direction": "column",
+                "flex_justify_content": "center",
                 "flex_gap": {
                   "unit": "px",
-                  "size": 0,
-                  "column": "0",
-                  "row": "0",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
                   "isLinked": true
                 },
-                "margin": {
+                "padding": {
                   "unit": "px",
-                  "top": "12",
-                  "right": "0",
-                  "bottom": "0",
-                  "left": "0",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
                   "isLinked": false
                 },
-                "css_classes": "ah-tp-mission-list"
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#F4F8F7",
+                "css_classes": "ah-tp-mission-intro"
               },
               "elements": [
                 {
-                  "id": "c050822",
-                  "elType": "container",
-                  "isInner": true,
+                  "id": "561cf3f",
+                  "elType": "widget",
+                  "widgetType": "heading",
                   "settings": {
-                    "content_width": "full",
-                    "flex_direction": "row",
-                    "flex_align_items": "flex-start",
-                    "flex_gap": {
+                    "title": "KOMITMEN PENGELOLAAN",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
                       "unit": "px",
-                      "size": 16,
-                      "column": "16",
-                      "row": "16",
-                      "isLinked": true
+                      "size": 12
                     },
-                    "padding": {
-                      "unit": "px",
-                      "top": "20",
-                      "right": "12",
-                      "bottom": "20",
-                      "left": "12",
-                      "isLinked": false
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
                     },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "16",
-                      "right": "4",
-                      "bottom": "16",
-                      "left": "4",
-                      "isLinked": false
-                    },
-                    "css_classes": "ah-tp-mission-row"
+                    "_css_classes": "ah-eyebrow"
                   },
-                  "elements": [
-                    {
-                      "id": "90d352e",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "width": {
-                          "unit": "px",
-                          "size": 44
-                        },
-                        "flex_shrink": "0",
-                        "padding": {
-                          "unit": "px",
-                          "top": "3",
-                          "right": "0",
-                          "bottom": "0",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "9812ec9",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "01",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 14
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.3
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "3f66aa4",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "column",
-                        "flex_gap": {
-                          "unit": "px",
-                          "size": 4,
-                          "column": "4",
-                          "row": "4",
-                          "isLinked": true
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "43ce77c",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Menjaga Standar Kualitas",
-                            "header_size": "h3",
-                            "title_color": "#102A2C",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 17
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.35
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "ce74554",
-                          "elType": "widget",
-                          "widgetType": "text-editor",
-                          "settings": {
-                            "editor": "<p>Menjalankan pengelolaan sekolah berstandar tinggi yang berorientasi pada kualitas.</p>",
-                            "text_color": "#4A6062",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 15
-                            },
-                            "typography_font_weight": "400",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.65
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    }
-                  ]
+                  "elements": []
                 },
                 {
-                  "id": "ace9f3a",
-                  "elType": "container",
-                  "isInner": true,
+                  "id": "b45c761",
+                  "elType": "widget",
+                  "widgetType": "heading",
                   "settings": {
-                    "content_width": "full",
-                    "flex_direction": "row",
-                    "flex_align_items": "flex-start",
-                    "flex_gap": {
+                    "title": "5 Misi Yayasan",
+                    "header_size": "h2",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
                       "unit": "px",
-                      "size": 16,
-                      "column": "16",
-                      "row": "16",
-                      "isLinked": true
+                      "size": 32
                     },
-                    "padding": {
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    },
+                    "typography_font_size_mobile": {
                       "unit": "px",
-                      "top": "20",
-                      "right": "12",
-                      "bottom": "20",
-                      "left": "12",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "16",
-                      "right": "4",
-                      "bottom": "16",
-                      "left": "4",
-                      "isLinked": false
-                    },
-                    "css_classes": "ah-tp-mission-row"
-                  },
-                  "elements": [
-                    {
-                      "id": "6742903",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "width": {
-                          "unit": "px",
-                          "size": 44
-                        },
-                        "flex_shrink": "0",
-                        "padding": {
-                          "unit": "px",
-                          "top": "3",
-                          "right": "0",
-                          "bottom": "0",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "51ef20c",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "02",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 14
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.3
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "63dc8db",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "column",
-                        "flex_gap": {
-                          "unit": "px",
-                          "size": 4,
-                          "column": "4",
-                          "row": "4",
-                          "isLinked": true
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "f61d5e3",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Menciptakan Suasana Belajar Ramah Anak",
-                            "header_size": "h3",
-                            "title_color": "#102A2C",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 17
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.35
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "326589f",
-                          "elType": "widget",
-                          "widgetType": "text-editor",
-                          "settings": {
-                            "editor": "<p>Menyediakan pembelajaran yang aktif, aman, dan nyaman sesuai kebutuhan siswa.</p>",
-                            "text_color": "#4A6062",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 15
-                            },
-                            "typography_font_weight": "400",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.65
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
+                      "size": 26
                     }
-                  ]
+                  },
+                  "elements": []
                 },
                 {
-                  "id": "bb2cb10",
-                  "elType": "container",
-                  "isInner": true,
+                  "id": "70daa1a",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
                   "settings": {
-                    "content_width": "full",
-                    "flex_direction": "row",
-                    "flex_align_items": "flex-start",
-                    "flex_gap": {
+                    "editor": "<p>Lima prinsip utama yang menjadi pijakan dalam mendampingi pertumbuhan akademik, karakter, dan layanan pendidikan santri.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
                       "unit": "px",
-                      "size": 16,
-                      "column": "16",
-                      "row": "16",
-                      "isLinked": true
+                      "size": 15
                     },
-                    "padding": {
-                      "unit": "px",
-                      "top": "20",
-                      "right": "12",
-                      "bottom": "20",
-                      "left": "12",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "16",
-                      "right": "4",
-                      "bottom": "16",
-                      "left": "4",
-                      "isLinked": false
-                    },
-                    "css_classes": "ah-tp-mission-row"
-                  },
-                  "elements": [
-                    {
-                      "id": "482c96f",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "width": {
-                          "unit": "px",
-                          "size": 44
-                        },
-                        "flex_shrink": "0",
-                        "padding": {
-                          "unit": "px",
-                          "top": "3",
-                          "right": "0",
-                          "bottom": "0",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "6597119",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "03",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 14
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.3
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "e00e77a",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "column",
-                        "flex_gap": {
-                          "unit": "px",
-                          "size": 4,
-                          "column": "4",
-                          "row": "4",
-                          "isLinked": true
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "5a2416d",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Membina Tenaga Pendidik yang Islami",
-                            "header_size": "h3",
-                            "title_color": "#102A2C",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 17
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.35
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "fef8f47",
-                          "elType": "widget",
-                          "widgetType": "text-editor",
-                          "settings": {
-                            "editor": "<p>Membina tenaga pendidik agar profesional, kompeten, dan berkepribadian Islami.</p>",
-                            "text_color": "#4A6062",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 15
-                            },
-                            "typography_font_weight": "400",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.65
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
                     }
-                  ]
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "41e0608",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-mission-card"
+              },
+              "elements": [
+                {
+                  "id": "0fe9eb3",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "01",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3
+                    }
+                  },
+                  "elements": []
                 },
                 {
-                  "id": "264ed8e",
-                  "elType": "container",
-                  "isInner": true,
+                  "id": "7b4ad34",
+                  "elType": "widget",
+                  "widgetType": "heading",
                   "settings": {
-                    "content_width": "full",
-                    "flex_direction": "row",
-                    "flex_align_items": "flex-start",
-                    "flex_gap": {
+                    "title": "Menjaga Standar Kualitas",
+                    "header_size": "h3",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
                       "unit": "px",
-                      "size": 16,
-                      "column": "16",
-                      "row": "16",
-                      "isLinked": true
+                      "size": 17
                     },
-                    "padding": {
-                      "unit": "px",
-                      "top": "20",
-                      "right": "12",
-                      "bottom": "20",
-                      "left": "12",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "16",
-                      "right": "4",
-                      "bottom": "16",
-                      "left": "4",
-                      "isLinked": false
-                    },
-                    "css_classes": "ah-tp-mission-row"
-                  },
-                  "elements": [
-                    {
-                      "id": "cb5ac28",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "width": {
-                          "unit": "px",
-                          "size": 44
-                        },
-                        "flex_shrink": "0",
-                        "padding": {
-                          "unit": "px",
-                          "top": "3",
-                          "right": "0",
-                          "bottom": "0",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "96c8fb4",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "04",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 14
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.3
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "95c10ea",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "column",
-                        "flex_gap": {
-                          "unit": "px",
-                          "size": 4,
-                          "column": "4",
-                          "row": "4",
-                          "isLinked": true
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "393c6ef",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Mengutamakan Layanan Terbaik",
-                            "header_size": "h3",
-                            "title_color": "#102A2C",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 17
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.35
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "843498c",
-                          "elType": "widget",
-                          "widgetType": "text-editor",
-                          "settings": {
-                            "editor": "<p>Memberikan layanan yang responsif dan mengutamakan kepuasan keluarga besar sekolah.</p>",
-                            "text_color": "#4A6062",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 15
-                            },
-                            "typography_font_weight": "400",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.65
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35
                     }
-                  ]
+                  },
+                  "elements": []
                 },
                 {
-                  "id": "db96ec4",
-                  "elType": "container",
-                  "isInner": true,
+                  "id": "1da01bb",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
                   "settings": {
-                    "content_width": "full",
-                    "flex_direction": "row",
-                    "flex_align_items": "flex-start",
-                    "flex_gap": {
+                    "editor": "<p>Menjalankan pengelolaan sekolah berstandar tinggi yang berorientasi pada kualitas.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
                       "unit": "px",
-                      "size": 16,
-                      "column": "16",
-                      "row": "16",
-                      "isLinked": true
+                      "size": 15
                     },
-                    "padding": {
-                      "unit": "px",
-                      "top": "20",
-                      "right": "12",
-                      "bottom": "20",
-                      "left": "12",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "16",
-                      "right": "4",
-                      "bottom": "16",
-                      "left": "4",
-                      "isLinked": false
-                    },
-                    "css_classes": "ah-tp-mission-row"
-                  },
-                  "elements": [
-                    {
-                      "id": "2142fea",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "width": {
-                          "unit": "px",
-                          "size": 44
-                        },
-                        "flex_shrink": "0",
-                        "padding": {
-                          "unit": "px",
-                          "top": "3",
-                          "right": "0",
-                          "bottom": "0",
-                          "left": "0",
-                          "isLinked": false
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "2b4f6a0",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "05",
-                            "header_size": "p",
-                            "title_color": "#236167",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Montserrat",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 14
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.3
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
-                    },
-                    {
-                      "id": "2a6be74",
-                      "elType": "container",
-                      "isInner": true,
-                      "settings": {
-                        "content_width": "full",
-                        "flex_direction": "column",
-                        "flex_gap": {
-                          "unit": "px",
-                          "size": 4,
-                          "column": "4",
-                          "row": "4",
-                          "isLinked": true
-                        }
-                      },
-                      "elements": [
-                        {
-                          "id": "18f87dd",
-                          "elType": "widget",
-                          "widgetType": "heading",
-                          "settings": {
-                            "title": "Membangun Kolaborasi Pendidikan",
-                            "header_size": "h3",
-                            "title_color": "#102A2C",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 17
-                            },
-                            "typography_font_weight": "700",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.35
-                            }
-                          },
-                          "elements": []
-                        },
-                        {
-                          "id": "0c67702",
-                          "elType": "widget",
-                          "widgetType": "text-editor",
-                          "settings": {
-                            "editor": "<p>Bermitra dengan berbagai lembaga terpercaya untuk terus meningkatkan kualitas pendidikan.</p>",
-                            "text_color": "#4A6062",
-                            "typography_typography": "custom",
-                            "typography_font_family": "Plus Jakarta Sans",
-                            "typography_font_size": {
-                              "unit": "px",
-                              "size": 15
-                            },
-                            "typography_font_weight": "400",
-                            "typography_line_height": {
-                              "unit": "em",
-                              "size": 1.65
-                            }
-                          },
-                          "elements": []
-                        }
-                      ]
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
                     }
-                  ]
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "297480d",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-mission-card"
+              },
+              "elements": [
+                {
+                  "id": "2294944",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "02",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "5f25a5f",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Menciptakan Suasana Belajar Ramah Anak",
+                    "header_size": "h3",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "b81ab56",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Menyediakan pembelajaran yang aktif, aman, dan nyaman sesuai kebutuhan siswa.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "906f42e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-mission-card"
+              },
+              "elements": [
+                {
+                  "id": "5726aae",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "03",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "430def4",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Membina Tenaga Pendidik yang Islami",
+                    "header_size": "h3",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "2ea780b",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Membina tenaga pendidik agar profesional, kompeten, dan berkepribadian Islami.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "72a20bc",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-mission-card"
+              },
+              "elements": [
+                {
+                  "id": "c34e967",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "04",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "67d524b",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Mengutamakan Layanan Terbaik",
+                    "header_size": "h3",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "93fcee5",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Memberikan layanan yang responsif dan mengutamakan kepuasan keluarga besar sekolah.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "084c51c",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 33.33
+                },
+                "width_tablet": {
+                  "unit": "%",
+                  "size": 50
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 10,
+                  "column": "10",
+                  "row": "10",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "28",
+                  "bottom": "32",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "20",
+                  "bottom": "24",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-mission-card"
+              },
+              "elements": [
+                {
+                  "id": "2d61909",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "05",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 14
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.3
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8f9e9a8",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Membangun Kolaborasi Pendidikan",
+                    "header_size": "h3",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.35
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "cc2bcc0",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Bermitra dengan berbagai lembaga terpercaya untuk terus meningkatkan kualitas pendidikan.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
                 }
               ]
             }
@@ -2632,7 +2419,7 @@
       ]
     },
     {
-      "id": "f7a5b5d",
+      "id": "5492f98",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -2665,7 +2452,7 @@
       },
       "elements": [
         {
-          "id": "8176c81",
+          "id": "48e9ac5",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -2701,7 +2488,7 @@
           },
           "elements": [
             {
-              "id": "ea63d4e",
+              "id": "f19f1fc",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -2728,7 +2515,7 @@
               },
               "elements": [
                 {
-                  "id": "bbf74ba",
+                  "id": "369e058",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -2752,7 +2539,7 @@
                   "elements": []
                 },
                 {
-                  "id": "85a2411",
+                  "id": "6bb0045",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -2783,7 +2570,7 @@
                   "elements": []
                 },
                 {
-                  "id": "dfe98c1",
+                  "id": "14d38a7",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -2807,7 +2594,7 @@
               ]
             },
             {
-              "id": "757b484",
+              "id": "6a4a225",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -2826,7 +2613,7 @@
               },
               "elements": [
                 {
-                  "id": "31ac3e8",
+                  "id": "7642ae4",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -2874,7 +2661,7 @@
                   },
                   "elements": [
                     {
-                      "id": "d852c11",
+                      "id": "4d2955c",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -2893,7 +2680,7 @@
                       "elements": []
                     },
                     {
-                      "id": "75eb1b8",
+                      "id": "8eed455",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -2917,7 +2704,7 @@
                       "elements": []
                     },
                     {
-                      "id": "e98ae31",
+                      "id": "e3a828d",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -2939,7 +2726,7 @@
                       "elements": []
                     },
                     {
-                      "id": "946dfbe",
+                      "id": "3322af2",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -2962,7 +2749,7 @@
                   ]
                 },
                 {
-                  "id": "51a86a4",
+                  "id": "f9f3652",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3010,7 +2797,7 @@
                   },
                   "elements": [
                     {
-                      "id": "2e0c30f",
+                      "id": "840d2ad",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -3029,7 +2816,7 @@
                       "elements": []
                     },
                     {
-                      "id": "fd61ca0",
+                      "id": "60bb171",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3053,7 +2840,7 @@
                       "elements": []
                     },
                     {
-                      "id": "eed7876",
+                      "id": "356b6a9",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3075,7 +2862,7 @@
                       "elements": []
                     },
                     {
-                      "id": "14d38a7",
+                      "id": "7084ade",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -3098,7 +2885,7 @@
                   ]
                 },
                 {
-                  "id": "ed7d258",
+                  "id": "2be9f43",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3146,7 +2933,7 @@
                   },
                   "elements": [
                     {
-                      "id": "967a0aa",
+                      "id": "7109627",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -3165,7 +2952,7 @@
                       "elements": []
                     },
                     {
-                      "id": "b0539f9",
+                      "id": "e1b3be2",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3189,7 +2976,7 @@
                       "elements": []
                     },
                     {
-                      "id": "0439d45",
+                      "id": "310d7ce",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3211,7 +2998,7 @@
                       "elements": []
                     },
                     {
-                      "id": "8986d1e",
+                      "id": "64a914c",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -3234,7 +3021,7 @@
                   ]
                 },
                 {
-                  "id": "a731a52",
+                  "id": "afda9bf",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3282,7 +3069,7 @@
                   },
                   "elements": [
                     {
-                      "id": "baf38ca",
+                      "id": "9ad9149",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -3301,7 +3088,7 @@
                       "elements": []
                     },
                     {
-                      "id": "32e9dc6",
+                      "id": "8191e89",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3325,7 +3112,7 @@
                       "elements": []
                     },
                     {
-                      "id": "48e50dd",
+                      "id": "6b8e062",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -3347,7 +3134,7 @@
                       "elements": []
                     },
                     {
-                      "id": "f95e8b9",
+                      "id": "71e310b",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -3372,7 +3159,7 @@
               ]
             },
             {
-              "id": "1f2ca94",
+              "id": "aac58a4",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -3403,7 +3190,7 @@
               },
               "elements": [
                 {
-                  "id": "30f7450",
+                  "id": "345498d",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3423,7 +3210,7 @@
                   },
                   "elements": [
                     {
-                      "id": "ad8881e",
+                      "id": "09aaa11",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -3446,7 +3233,7 @@
                   ]
                 },
                 {
-                  "id": "ce184d8",
+                  "id": "b8ef7fb",
                   "elType": "widget",
                   "widgetType": "button",
                   "settings": {
@@ -3504,7 +3291,7 @@
       ]
     },
     {
-      "id": "ec533f0",
+      "id": "2b52abf",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -3532,7 +3319,7 @@
       },
       "elements": [
         {
-          "id": "b9623f8",
+          "id": "2bb964c",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -3568,7 +3355,7 @@
           },
           "elements": [
             {
-              "id": "e2b818a",
+              "id": "7203e12",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -3593,7 +3380,7 @@
               },
               "elements": [
                 {
-                  "id": "9053792",
+                  "id": "120b880",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -3616,7 +3403,7 @@
                   "elements": []
                 },
                 {
-                  "id": "ca7f952",
+                  "id": "86dad8b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -3646,7 +3433,7 @@
                   "elements": []
                 },
                 {
-                  "id": "8aa8a17",
+                  "id": "8beac33",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -3669,7 +3456,7 @@
               ]
             },
             {
-              "id": "50cc295",
+              "id": "91a27c8",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -3688,7 +3475,7 @@
               },
               "elements": [
                 {
-                  "id": "476ef6b",
+                  "id": "7e36471",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3735,7 +3522,7 @@
                   },
                   "elements": [
                     {
-                      "id": "e647314",
+                      "id": "205ca3f",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -3754,7 +3541,7 @@
                       "elements": []
                     },
                     {
-                      "id": "c97bdf5",
+                      "id": "5fd1cdc",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3778,7 +3565,7 @@
                       },
                       "elements": [
                         {
-                          "id": "56f41a9",
+                          "id": "f79fbda",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -3802,7 +3589,7 @@
                           "elements": []
                         },
                         {
-                          "id": "810815a",
+                          "id": "fbd5e97",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -3828,7 +3615,7 @@
                   ]
                 },
                 {
-                  "id": "424b2c7",
+                  "id": "517385d",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -3875,7 +3662,7 @@
                   },
                   "elements": [
                     {
-                      "id": "98ec8c5",
+                      "id": "aef3a2a",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -3894,7 +3681,7 @@
                       "elements": []
                     },
                     {
-                      "id": "d447c41",
+                      "id": "b015431",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3918,7 +3705,7 @@
                       },
                       "elements": [
                         {
-                          "id": "92527d8",
+                          "id": "93bea82",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -3942,7 +3729,7 @@
                           "elements": []
                         },
                         {
-                          "id": "edb19cc",
+                          "id": "fa0ab6d",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -3968,7 +3755,7 @@
                   ]
                 },
                 {
-                  "id": "fdedb45",
+                  "id": "0d20810",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -4015,7 +3802,7 @@
                   },
                   "elements": [
                     {
-                      "id": "10ffe2e",
+                      "id": "6f140bf",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -4034,7 +3821,7 @@
                       "elements": []
                     },
                     {
-                      "id": "0bc5e32",
+                      "id": "d3ca4b4",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -4058,7 +3845,7 @@
                       },
                       "elements": [
                         {
-                          "id": "919d7d6",
+                          "id": "55ccd9b",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -4082,7 +3869,7 @@
                           "elements": []
                         },
                         {
-                          "id": "22b8d9e",
+                          "id": "0c2ea10",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -4108,7 +3895,7 @@
                   ]
                 },
                 {
-                  "id": "8d68e1c",
+                  "id": "8a02c69",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -4155,7 +3942,7 @@
                   },
                   "elements": [
                     {
-                      "id": "cec1bc9",
+                      "id": "175167d",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -4174,7 +3961,7 @@
                       "elements": []
                     },
                     {
-                      "id": "176a985",
+                      "id": "47b158d",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -4198,7 +3985,7 @@
                       },
                       "elements": [
                         {
-                          "id": "aa10dac",
+                          "id": "e63b427",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -4222,7 +4009,7 @@
                           "elements": []
                         },
                         {
-                          "id": "eb483b3",
+                          "id": "0750bde",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -4250,7 +4037,7 @@
               ]
             },
             {
-              "id": "926fda3",
+              "id": "3cc3a32",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -4285,7 +4072,7 @@
               },
               "elements": [
                 {
-                  "id": "4619aab",
+                  "id": "c2d016e",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
@@ -4312,7 +4099,7 @@
       ]
     },
     {
-      "id": "bda57bb",
+      "id": "c87eae5",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -4346,7 +4133,7 @@
       },
       "elements": [
         {
-          "id": "985a7c8",
+          "id": "b505b95",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -4368,7 +4155,7 @@
           },
           "elements": [
             {
-              "id": "d3277cf",
+              "id": "eaa330b",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -4392,7 +4179,7 @@
               "elements": []
             },
             {
-              "id": "f440f8b",
+              "id": "3f04f80",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -4423,7 +4210,7 @@
               "elements": []
             },
             {
-              "id": "f92ded1",
+              "id": "34b3571",
               "elType": "widget",
               "widgetType": "text-editor",
               "settings": {
@@ -4449,7 +4236,7 @@
               "elements": []
             },
             {
-              "id": "55722dc",
+              "id": "a8d3862",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

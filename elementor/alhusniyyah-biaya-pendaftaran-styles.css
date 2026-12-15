@@ -1,0 +1,270 @@
+/* ==========================================================================
+   Halaman Biaya dan Pendaftaran — CSS Tambahan Elementor Free (WPCode)
+   Pasang di: WPCode -> Add Snippet -> CSS Snippet (atau gabungkan ke CSS global)
+   Melengkapi alhusniyyah-additional-styles.css tanpa wildcard font (aman eicon)
+   ========================================================================== */
+
+/* Breadcrumb di subpage hero */
+.ah-bp-breadcrumb p,
+.ah-bp-breadcrumb a {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.ah-bp-breadcrumb a {
+  color: rgba(255, 255, 255, 0.86);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.ah-bp-breadcrumb a:hover {
+  color: var(--ah-gold-500, #F5C43D);
+}
+
+.ah-bp-breadcrumb a:focus-visible {
+  outline: 2px solid var(--ah-gold-500, #F5C43D);
+  outline-offset: 3px;
+}
+
+/* Ringkasan cepat di bawah paragraf intro */
+.ah-bp-summary-strip {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+/* Frame foto editorial + caption */
+.ah-bp-photo-frame {
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  box-shadow: 0 14px 36px rgba(16, 42, 44, 0.09);
+}
+
+.ah-bp-photo-frame .elementor-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
+.ah-bp-photo-caption {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+/* Panel Rincian Biaya (Pesantren & Reguler) */
+.ah-bp-fee-panel {
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  box-shadow: 0 8px 28px rgba(16, 42, 44, 0.05);
+}
+
+.ah-bp-fee-panel--pesantren {
+  border-top: 4px solid var(--ah-teal-700, #236167);
+}
+
+.ah-bp-fee-panel--reguler {
+  border-top: 4px solid var(--ah-emerald-600, #2E8B6E);
+}
+
+.ah-bp-fee-header {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-bp-fee-tag .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background-color: #E7F2F0;
+  letter-spacing: 0.08em;
+}
+
+.ah-bp-fee-tag--emerald .elementor-heading-title {
+  background-color: #E6F4EE;
+}
+
+.ah-bp-fee-row {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: background-color 200ms ease;
+}
+
+.ah-bp-fee-row:last-child {
+  border-bottom: 0;
+}
+
+.ah-bp-fee-row:hover {
+  background-color: #FAFDFC !important;
+}
+
+/* Kotak Catatan Penting Biaya */
+.ah-bp-notes-box {
+  border: 1px solid #F0DC9B;
+}
+
+.ah-bp-notes-list ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.ah-bp-notes-list li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+}
+
+.ah-bp-notes-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* Section Dark Teal + Pola Rub el Hizb */
+.ah-bp-teal-pattern {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-bp-teal-pattern::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.055;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.ah-bp-teal-pattern > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Grid 3 Gelombang PSPDB */
+.ah-bp-wave-grid {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+  border-left: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.ah-bp-wave-card {
+  position: relative;
+  border-right: 1px solid rgba(255, 255, 255, 0.16);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+  transition: background-color 260ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-bp-wave-card:hover {
+  background-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+.ah-bp-wave-card--featured::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-gold-500, #F5C43D);
+}
+
+.ah-bp-wave-badge .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: rgba(255, 255, 255, 0.14);
+  letter-spacing: 0.08em;
+}
+
+.ah-bp-wave-badge--gold .elementor-heading-title {
+  background-color: var(--ah-gold-500, #F5C43D);
+}
+
+/* Grid 4 Langkah Alur Pendaftaran */
+.ah-bp-steps-grid {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-left: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-bp-step {
+  position: relative;
+  border-right: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: background-color 260ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-bp-step::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-teal-700, #236167);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 300ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-bp-step:hover {
+  background-color: var(--ah-surface-mint, #F4F8F7) !important;
+}
+
+.ah-bp-step:hover::before {
+  transform: scaleX(1);
+}
+
+/* Checklist 6 Berkas Persyaratan */
+.ah-bp-doc-item {
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: border-color 200ms ease, transform 200ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-bp-doc-item:hover {
+  border-color: #B4CECA;
+  transform: translateY(-2px);
+}
+
+.ah-bp-doc-num .elementor-heading-title {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background-color: var(--ah-teal-700, #236167);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CTA Banner Penutup */
+.ah-bp-cta-overlay {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-bp-cta-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(16, 42, 44, 0.92) 0%, rgba(22, 66, 71, 0.86) 55%, rgba(35, 97, 103, 0.84) 100%);
+  pointer-events: none;
+}
+
+.ah-bp-cta-overlay > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* Responsive & Reduced Motion */
+@media (max-width: 767px) {
+  .ah-bp-fee-row {
+    align-items: flex-start !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-bp-fee-row,
+  .ah-bp-wave-card,
+  .ah-bp-step,
+  .ah-bp-step::before,
+  .ah-bp-doc-item {
+    transition: none !important;
+  }
+
+  .ah-bp-doc-item:hover {
+    transform: none !important;
+  }
+}

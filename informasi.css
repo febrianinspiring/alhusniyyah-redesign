@@ -1,0 +1,878 @@
+/* ==========================================================================
+   Halaman Pusat Informasi & Artikel — Stylesheet Khusus Preview HTML
+   Melengkapi ./styles.css tanpa mengubah file global.
+   Token warna & tipografi mengikuti DESIGN.md (Al Husniyyah Design System).
+   ========================================================================== */
+
+/* Utility & Button Extensions (tidak mengubah styles.css global) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.info-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 999px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: #164247;
+  background-color: #FFFFFF;
+  border: 1px solid #B7CECA;
+  text-decoration: none;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-btn-outline:hover {
+  background-color: #F4F8F7;
+  border-color: #236167;
+  color: #102A2C;
+  transform: translateY(-2px);
+}
+
+.info-btn-full {
+  width: 100%;
+  justify-content: center;
+}
+
+.info-card-link:focus-visible,
+.info-archive-link:focus-visible,
+.info-btn-outline:focus-visible {
+  outline: 2px solid #236167;
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* 1. EDITORIAL HERO SECTION (Subpage Compact Split with Real Photo) */
+.info-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--header-h, 74px) + 56px);
+  padding-bottom: 64px;
+  background: linear-gradient(135deg, #102A2C 0%, #164247 55%, #1E565C 100%);
+  color: #FFFFFF;
+}
+
+.info-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.055;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.info-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.info-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.72);
+  margin: 0 0 18px;
+}
+
+.info-breadcrumb a {
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.info-breadcrumb a:hover {
+  color: #F5C43D;
+}
+
+.info-breadcrumb .sep {
+  opacity: 0.45;
+}
+
+.info-eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #F5C43D;
+  margin: 0 0 14px;
+}
+
+.info-hero-title {
+  font-size: clamp(2.15rem, 4vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+  margin: 0 0 18px;
+}
+
+.info-hero-desc {
+  font-size: 1.05rem;
+  line-height: 1.72;
+  color: rgba(255, 255, 255, 0.84);
+  max-width: 56ch;
+  margin: 0 0 28px;
+}
+
+.info-hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.info-hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.info-hero-stat-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.info-hero-stat-val {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.info-hero-visual {
+  position: relative;
+}
+
+.info-hero-frame {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 48px rgba(16, 42, 44, 0.34);
+  margin: 0;
+}
+
+.info-hero-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-hero-frame:hover img {
+  transform: scale(1.03);
+}
+
+.info-hero-frame::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, #F5C43D 0%, #2E8B6E 100%);
+}
+
+/* 2. FILTER & SEARCH TOOLBAR */
+.info-toolbar-section {
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #DCE7E5;
+  padding: 20px 0;
+  position: sticky;
+  top: var(--header-h, 74px);
+  z-index: 40;
+}
+
+.info-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.info-tabs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.info-tab-btn {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #4A6062;
+  background-color: #F4F8F7;
+  border: 1px solid #DCE7E5;
+  border-radius: 999px;
+  padding: 10px 18px;
+  min-height: 44px;
+  cursor: pointer;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-tab-btn:hover {
+  color: #102A2C;
+  border-color: #236167;
+  background-color: #FFFFFF;
+}
+
+.info-tab-btn.is-active {
+  background-color: #164247;
+  border-color: #164247;
+  color: #FFFFFF;
+}
+
+.info-tab-btn:focus-visible,
+.info-search-input:focus-visible {
+  outline: 2px solid #236167;
+  outline-offset: 2px;
+}
+
+.info-search-form {
+  position: relative;
+  flex: 0 1 320px;
+  width: 100%;
+}
+
+.info-search-icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #4A6062;
+  pointer-events: none;
+}
+
+.info-search-input {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 16px 10px 42px;
+  border-radius: 999px;
+  border: 1px solid #DCE7E5;
+  background-color: #F4F8F7;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.92rem;
+  color: #102A2C;
+  transition: background-color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.info-search-input::placeholder {
+  color: #5F7577;
+}
+
+.info-search-input:focus {
+  background-color: #FFFFFF;
+  border-color: #236167;
+  box-shadow: 0 0 0 3px rgba(35, 97, 103, 0.12);
+}
+
+/* 3. SOROTAN UTAMA (FEATURED EDITORIAL SPLIT) */
+.info-featured-section {
+  background-color: #F4F8F7;
+  padding: 64px 0 48px;
+}
+
+.info-featured-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(16, 42, 44, 0.06);
+  transition: box-shadow 300ms ease, border-color 300ms ease;
+}
+
+.info-featured-card:hover {
+  border-color: #236167;
+  box-shadow: 0 16px 40px rgba(16, 42, 44, 0.1);
+}
+
+.info-featured-media {
+  position: relative;
+  overflow: hidden;
+  min-height: 320px;
+}
+
+.info-featured-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-featured-card:hover .info-featured-media img {
+  transform: scale(1.04);
+}
+
+.info-featured-body {
+  padding: 40px 40px 36px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+}
+
+.info-meta-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: #4A6062;
+}
+
+.info-cat-label {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #164247;
+  background-color: #FEF7E0;
+  border: 1px solid rgba(221, 169, 31, 0.32);
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.info-cat-label.is-mint {
+  background-color: #F4F8F7;
+  border-color: #DCE7E5;
+  color: #236167;
+}
+
+.info-featured-title {
+  font-size: clamp(1.45rem, 2.2vw, 1.95rem);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: #102A2C;
+  margin: 0;
+}
+
+.info-featured-excerpt {
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: #4A6062;
+  margin: 0;
+}
+
+.info-featured-actions {
+  margin-top: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* 4. MAIN FEED (66%) + SIDEBAR "INFORMASI SEBELUMNYA" (33%) */
+.info-feed-section {
+  background-color: #F4F8F7;
+  padding: 16px 0 88px;
+}
+
+.info-layout-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(300px, 1fr);
+  gap: 40px;
+  align-items: start;
+}
+
+.info-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #DCE7E5;
+}
+
+.info-section-eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #2E8B6E;
+  margin: 0 0 6px;
+}
+
+.info-section-title {
+  font-size: clamp(1.4rem, 2.2vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #102A2C;
+  margin: 0;
+}
+
+.info-count-note {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4A6062;
+  margin: 0;
+}
+
+.info-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(16, 42, 44, 0.04);
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.info-card:hover {
+  transform: translateY(-4px);
+  border-color: #236167;
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.1);
+}
+
+.info-card.is-hidden {
+  display: none;
+}
+
+.info-card-media {
+  overflow: hidden;
+  border-bottom: 1px solid #DCE7E5;
+}
+
+.info-card-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-card:hover .info-card-media img {
+  transform: scale(1.05);
+}
+
+.info-card-body {
+  padding: 22px 24px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.info-card-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: #102A2C;
+  margin: 0;
+}
+
+.info-card-excerpt {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: #4A6062;
+  margin: 0;
+  flex: 1;
+}
+
+.info-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #164247;
+  text-decoration: none;
+  min-height: 44px;
+  transition: color 180ms ease, gap 200ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-card-link:hover {
+  color: #2E8B6E;
+  gap: 10px;
+}
+
+.info-empty-state {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 16px;
+  padding: 40px 28px;
+  text-align: center;
+}
+
+.info-empty-state h3 {
+  font-size: 1.15rem;
+  color: #102A2C;
+  margin: 0 0 8px;
+}
+
+.info-empty-state p {
+  font-size: 0.95rem;
+  color: #4A6062;
+  margin: 0;
+}
+
+/* SIDEBAR: INFORMASI SEBELUMNYA & LAYANAN CEPAT */
+.info-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: sticky;
+  top: calc(var(--header-h, 74px) + 100px);
+}
+
+.info-side-box {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 16px;
+  padding: 26px 24px;
+}
+
+.info-side-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #102A2C;
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid #F5C43D;
+  display: inline-block;
+}
+
+.info-archive-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.info-archive-item {
+  border-bottom: 1px solid #DCE7E5;
+  padding: 14px 0;
+}
+
+.info-archive-item:first-child {
+  padding-top: 0;
+}
+
+.info-archive-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.info-archive-date {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2E8B6E;
+  margin-bottom: 4px;
+}
+
+.info-archive-link {
+  display: block;
+  font-size: 0.94rem;
+  font-weight: 600;
+  line-height: 1.45;
+  color: #102A2C;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.info-archive-link:hover {
+  color: #236167;
+}
+
+.info-side-box-teal {
+  background: linear-gradient(145deg, #102A2C 0%, #164247 100%);
+  border-color: #164247;
+  color: #FFFFFF;
+}
+
+.info-side-box-teal .info-side-title {
+  color: #FFFFFF;
+}
+
+.info-side-box-teal p {
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.82);
+  margin: 0 0 18px;
+}
+
+.info-side-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-side-list li {
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+  padding-left: 16px;
+  position: relative;
+}
+
+.info-side-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #F5C43D;
+}
+
+/* 5. PANDUAN INFORMASI PENTING (ARCHITECTURAL DIVIDED 3-COLUMN STRIP) */
+.info-guides-section {
+  background-color: #FFFFFF;
+  padding: 88px 0;
+  border-top: 1px solid #DCE7E5;
+}
+
+.info-guides-header {
+  max-width: 640px;
+  margin-bottom: 44px;
+}
+
+.info-guides-header p.info-guides-desc {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #4A6062;
+  margin: 12px 0 0;
+}
+
+.info-guides-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid #DCE7E5;
+  border-left: 1px solid #DCE7E5;
+}
+
+.info-guide-item {
+  position: relative;
+  padding: 36px 32px;
+  border-right: 1px solid #DCE7E5;
+  border-bottom: 1px solid #DCE7E5;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: background-color 280ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-guide-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: #236167;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.info-guide-item:hover {
+  background-color: #F4F8F7;
+}
+
+.info-guide-item:hover::before {
+  transform: scaleX(1);
+}
+
+.info-guide-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: #2E8B6E;
+}
+
+.info-guide-item h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #102A2C;
+  margin: 0;
+}
+
+.info-guide-item p {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: #4A6062;
+  margin: 0;
+  flex: 1;
+}
+
+/* 6. CTA BANNER PENUTUP */
+.info-cta-section {
+  position: relative;
+  overflow: hidden;
+  padding: 88px 0;
+  background: linear-gradient(135deg, #102A2C 0%, #236167 100%);
+  color: #FFFFFF;
+}
+
+.info-cta-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.info-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 780px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.info-cta-title {
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+  color: #FFFFFF;
+  margin: 0 0 18px;
+}
+
+.info-cta-desc {
+  font-size: 1.02rem;
+  line-height: 1.72;
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 60ch;
+  margin: 0 auto 32px;
+}
+
+.info-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+/* RESPONSIVE BREAKPOINTS */
+@media (max-width: 1024px) {
+  .info-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .info-featured-card {
+    grid-template-columns: 1fr;
+  }
+
+  .info-featured-media {
+    min-height: 240px;
+  }
+
+  .info-layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-sidebar {
+    position: static;
+  }
+
+  .info-guides-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .info-hero {
+    padding-top: calc(var(--header-h, 74px) + 36px);
+    padding-bottom: 48px;
+  }
+
+  .info-toolbar-section {
+    position: static;
+  }
+
+  .info-search-form {
+    flex: 1 1 100%;
+  }
+
+  .info-featured-section {
+    padding: 40px 0 32px;
+  }
+
+  .info-featured-body {
+    padding: 28px 22px 26px;
+  }
+
+  .info-cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-guides-section,
+  .info-cta-section {
+    padding: 64px 0;
+  }
+
+  .info-guide-item {
+    padding: 28px 22px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .info-hero-frame img,
+  .info-featured-media img,
+  .info-card,
+  .info-card-media img,
+  .info-guide-item,
+  .info-guide-item::before {
+    transition: none !important;
+    transform: none !important;
+  }
+}

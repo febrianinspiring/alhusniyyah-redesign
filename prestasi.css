@@ -1,0 +1,800 @@
+/* ==========================================================================
+   Pondok Pesantren Modern Al Husniyyah — Halaman Prestasi Santri
+   Preview CSS terpisah (menggunakan token desain dari styles.css & DESIGN.md)
+   ========================================================================== */
+
+/* 1. Editorial Split Hero */
+.prs-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(74px + 64px);
+  padding-bottom: 72px;
+  background: linear-gradient(135deg, #102A2C 0%, #164247 58%, #236167 100%);
+  color: #FFFFFF;
+}
+
+.prs-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.055;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.prs-hero-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 48px;
+  align-items: center;
+}
+
+.prs-eyebrow {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #F5C43D;
+  margin-bottom: 14px;
+}
+
+.prs-hero-title {
+  font-size: clamp(2.15rem, 4.1vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.12;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+}
+
+.prs-hero-desc {
+  font-size: 1.04rem;
+  line-height: 1.72;
+  color: rgba(255, 255, 255, 0.86);
+  max-width: 56ch;
+  margin-bottom: 28px;
+}
+
+.prs-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.prs-hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.prs-stat-value {
+  font-size: 1.45rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #F5C43D;
+  line-height: 1.15;
+  margin-bottom: 4px;
+}
+
+.prs-stat-label {
+  font-size: 0.82rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* 3-Photo Editorial Collage */
+.prs-hero-collage {
+  display: grid;
+  gap: 14px;
+}
+
+.prs-collage-main,
+.prs-collage-thumb {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 18px 40px rgba(16, 42, 44, 0.28);
+  position: relative;
+}
+
+.prs-collage-main img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: center 40%;
+  display: block;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prs-collage-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.prs-collage-thumb {
+  border-radius: 14px;
+}
+
+.prs-collage-thumb img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prs-collage-main:hover img,
+.prs-collage-thumb:hover img {
+  transform: scale(1.04);
+}
+
+/* 2. Sorotan Prestasi Unggulan (Editorial Split + Portrait Pair) */
+.prs-section {
+  padding: 88px 0;
+  background-color: #FFFFFF;
+}
+
+.prs-section-mint {
+  background-color: #F4F8F7;
+  border-top: 1px solid #DCE7E5;
+  border-bottom: 1px solid #DCE7E5;
+}
+
+.prs-eyebrow-dark {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #236167;
+  margin-bottom: 12px;
+}
+
+.prs-section-title {
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: #102A2C;
+  margin-bottom: 14px;
+}
+
+.prs-section-lead {
+  font-size: 1rem;
+  line-height: 1.72;
+  color: #4A6062;
+  max-width: 62ch;
+}
+
+.prs-spotlight-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.prs-portrait-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+
+.prs-portrait-card {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #DCE7E5;
+  background-color: #F4F8F7;
+  box-shadow: 0 10px 28px rgba(16, 42, 44, 0.08);
+}
+
+.prs-portrait-card-offset {
+  margin-top: 28px;
+  border-top: 4px solid #F5C43D;
+}
+
+.prs-portrait-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+  transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prs-portrait-card:hover img {
+  transform: scale(1.03);
+}
+
+.prs-portrait-card figcaption {
+  padding: 12px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #164247;
+  background-color: #FFFFFF;
+  border-top: 1px solid #DCE7E5;
+}
+
+.prs-highlight-list {
+  margin-top: 28px;
+  border-top: 1px solid #DCE7E5;
+}
+
+.prs-highlight-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid #DCE7E5;
+  align-items: start;
+}
+
+.prs-highlight-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #FEF7E0;
+  color: #164247;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.prs-highlight-title {
+  font-size: 1.06rem;
+  font-weight: 700;
+  color: #102A2C;
+  margin-bottom: 4px;
+  letter-spacing: -0.01em;
+}
+
+.prs-highlight-desc {
+  font-size: 0.94rem;
+  line-height: 1.62;
+  color: #4A6062;
+}
+
+/* 3. Papan Prestasi Santri (Editorial Ledger + Split Olahraga & Digital) */
+.prs-header-center {
+  max-width: 680px;
+  margin-bottom: 44px;
+}
+
+.prs-category-block {
+  margin-bottom: 44px;
+}
+
+.prs-category-block:last-child {
+  margin-bottom: 0;
+}
+
+.prs-category-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.prs-category-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #102A2C;
+  letter-spacing: -0.02em;
+}
+
+.prs-category-count {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #236167;
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  padding: 5px 12px;
+  border-radius: 999px;
+}
+
+.prs-ledger {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(16, 42, 44, 0.04);
+}
+
+.prs-ledger-row {
+  display: grid;
+  grid-template-columns: minmax(190px, 0.75fr) minmax(0, 1.45fr) auto;
+  gap: 20px;
+  align-items: center;
+  padding: 18px 24px;
+  border-bottom: 1px solid #DCE7E5;
+  transition: background-color 180ms ease;
+}
+
+.prs-ledger-row:last-child {
+  border-bottom: 0;
+}
+
+.prs-ledger-row:hover {
+  background-color: #F4F8F7;
+}
+
+.prs-student-name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #102A2C;
+  line-height: 1.4;
+}
+
+.prs-award-detail {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #4A6062;
+}
+
+.prs-award-detail strong {
+  color: #164247;
+  font-weight: 600;
+}
+
+.prs-level-badge {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 5px 11px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.prs-level-nasional {
+  background-color: #FEF7E0;
+  color: #7A5400;
+  border: 1px solid #F5C43D;
+}
+
+.prs-level-kab {
+  background-color: #E7F3F0;
+  color: #164247;
+  border: 1px solid #CBE2DD;
+}
+
+.prs-level-umum {
+  background-color: #F4F8F7;
+  color: #236167;
+  border: 1px solid #DCE7E5;
+}
+
+/* Split Olahraga (60%) & Digital (40%) */
+.prs-split-categories {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: start;
+}
+
+.prs-compact-list {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 18px rgba(16, 42, 44, 0.04);
+}
+
+.prs-compact-item {
+  padding: 16px 22px;
+  border-bottom: 1px solid #DCE7E5;
+  transition: background-color 180ms ease;
+}
+
+.prs-compact-item:last-child {
+  border-bottom: 0;
+}
+
+.prs-compact-item:hover {
+  background-color: #F4F8F7;
+}
+
+.prs-compact-name {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #102A2C;
+  margin-bottom: 3px;
+}
+
+.prs-compact-event {
+  font-size: 0.9rem;
+  color: #4A6062;
+  line-height: 1.5;
+}
+
+.prs-digital-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.prs-digital-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-top: 4px solid #2E8B6E;
+  border-radius: 16px;
+  padding: 22px;
+  box-shadow: 0 4px 18px rgba(16, 42, 44, 0.04);
+}
+
+.prs-digital-badge {
+  margin-bottom: 10px;
+}
+
+.prs-digital-photo {
+  margin: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #DCE7E5;
+  background-color: #FFFFFF;
+  box-shadow: 0 6px 20px rgba(16, 42, 44, 0.06);
+}
+
+.prs-digital-photo img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  object-position: center 28%;
+  display: block;
+}
+
+.prs-digital-photo figcaption {
+  padding: 12px 16px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #164247;
+  border-top: 1px solid #DCE7E5;
+}
+
+/* 4. Prestasi Kepramukaan (Dark Teal + Rub el Hizb + 2 Elevated Cards) */
+.prs-pramuka-section {
+  position: relative;
+  overflow: hidden;
+  padding: 88px 0;
+  background: linear-gradient(135deg, #102A2C 0%, #164247 55%, #236167 100%);
+  color: #FFFFFF;
+}
+
+.prs-pramuka-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.prs-pramuka-inner {
+  position: relative;
+  z-index: 2;
+}
+
+.prs-pramuka-head {
+  max-width: 680px;
+  margin-bottom: 40px;
+}
+
+.prs-pramuka-title {
+  font-size: clamp(1.75rem, 3vw, 2.45rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: #FFFFFF;
+  margin-bottom: 12px;
+}
+
+.prs-pramuka-lead {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.prs-pramuka-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.prs-scout-card {
+  background-color: #FFFFFF;
+  color: #102A2C;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 12px 32px rgba(16, 42, 44, 0.22);
+  transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 300ms ease;
+}
+
+.prs-scout-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 42px rgba(16, 42, 44, 0.28);
+}
+
+.prs-scout-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 16px;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #DCE7E5;
+}
+
+.prs-scout-name {
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: #102A2C;
+  letter-spacing: -0.015em;
+}
+
+.prs-scout-meta {
+  font-size: 0.84rem;
+  color: #4A6062;
+  margin-top: 2px;
+}
+
+.prs-scout-pill {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #FEF7E0;
+  color: #7A5400;
+}
+
+.prs-scout-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.prs-scout-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+  color: #164247;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background-color: #F4F8F7;
+  border: 1px solid #E5EFED;
+}
+
+.prs-rank-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 4px 9px;
+  border-radius: 6px;
+  flex-shrink: 0;
+}
+
+.prs-rank-1 {
+  background-color: #F5C43D;
+  color: #102A2C;
+}
+
+.prs-rank-2 {
+  background-color: #236167;
+  color: #FFFFFF;
+}
+
+.prs-rank-3 {
+  background-color: #1F6B54;
+  color: #FFFFFF;
+}
+
+/* 5. Galeri Dokumentasi Kejuaraan (4x2 Grid) */
+.prs-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 36px;
+}
+
+.prs-gallery-btn {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid #DCE7E5;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #F4F8F7;
+  cursor: pointer;
+  position: relative;
+  text-align: left;
+  transition: transform 280ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 280ms ease, border-color 280ms ease;
+}
+
+.prs-gallery-btn:hover,
+.prs-gallery-btn:focus-visible {
+  transform: translateY(-4px);
+  border-color: #236167;
+  box-shadow: 0 14px 30px rgba(16, 42, 44, 0.12);
+}
+
+.prs-gallery-btn:focus-visible {
+  outline: 3px solid #F5C43D;
+  outline-offset: 3px;
+}
+
+.prs-gallery-btn img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center 25%;
+  display: block;
+  transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.prs-gallery-btn:hover img {
+  transform: scale(1.06);
+}
+
+.prs-gallery-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 14px 12px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.38;
+  color: #FFFFFF;
+  background: linear-gradient(180deg, rgba(16, 42, 44, 0) 0%, rgba(16, 42, 44, 0.88) 100%);
+}
+
+/* 6. CTA Banner */
+.prs-cta {
+  position: relative;
+  overflow: hidden;
+  padding: 84px 0;
+  background: url('./assets/images/wisuda%20santri.webp') center / cover no-repeat;
+  color: #FFFFFF;
+}
+
+.prs-cta::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(135deg, rgba(16, 42, 44, 0.92) 0%, rgba(35, 97, 103, 0.88) 100%);
+}
+
+.prs-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 740px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.prs-cta-title {
+  font-size: clamp(1.8rem, 3.2vw, 2.55rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  line-height: 1.18;
+  color: #FFFFFF;
+  margin-bottom: 14px;
+}
+
+.prs-cta-desc {
+  font-size: 1.02rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+  margin: 0 auto 28px;
+  max-width: 58ch;
+}
+
+.prs-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+/* Responsive Breakpoints */
+@media (max-width: 1024px) {
+  .prs-hero-grid,
+  .prs-spotlight-grid,
+  .prs-split-categories {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .prs-gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767px) {
+  .prs-hero {
+    padding-top: calc(74px + 40px);
+    padding-bottom: 52px;
+  }
+
+  .prs-section,
+  .prs-pramuka-section,
+  .prs-cta {
+    padding: 64px 0;
+  }
+
+  .prs-hero-stats {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .prs-portrait-pair {
+    gap: 12px;
+  }
+
+  .prs-portrait-card-offset {
+    margin-top: 0;
+  }
+
+  .prs-portrait-card figcaption {
+    padding: 10px 12px;
+    font-size: 0.78rem;
+  }
+
+  .prs-ledger-row {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 8px;
+    padding: 16px 18px;
+  }
+
+  .prs-pramuka-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prs-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prs-collage-main img,
+  .prs-collage-thumb img,
+  .prs-portrait-card img,
+  .prs-scout-card,
+  .prs-gallery-btn,
+  .prs-gallery-btn img {
+    transition: none;
+    transform: none;
+  }
+}
