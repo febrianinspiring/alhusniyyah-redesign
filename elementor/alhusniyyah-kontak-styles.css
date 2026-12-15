@@ -21,16 +21,6 @@
   color: var(--ah-gold-500, #F5C43D);
 }
 
-.ah-kt-strip-value a {
-  color: #FFFFFF;
-  text-decoration: none;
-  transition: color 180ms ease;
-}
-
-.ah-kt-strip-value a:hover {
-  color: var(--ah-gold-500, #F5C43D);
-}
-
 /* Form Card (Contact Form 7 #1447) */
 .ah-kt-form-card {
   border: 1px solid var(--ah-border-subtle, #DCE7E5);
@@ -209,7 +199,7 @@
   color: var(--ah-teal-900, #102A2C);
 }
 
-/* Map Section (Mint Surface + Framed Google Map + 3-Col Strip) */
+/* Map Section (Mint Surface + Framed Google Map) */
 .ah-kt-section-mint {
   border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
   border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
@@ -225,85 +215,8 @@
   display: block;
 }
 
-.ah-kt-visit-grid {
-  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
-  border-left: 1px solid var(--ah-border-subtle, #DCE7E5);
-  overflow: hidden;
-}
-
-.ah-kt-visit-item {
-  position: relative;
-  border-right: 1px solid var(--ah-border-subtle, #DCE7E5);
-  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
-  transition: background-color 240ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
-}
-
-.ah-kt-visit-item::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background-color: var(--ah-teal-700, #236167);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 300ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
-}
-
-.ah-kt-visit-item:hover {
-  background-color: #FAFDFC !important;
-}
-
-.ah-kt-visit-item:hover::before {
-  transform: scaleX(1);
-}
-
-.ah-kt-visit-num .elementor-heading-title {
-  display: inline-block;
-  padding: 4px 10px;
-  border-radius: 999px;
-  background-color: #FEF7E0;
-  letter-spacing: 0.1em;
-}
-
-/* Official Social Channel Cards (Dark Teal Section) */
-.ah-kt-social-card {
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  transition: transform 240ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)), background-color 220ms ease, border-color 220ms ease;
-}
-
-.ah-kt-social-card:hover {
-  transform: translateY(-3px);
-  background-color: rgba(255, 255, 255, 0.12) !important;
-  border-color: rgba(245, 196, 61, 0.55);
-}
-
-.ah-kt-social-icon .elementor-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background-color: rgba(245, 196, 61, 0.14);
-}
-
-.ah-kt-social-link a {
-  color: rgba(255, 255, 255, 0.78);
-  text-decoration: none;
-  transition: color 180ms ease;
-}
-
-.ah-kt-social-link a:hover {
-  color: var(--ah-gold-500, #F5C43D);
-}
-
 @media (prefers-reduced-motion: reduce) {
   .ah-kt-photo-frame img,
-  .ah-kt-visit-item,
-  .ah-kt-visit-item::before,
-  .ah-kt-social-card,
   .ah-kt-cf7-wrap input[type="submit"] {
     transition: none;
   }

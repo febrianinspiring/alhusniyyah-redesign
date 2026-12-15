@@ -620,6 +620,133 @@
   color: #FFFFFF;
 }
 
+/* 4B. Rekapitulasi Data Prestasi (58 Capaian, 2022-2026) */
+.prs-rekap-kpi {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.prs-kpi-card {
+  background-color: #FFFFFF;
+  border: 1px solid #DCE7E5;
+  border-top: 3px solid #236167;
+  border-radius: 14px;
+  padding: 20px 22px;
+  box-shadow: 0 4px 14px rgba(16, 42, 44, 0.04);
+}
+
+.prs-kpi-card-gold {
+  border-top-color: #F5C43D;
+}
+
+.prs-kpi-label {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #4A6062;
+  margin-bottom: 6px;
+}
+
+.prs-kpi-value {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #102A2C;
+  line-height: 1.2;
+}
+
+.prs-rekap-block {
+  margin-bottom: 40px;
+}
+
+.prs-rekap-block:last-child {
+  margin-bottom: 0;
+}
+
+.prs-rekap-row {
+  display: grid;
+  grid-template-columns: 64px minmax(150px, 0.42fr) minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid #DCE7E5;
+  transition: background-color 180ms ease;
+}
+
+.prs-rekap-row:last-child {
+  border-bottom: 0;
+}
+
+.prs-rekap-row:hover {
+  background-color: #F4F8F7;
+}
+
+.prs-year-pill {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #236167;
+  background-color: #F4F8F7;
+  border: 1px solid #DCE7E5;
+  border-radius: 8px;
+  padding: 4px 8px;
+  text-align: center;
+}
+
+.prs-rekap-rank {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #164247;
+  line-height: 1.35;
+}
+
+.prs-rekap-rank-gold {
+  color: #7A5400;
+}
+
+.prs-rekap-desc {
+  font-size: 0.9rem;
+  color: #4A6062;
+  line-height: 1.5;
+}
+
+.prs-rekap-subcat {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #236167;
+  margin-top: 2px;
+}
+
+.prs-rekap-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.prs-rekap-compact-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+  padding: 13px 18px;
+  border-bottom: 1px solid #DCE7E5;
+  transition: background-color 180ms ease;
+}
+
+.prs-rekap-compact-row:last-child {
+  border-bottom: 0;
+}
+
+.prs-rekap-compact-row:hover {
+  background-color: #F4F8F7;
+}
+
 /* 5. Galeri Dokumentasi Kejuaraan (4x2 Grid) */
 .prs-gallery-grid {
   display: grid;
@@ -739,9 +866,23 @@
   .prs-gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+
+  .prs-rekap-kpi {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .prs-rekap-grid-2 {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 767px) {
+  .prs-rekap-row {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    gap: 6px;
+    padding: 14px 16px;
+  }
   .prs-hero {
     padding-top: calc(74px + 40px);
     padding-bottom: 52px;

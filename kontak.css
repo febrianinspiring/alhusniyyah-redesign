@@ -3,14 +3,14 @@
    File terpisah khusus halaman Kontak (melengkapi ./styles.css tanpa mengubahnya)
    ========================================================================== */
 
-/* ---------- 1. Subpage Hero ---------- */
+/* ---------- 1. Compact Subpage Hero ---------- */
 .ah-kt-hero {
   position: relative;
-  min-height: 460px;
+  min-height: 360px;
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  padding-top: calc(var(--header-height) + 48px);
+  padding-top: calc(var(--header-height) + 40px);
   background-color: var(--teal-900);
   background-image: url('./assets/images/Gedung%20Sekolah.webp');
   background-size: cover;
@@ -26,20 +26,20 @@
   z-index: 1;
   background:
     linear-gradient(95deg, rgba(16, 42, 44, 0.93) 0%, rgba(22, 66, 71, 0.80) 52%, rgba(16, 42, 44, 0.48) 100%),
-    linear-gradient(180deg, rgba(16, 42, 44, 0.42) 0%, rgba(16, 42, 44, 0.10) 40%, rgba(16, 42, 44, 0.72) 100%);
+    linear-gradient(180deg, rgba(16, 42, 44, 0.42) 0%, rgba(16, 42, 44, 0.12) 40%, rgba(16, 42, 44, 0.72) 100%);
 }
 
 .ah-kt-hero-inner {
   position: relative;
   z-index: 2;
-  padding-block: 36px 52px;
+  padding-block: 36px 56px;
 }
 
 .ah-kt-breadcrumb {
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  margin-bottom: 20px;
+  margin-bottom: 18px;
   font-size: 0.85rem;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.72);
@@ -54,9 +54,7 @@
   color: var(--gold-500);
 }
 
-.ah-kt-breadcrumb a:focus-visible,
-.ah-kt-strip-link:focus-visible,
-.ah-kt-social-card:focus-visible {
+.ah-kt-breadcrumb a:focus-visible {
   outline: 2px solid var(--gold-500);
   outline-offset: 3px;
   border-radius: 4px;
@@ -102,63 +100,6 @@
   margin: 0;
 }
 
-/* Bottom Glass Strip */
-.ah-kt-hero-strip {
-  position: relative;
-  z-index: 2;
-  background-color: rgba(16, 42, 44, 0.72);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-top: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-.ah-kt-strip-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-.ah-kt-strip-item {
-  padding: 18px 20px 18px 0;
-  border-right: 1px solid rgba(255, 255, 255, 0.12);
-}
-
-.ah-kt-strip-item:not(:first-child) {
-  padding-left: 20px;
-}
-
-.ah-kt-strip-item:last-child {
-  border-right: 0;
-  padding-right: 0;
-}
-
-.ah-kt-strip-label {
-  display: block;
-  font-family: var(--font-label);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: var(--gold-500);
-  margin-bottom: 4px;
-}
-
-.ah-kt-strip-value {
-  display: block;
-  font-size: 0.92rem;
-  font-weight: 600;
-  color: var(--surface-white);
-  word-break: break-word;
-}
-
-.ah-kt-strip-link {
-  color: var(--surface-white);
-  transition: color 180ms ease;
-}
-
-.ah-kt-strip-link:hover {
-  color: var(--gold-500);
-}
-
 /* ---------- Shared Eyebrow & Section Helpers ---------- */
 .ah-kt-eyebrow {
   font-family: var(--font-label);
@@ -183,20 +124,12 @@
   margin: 0 0 14px;
 }
 
-.ah-kt-section-title--light {
-  color: var(--surface-white);
-}
-
 .ah-kt-section-lead {
   font-size: 1rem;
   line-height: 1.7;
   color: var(--text-muted);
   max-width: 60ch;
   margin: 0;
-}
-
-.ah-kt-section-lead--light {
-  color: rgba(255, 255, 255, 0.82);
 }
 
 /* ---------- 2. Main Asymmetric Split: Form & Direct Contact ---------- */
@@ -357,13 +290,6 @@
   outline-offset: 3px;
 }
 
-.ah-kt-form-note {
-  font-size: 0.84rem;
-  line-height: 1.55;
-  color: var(--text-muted);
-  margin: 0;
-}
-
 .ah-kt-form-status {
   padding: 12px 14px;
   border-radius: var(--radius-sm);
@@ -426,7 +352,7 @@
   grid-template-columns: 44px minmax(0, 1fr);
   gap: 16px;
   align-items: start;
-  padding-block: 20px;
+  padding-block: 18px;
   border-bottom: 1px solid var(--border-subtle);
 }
 
@@ -466,7 +392,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  margin-top: 6px;
+  margin-top: 4px;
   min-height: 44px;
   font-size: 0.88rem;
   font-weight: 700;
@@ -485,7 +411,7 @@
   border-radius: 4px;
 }
 
-/* ---------- 3. Map & Campus Visit Section (Mint Surface) ---------- */
+/* ---------- 3. Map Section (Mint Surface) ---------- */
 .ah-kt-map-section {
   padding-block: clamp(64px, 8vw, 96px);
   background-color: var(--surface-mint);
@@ -512,7 +438,6 @@
   border: 1px solid var(--border-subtle);
   background-color: #E4EEEC;
   box-shadow: 0 8px 28px rgba(16, 42, 44, 0.08);
-  margin-bottom: 32px;
 }
 
 .ah-kt-map-frame iframe {
@@ -522,172 +447,7 @@
   border: 0;
 }
 
-/* 3-Column Architectural Strip Below Map */
-.ah-kt-visit-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  background-color: var(--surface-white);
-  border-top: 1px solid var(--border-subtle);
-  border-left: 1px solid var(--border-subtle);
-  border-radius: var(--radius-md);
-  overflow: hidden;
-}
-
-.ah-kt-visit-item {
-  position: relative;
-  padding: 26px 24px;
-  border-right: 1px solid var(--border-subtle);
-  border-bottom: 1px solid var(--border-subtle);
-  transition: background-color 240ms var(--ease-expo);
-}
-
-.ah-kt-visit-item::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background-color: var(--teal-700);
-  transform: scaleX(0);
-  transform-origin: left;
-  transition: transform 300ms var(--ease-expo);
-}
-
-.ah-kt-visit-item:hover {
-  background-color: #FAFDFC;
-}
-
-.ah-kt-visit-item:hover::before {
-  transform: scaleX(1);
-}
-
-.ah-kt-visit-num {
-  display: inline-block;
-  font-family: var(--font-label);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.1em;
-  color: var(--teal-700);
-  background-color: var(--gold-100);
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 14px;
-}
-
-.ah-kt-visit-title {
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--teal-900);
-  margin: 0 0 8px;
-}
-
-.ah-kt-visit-text {
-  font-size: 0.92rem;
-  line-height: 1.65;
-  color: var(--text-muted);
-  margin: 0;
-}
-
-/* ---------- 4. Official Channels (Dark Teal + Rub el Hizb Pattern) ---------- */
-.ah-kt-channels {
-  position: relative;
-  padding-block: clamp(64px, 8vw, 92px);
-  background: linear-gradient(135deg, var(--teal-900) 0%, var(--teal-800) 58%, #1E545A 100%);
-  color: var(--surface-white);
-  overflow: hidden;
-}
-
-.ah-kt-channels::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: 0;
-  opacity: 0.06;
-  pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 80px 80px;
-}
-
-.ah-kt-channels-inner {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  gap: clamp(32px, 4.5vw, 56px);
-  align-items: center;
-}
-
-.ah-kt-social-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
-}
-
-.ah-kt-social-card {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 14px;
-  padding: 20px 22px;
-  border-radius: var(--radius-md);
-  background-color: rgba(255, 255, 255, 0.07);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: var(--surface-white);
-  transition: transform 240ms var(--ease-expo), background-color 220ms ease, border-color 220ms ease;
-}
-
-.ah-kt-social-card:hover {
-  transform: translateY(-3px);
-  background-color: rgba(255, 255, 255, 0.12);
-  border-color: rgba(245, 196, 61, 0.55);
-}
-
-.ah-kt-social-left {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-  min-width: 0;
-}
-
-.ah-kt-social-icon {
-  width: 42px;
-  height: 42px;
-  border-radius: 10px;
-  background-color: rgba(245, 196, 61, 0.14);
-  color: var(--gold-500);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.ah-kt-social-name {
-  display: block;
-  font-size: 0.98rem;
-  font-weight: 700;
-  color: var(--surface-white);
-}
-
-.ah-kt-social-handle {
-  display: block;
-  font-size: 0.84rem;
-  color: rgba(255, 255, 255, 0.74);
-  margin-top: 2px;
-}
-
-.ah-kt-social-arrow {
-  color: rgba(255, 255, 255, 0.56);
-  flex-shrink: 0;
-  transition: transform 200ms var(--ease-expo), color 200ms ease;
-}
-
-.ah-kt-social-card:hover .ah-kt-social-arrow {
-  color: var(--gold-500);
-  transform: translateX(3px);
-}
-
-/* ---------- 5. CTA Banner ---------- */
+/* ---------- 4. CTA Banner ---------- */
 .ah-kt-cta {
   position: relative;
   padding-block: clamp(64px, 8vw, 92px);
@@ -734,66 +494,16 @@
   margin: 0 0 28px;
 }
 
-.ah-kt-cta-actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
-}
-
 /* ---------- Responsive Breakpoints ---------- */
 @media (max-width: 1024px) {
-  .ah-kt-strip-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .ah-kt-strip-item {
-    padding: 16px 18px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  }
-
-  .ah-kt-strip-item:nth-child(odd) {
-    padding-left: 0;
-  }
-
-  .ah-kt-strip-item:nth-child(even) {
-    border-right: 0;
-    padding-right: 0;
-  }
-
-  .ah-kt-strip-item:nth-last-child(-n+2) {
-    border-bottom: 0;
-  }
-
-  .ah-kt-split,
-  .ah-kt-channels-inner {
-    grid-template-columns: 1fr;
-  }
-
-  .ah-kt-visit-grid {
+  .ah-kt-split {
     grid-template-columns: 1fr;
   }
 }
 
 @media (max-width: 767px) {
   .ah-kt-hero {
-    min-height: 380px;
-  }
-
-  .ah-kt-strip-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .ah-kt-strip-item,
-  .ah-kt-strip-item:nth-child(odd),
-  .ah-kt-strip-item:nth-child(even) {
-    padding: 14px 0;
-    border-right: 0;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  }
-
-  .ah-kt-strip-item:last-child {
-    border-bottom: 0;
+    min-height: 310px;
   }
 
   .ah-kt-field-row {
@@ -801,29 +511,13 @@
     flex-direction: column;
   }
 
-  .ah-kt-social-grid {
-    grid-template-columns: 1fr;
-  }
-
   .ah-kt-map-frame iframe {
     height: 320px;
-  }
-
-  .ah-kt-cta-actions {
-    width: 100%;
-    flex-direction: column;
-  }
-
-  .ah-kt-cta-actions .btn {
-    width: 100%;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .ah-kt-photo-frame img,
-  .ah-kt-visit-item,
-  .ah-kt-visit-item::before,
-  .ah-kt-social-card,
   .ah-kt-submit-btn {
     transition: none;
   }

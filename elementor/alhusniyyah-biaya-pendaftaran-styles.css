@@ -93,6 +93,11 @@
   background-color: #FAFDFC !important;
 }
 
+/* Ringkasan Total & Diskon Gelombang (MA / SMA Kelas 10) */
+.ah-bp-total-strip {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+}
+
 /* Kotak Catatan Penting Biaya */
 .ah-bp-notes-box {
   border: 1px solid #F0DC9B;

@@ -266,6 +266,25 @@
   background-color: #1F6B54;
 }
 
+/* 4B. Rekapitulasi Data Prestasi (58 Capaian, 2022-2026) */
+.ah-prs-kpi-card {
+  border: 1px solid #DCE7E5;
+  border-top: 3px solid #236167 !important;
+  box-shadow: 0 4px 14px rgba(16, 42, 44, 0.04);
+}
+
+.ah-prs-kpi-gold {
+  border-top-color: #F5C43D !important;
+}
+
+.ah-prs-year-pill .elementor-heading-title {
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 8px;
+  background-color: #F4F8F7;
+  border: 1px solid #DCE7E5;
+}
+
 /* 5. Galeri Dokumentasi Kejuaraan (memakai .ah-gallery-card global + object-position wajah) */
 .ah-prs-gallery-item img {
   object-position: center 25%;
