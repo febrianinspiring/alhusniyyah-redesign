@@ -1,0 +1,4512 @@
+{
+  "content": [
+    {
+      "id": "0ed2a8f",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "min_height": {
+          "unit": "px",
+          "size": 460
+        },
+        "min_height_mobile": {
+          "unit": "px",
+          "size": 380
+        },
+        "flex_direction": "column",
+        "flex_justify_content": "flex-end",
+        "padding": {
+          "unit": "px",
+          "top": "110",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "96",
+          "right": "0",
+          "bottom": "0",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Gedung-Sekolah.webp",
+          "id": ""
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_color": "#102A2C",
+        "css_classes": "ah-hero",
+        "_element_id": "tentang-hero"
+      },
+      "elements": [
+        {
+          "id": "d9d04d9",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1200
+            },
+            "flex_direction": "column",
+            "padding": {
+              "unit": "px",
+              "top": "48",
+              "right": "24",
+              "bottom": "52",
+              "left": "24",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "36",
+              "right": "20",
+              "bottom": "36",
+              "left": "20",
+              "isLinked": false
+            },
+            "css_classes": "ah-hero-content"
+          },
+          "elements": [
+            {
+              "id": "3408246",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 720
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 14,
+                  "column": "14",
+                  "row": "14",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "f3004a3",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p><a href=\"/\">Beranda</a> / <strong>Tentang Ponpes</strong></p>",
+                    "text_color": "rgba(255,255,255,0.78)",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 13
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "_css_classes": "ah-tp-breadcrumb"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "c4feafb",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "PROFIL YAYASAN & PESANTREN",
+                    "header_size": "p",
+                    "title_color": "#F5C43D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "_css_classes": "ah-hero-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "dee4cc3",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Tentang Al Husniyyah",
+                    "header_size": "h1",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 52
+                    },
+                    "typography_font_weight": "800",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.12
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": 42
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 34
+                    },
+                    "_css_classes": "ah-hero-title"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "7824f8d",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Yayasan pendidikan Islam modern di Muncar, Banyuwangi yang mendampingi tumbuh kembang santri secara utuh melalui pembentukan karakter Qur'ani, pendidikan formal berjenjang, dan penguasaan teknologi abad 21.</p>",
+                    "text_color": "rgba(255,255,255,0.88)",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 17
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 15
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "4aebb44",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "background_background": "classic",
+            "background_color": "rgba(16, 42, 44, 0.74)",
+            "css_classes": "ah-hero-strip"
+          },
+          "elements": [
+            {
+              "id": "ff8e76f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "boxed",
+                "boxed_width": {
+                  "unit": "px",
+                  "size": 1200
+                },
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "0",
+                  "right": "24",
+                  "bottom": "0",
+                  "left": "24",
+                  "isLinked": false
+                }
+              },
+              "elements": [
+                {
+                  "id": "72b9a6d",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "24",
+                      "bottom": "20",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "0",
+                      "bottom": "14",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-strip-item"
+                  },
+                  "elements": [
+                    {
+                      "id": "c6ad597",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "BERDIRI SEJAK",
+                        "header_size": "p",
+                        "title_color": "#F5C43D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        },
+                        "_css_classes": "ah-strip-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a701d84",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "2008 di Muncar, Banyuwangi",
+                        "header_size": "p",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "b1e516f",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "24",
+                      "bottom": "20",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "0",
+                      "bottom": "14",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-strip-item"
+                  },
+                  "elements": [
+                    {
+                      "id": "ae113df",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "NAUNGAN YAYASAN",
+                        "header_size": "p",
+                        "title_color": "#F5C43D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        },
+                        "_css_classes": "ah-strip-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0d39e92",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "4 Lembaga Manajemen Tunggal",
+                        "header_size": "p",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "95d35e2",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "24",
+                      "bottom": "20",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "0",
+                      "bottom": "14",
+                      "left": "0",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-strip-item"
+                  },
+                  "elements": [
+                    {
+                      "id": "c498648",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "SISTEM BINAAN",
+                        "header_size": "p",
+                        "title_color": "#F5C43D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        },
+                        "_css_classes": "ah-strip-label"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "49c8c77",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Asrama Modern & Pendidikan Formal",
+                        "header_size": "p",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "600",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b7b2de8",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_direction_mobile": "column",
+        "flex_align_items": "center",
+        "flex_gap": {
+          "unit": "px",
+          "size": 56,
+          "column": "56",
+          "row": "56",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "64",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "css_classes": "ah-section",
+        "_element_id": "jejak-langkah"
+      },
+      "elements": [
+        {
+          "id": "4a9174d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 52
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14,
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "css_classes": "ah-reveal"
+          },
+          "elements": [
+            {
+              "id": "53ac82b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "JEJAK LANGKAH",
+                "header_size": "p",
+                "title_color": "#236167",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                },
+                "_css_classes": "ah-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "450b688",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Jejak Langkah dan Dedikasi Al Husniyyah",
+                "header_size": "h2",
+                "title_color": "#102A2C",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.18
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "c16780f",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Perjalanan Yayasan Al Husniyyah berawal dari komitmen tulus untuk menghadirkan pendidikan yang selaras dengan nilai-nilai Islam dan kebutuhan zaman. Dimulai dengan berdirinya MTs Al Husniyyah pada tahun <strong>2008</strong>, kami terus berkembang hingga meresmikan Pondok Pesantren pada tahun <strong>2022</strong> guna memberikan lingkungan binaan yang aman dan religius.</p><p>Mengikuti kebutuhan santri untuk melangkah lebih jauh, MA Al Husniyyah resmi berdiri pada tahun <strong>2025</strong>. Kini, kami bangga dapat mendampingi tumbuh kembang anak secara utuh, mulai dari pembentukan karakter, hafalan Al-Qur'an, hingga penguasaan teknologi abad 21.</p>",
+                "text_color": "#4A6062",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 16
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.75
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "b7043c7",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "column": "20",
+                  "row": "20",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "css_classes": "ah-tp-story-meta"
+              },
+              "elements": [
+                {
+                  "id": "b5d5aa9",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 50
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "dd8d2ca",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "LOKASI KAMPUS",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        },
+                        "_css_classes": "ah-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "ee9e0c0",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Tembokrejo, Muncar, Banyuwangi, Jawa Timur</strong></p>",
+                        "text_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.45
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "85df381",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 50
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 4,
+                      "column": "4",
+                      "row": "4",
+                      "isLinked": true
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "0223641",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "FOKUS PEMBINAAN",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.4
+                        },
+                        "_css_classes": "ah-eyebrow"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "a9ed016",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p><strong>Karakter Qur'ani, Akademik &amp; Teknologi</strong></p>",
+                        "text_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.45
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "82a453d",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 48
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 10,
+              "column": "10",
+              "row": "10",
+              "isLinked": true
+            },
+            "css_classes": "ah-reveal ah-delay-1"
+          },
+          "elements": [
+            {
+              "id": "02360f2",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Gedung-Sekolah.webp",
+                  "id": "",
+                  "alt": "Gedung utama Pondok Pesantren Modern Al Husniyyah Banyuwangi"
+                },
+                "image_size": "full",
+                "width": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "_css_classes": "ah-invest-frame"
+              },
+              "elements": []
+            },
+            {
+              "id": "909fcc8",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Lingkungan kampus terpadu Yayasan Pondok Pesantren Modern Al Husniyyah.</p>",
+                "text_color": "#4A6062",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 14
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.5
+                }
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2091eec",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "0",
+          "bottom": "88",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F4F8F7",
+        "css_classes": "ah-section ah-tp-section-mint",
+        "_element_id": "sejarah"
+      },
+      "elements": [
+        {
+          "id": "5ea820c",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1200
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 40,
+              "column": "40",
+              "row": "40",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "20",
+              "bottom": "0",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "41e08c9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 680
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "css_classes": "ah-reveal"
+              },
+              "elements": [
+                {
+                  "id": "c82535c",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "LINI MASA YAYASAN",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "_css_classes": "ah-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "4ac6a13",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Sejarah Perjalanan Yayasan",
+                    "header_size": "h2",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 38
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": 32
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 28
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "493b428",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Tiga tonggak penting yang menandai pertumbuhan Yayasan Al Husniyyah dari madrasah pertama hingga ekosistem pendidikan pesantren modern berjenjang.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "570a5d3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_mobile": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "css_classes": "ah-tp-timeline"
+              },
+              "elements": [
+                {
+                  "id": "6cbf4aa",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 14,
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "32",
+                      "bottom": "38",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "22",
+                      "bottom": "28",
+                      "left": "22",
+                      "isLinked": false
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-milestone ah-reveal"
+                  },
+                  "elements": [
+                    {
+                      "id": "410a98f",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_justify_content": "space-between",
+                        "flex_align_items": "center",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f5f2a6e",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "2008",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 32
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.0
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ac3a9c7",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Tonggak 01",
+                            "header_size": "p",
+                            "title_color": "#164247",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.2
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-step-tag"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "766a13f",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pendirian MTs Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "33032ee",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Memulai langkah awal pendidikan formal tingkat menengah pertama untuk memberikan fondasi ilmu agama dan akademik yang kuat bagi masyarakat.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "f2acc7e",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 14,
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "32",
+                      "bottom": "38",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "22",
+                      "bottom": "28",
+                      "left": "22",
+                      "isLinked": false
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-milestone ah-reveal ah-delay-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "4c37abf",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_justify_content": "space-between",
+                        "flex_align_items": "center",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "648342b",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "2022",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 32
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.0
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "cc4708d",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Tonggak 02",
+                            "header_size": "p",
+                            "title_color": "#164247",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.2
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-step-tag"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "397e854",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pendirian PPM Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "44f3658",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Menjawab kekhawatiran orang tua terhadap pergaulan anak dengan menyediakan lingkungan pesantren modern yang bersih, aman, dan berkarakter.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "4cfa712",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 14,
+                      "column": "14",
+                      "row": "14",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "36",
+                      "right": "32",
+                      "bottom": "38",
+                      "left": "32",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "22",
+                      "bottom": "28",
+                      "left": "22",
+                      "isLinked": false
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-milestone ah-reveal ah-delay-2"
+                  },
+                  "elements": [
+                    {
+                      "id": "69f62a3",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "row",
+                        "flex_justify_content": "space-between",
+                        "flex_align_items": "center",
+                        "padding": {
+                          "unit": "px",
+                          "top": "0",
+                          "right": "0",
+                          "bottom": "8",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "c06de21",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "2025",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 32
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.0
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "03e8300",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Tonggak 03",
+                            "header_size": "p",
+                            "title_color": "#164247",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.2
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-step-tag"
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "baf1bd6",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pendirian MA Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f5d44e7",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Melengkapi jenjang pendidikan menengah atas berbasis digital learning dan pembelajaran eksperimental untuk mencetak lulusan yang siap bersaing.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 15
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.7
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "d21d663",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "boxed",
+        "boxed_width": {
+          "unit": "px",
+          "size": 1200
+        },
+        "flex_direction": "row",
+        "flex_direction_tablet": "column",
+        "flex_direction_mobile": "column",
+        "flex_align_items": "flex-start",
+        "flex_gap": {
+          "unit": "px",
+          "size": 56,
+          "column": "56",
+          "row": "56",
+          "isLinked": true
+        },
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "24",
+          "bottom": "88",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "64",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#FFFFFF",
+        "css_classes": "ah-section",
+        "_element_id": "visi-misi"
+      },
+      "elements": [
+        {
+          "id": "39382b2",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 44
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 16,
+              "column": "16",
+              "row": "16",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "44",
+              "right": "38",
+              "bottom": "44",
+              "left": "38",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "32",
+              "right": "24",
+              "bottom": "32",
+              "left": "24",
+              "isLinked": false
+            },
+            "border_radius": {
+              "unit": "px",
+              "top": "20",
+              "right": "20",
+              "bottom": "20",
+              "left": "20",
+              "isLinked": true
+            },
+            "background_background": "gradient",
+            "background_color": "#102A2C",
+            "background_color_b": "#236167",
+            "background_gradient_angle": {
+              "unit": "deg",
+              "size": 155
+            },
+            "css_classes": "ah-tp-vision-panel ah-reveal"
+          },
+          "elements": [
+            {
+              "id": "d3798b9",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "ARAH & CITA-CITA",
+                "header_size": "p",
+                "title_color": "#F5C43D",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                },
+                "_css_classes": "ah-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "40db162",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Visi Yayasan",
+                "header_size": "h2",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 36
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.18
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "d1a844f",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 48
+                },
+                "background_background": "classic",
+                "background_color": "#F5C43D",
+                "css_classes": "ah-tp-vision-bar"
+              },
+              "elements": []
+            },
+            {
+              "id": "f0db2af",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "“Menjadi Lembaga Pendidikan Unggulan yang Mencetak Generasi Unggul Berkarakter Qurani”",
+                "header_size": "p",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 26
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.38
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 22
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "fc4335b",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "padding": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "8",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "css_classes": "ah-tp-vision-note"
+              },
+              "elements": [
+                {
+                  "id": "d24d2a8",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Menjadi kompas seluruh unit pendidikan dan pengasuhan santri di bawah naungan Yayasan Al Husniyyah.</p>",
+                    "text_color": "rgba(255,255,255,0.8)",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.65
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "c1bb8e7",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "full",
+            "width": {
+              "unit": "%",
+              "size": 56
+            },
+            "width_tablet": {
+              "unit": "%",
+              "size": 100
+            },
+            "width_mobile": {
+              "unit": "%",
+              "size": 100
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 14,
+              "column": "14",
+              "row": "14",
+              "isLinked": true
+            },
+            "css_classes": "ah-reveal ah-delay-1"
+          },
+          "elements": [
+            {
+              "id": "ca218a1",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "KOMITMEN PENGELOLAAN",
+                "header_size": "p",
+                "title_color": "#236167",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                },
+                "_css_classes": "ah-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "fce9ea8",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "5 Misi Yayasan",
+                "header_size": "h2",
+                "title_color": "#102A2C",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.18
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                }
+              },
+              "elements": []
+            },
+            {
+              "id": "eb0b3f9",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 0,
+                  "column": "0",
+                  "row": "0",
+                  "isLinked": true
+                },
+                "margin": {
+                  "unit": "px",
+                  "top": "12",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "css_classes": "ah-tp-mission-list"
+              },
+              "elements": [
+                {
+                  "id": "c050822",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 16,
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "12",
+                      "bottom": "20",
+                      "left": "12",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "4",
+                      "bottom": "16",
+                      "left": "4",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-tp-mission-row"
+                  },
+                  "elements": [
+                    {
+                      "id": "90d352e",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 44
+                        },
+                        "flex_shrink": "0",
+                        "padding": {
+                          "unit": "px",
+                          "top": "3",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "9812ec9",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "01",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 14
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.3
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "3f66aa4",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 4,
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "43ce77c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Menjaga Standar Kualitas",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "ce74554",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Menjalankan pengelolaan sekolah berstandar tinggi yang berorientasi pada kualitas.</p>",
+                            "text_color": "#4A6062",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 15
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.65
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "ace9f3a",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 16,
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "12",
+                      "bottom": "20",
+                      "left": "12",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "4",
+                      "bottom": "16",
+                      "left": "4",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-tp-mission-row"
+                  },
+                  "elements": [
+                    {
+                      "id": "6742903",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 44
+                        },
+                        "flex_shrink": "0",
+                        "padding": {
+                          "unit": "px",
+                          "top": "3",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "51ef20c",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "02",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 14
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.3
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "63dc8db",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 4,
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "f61d5e3",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Menciptakan Suasana Belajar Ramah Anak",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "326589f",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Menyediakan pembelajaran yang aktif, aman, dan nyaman sesuai kebutuhan siswa.</p>",
+                            "text_color": "#4A6062",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 15
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.65
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "bb2cb10",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 16,
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "12",
+                      "bottom": "20",
+                      "left": "12",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "4",
+                      "bottom": "16",
+                      "left": "4",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-tp-mission-row"
+                  },
+                  "elements": [
+                    {
+                      "id": "482c96f",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 44
+                        },
+                        "flex_shrink": "0",
+                        "padding": {
+                          "unit": "px",
+                          "top": "3",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "6597119",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "03",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 14
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.3
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "e00e77a",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 4,
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "5a2416d",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Membina Tenaga Pendidik yang Islami",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "fef8f47",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Membina tenaga pendidik agar profesional, kompeten, dan berkepribadian Islami.</p>",
+                            "text_color": "#4A6062",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 15
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.65
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "264ed8e",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 16,
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "12",
+                      "bottom": "20",
+                      "left": "12",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "4",
+                      "bottom": "16",
+                      "left": "4",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-tp-mission-row"
+                  },
+                  "elements": [
+                    {
+                      "id": "cb5ac28",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 44
+                        },
+                        "flex_shrink": "0",
+                        "padding": {
+                          "unit": "px",
+                          "top": "3",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "96c8fb4",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "04",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 14
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.3
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "95c10ea",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 4,
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "393c6ef",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Mengutamakan Layanan Terbaik",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "843498c",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Memberikan layanan yang responsif dan mengutamakan kepuasan keluarga besar sekolah.</p>",
+                            "text_color": "#4A6062",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 15
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.65
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "db96ec4",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "flex_direction": "row",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 16,
+                      "column": "16",
+                      "row": "16",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "20",
+                      "right": "12",
+                      "bottom": "20",
+                      "left": "12",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "4",
+                      "bottom": "16",
+                      "left": "4",
+                      "isLinked": false
+                    },
+                    "css_classes": "ah-tp-mission-row"
+                  },
+                  "elements": [
+                    {
+                      "id": "2142fea",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 44
+                        },
+                        "flex_shrink": "0",
+                        "padding": {
+                          "unit": "px",
+                          "top": "3",
+                          "right": "0",
+                          "bottom": "0",
+                          "left": "0",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "2b4f6a0",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "05",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 14
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.3
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    },
+                    {
+                      "id": "2a6be74",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 4,
+                          "column": "4",
+                          "row": "4",
+                          "isLinked": true
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "18f87dd",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Membangun Kolaborasi Pendidikan",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "0c67702",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Bermitra dengan berbagai lembaga terpercaya untuk terus meningkatkan kualitas pendidikan.</p>",
+                            "text_color": "#4A6062",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 15
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.65
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "f7a5b5d",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "92",
+          "right": "0",
+          "bottom": "92",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "gradient",
+        "background_color": "#102A2C",
+        "background_color_b": "#236167",
+        "background_gradient_angle": {
+          "unit": "deg",
+          "size": 155
+        },
+        "css_classes": "ah-section-teal",
+        "_element_id": "lembaga"
+      },
+      "elements": [
+        {
+          "id": "8176c81",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1200
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 40,
+              "column": "40",
+              "row": "40",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "20",
+              "bottom": "0",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "ea63d4e",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 680
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_align_items": "center",
+                "align_self": "center",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "css_classes": "ah-reveal"
+              },
+              "elements": [
+                {
+                  "id": "bbf74ba",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "EKOSISTEM PENDIDIKAN",
+                    "header_size": "p",
+                    "title_color": "#F5C43D",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "align": "center",
+                    "_css_classes": "ah-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "85a2411",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Empat Lembaga di Yayasan Al Husniyyah",
+                    "header_size": "h2",
+                    "title_color": "#FFFFFF",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 38
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": 32
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 28
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "dfe98c1",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Sinergi asrama pesantren modern dan jenjang sekolah formal dari tingkat menengah pertama hingga menengah atas dalam satu lingkungan binaan.</p>",
+                    "text_color": "rgba(255,255,255,0.82)",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    },
+                    "align": "center"
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "757b484",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "column": "20",
+                  "row": "20",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "31ac3e8",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 12,
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "24",
+                      "bottom": "28",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-unit-card ah-reveal"
+                  },
+                  "elements": [
+                    {
+                      "id": "d852c11",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Pondok-Pesantren-Al-Husniyyah.webp",
+                          "id": "",
+                          "alt": "Logo Pondok Pesantren Modern Al Husniyyah"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 68
+                        },
+                        "align": "left"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "75eb1b8",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Asrama 24 Jam",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase",
+                        "_css_classes": "ah-unit-tag"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e98ae31",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Pondok Pesantren Modern",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "946dfbe",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Wadah asrama (boarding) utama tempat santri dibina dalam hafalan Al-Qur'an (Tahfidz/Tahsin), kajian kitab kuning, bina karakter mandiri, serta pembiasaan ibadah 24 jam.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "51a86a4",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 12,
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "24",
+                      "bottom": "28",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-unit-card ah-reveal ah-delay-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "2e0c30f",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/MTs-Unggulan-Al-Husniyyah.webp",
+                          "id": "",
+                          "alt": "Logo MTs Al Ishlah"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 68
+                        },
+                        "align": "left"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "fd61ca0",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Menengah Pertama",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase",
+                        "_css_classes": "ah-unit-tag"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "eed7876",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "MTs Al Ishlah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "14d38a7",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Sekolah formal jenjang menengah pertama berbasis madrasah yang memadukan Kurikulum Nasional Kemenag/Kemdikbud dengan penguatan bahasa dan sains.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ed7d258",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 12,
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "24",
+                      "bottom": "28",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-unit-card ah-reveal ah-delay-2"
+                  },
+                  "elements": [
+                    {
+                      "id": "967a0aa",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/SMP-Islam-Al-Husniyyah.webp",
+                          "id": "",
+                          "alt": "Logo SMP Islam Al Husniyyah"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 68
+                        },
+                        "align": "left"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "b0539f9",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Menengah Pertama",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase",
+                        "_css_classes": "ah-unit-tag"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0439d45",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "SMP Islam Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "8986d1e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Pilihan sekolah formal SMP berbasis nilai-nilai Islam bagi siswa yang ingin fokus pada kurikulum umum dengan lingkungan belajar yang aman dan berakhlak.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "a731a52",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.5
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_align_items": "flex-start",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 12,
+                      "column": "12",
+                      "row": "12",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "24",
+                      "bottom": "28",
+                      "left": "24",
+                      "isLinked": false
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-unit-card ah-reveal ah-delay-3"
+                  },
+                  "elements": [
+                    {
+                      "id": "baf38ca",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Madrasah-Aliyah-Al-Husniyyah.webp",
+                          "id": "",
+                          "alt": "Logo MA Al Husniyyah"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "px",
+                          "size": 68
+                        },
+                        "align": "left"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "32e9dc6",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Menengah Atas",
+                        "header_size": "p",
+                        "title_color": "#236167",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.2
+                        },
+                        "typography_text_transform": "uppercase",
+                        "_css_classes": "ah-unit-tag"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "48e50dd",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "MA Al Husniyyah",
+                        "header_size": "h3",
+                        "title_color": "#102A2C",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 18
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "f95e8b9",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Jenjang lanjutan setara SMA yang dibekali pembelajaran berbasis teknologi abad 21, experiment learning, dan persiapan karir/studi lanjut ke perguruan tinggi.</p>",
+                        "text_color": "#4A6062",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "1f2ca94",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_direction_tablet": "column",
+                "flex_direction_mobile": "column",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "center",
+                "flex_align_items_tablet": "flex-start",
+                "flex_align_items_mobile": "flex-start",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 24,
+                  "column": "24",
+                  "row": "24",
+                  "isLinked": true
+                },
+                "padding": {
+                  "unit": "px",
+                  "top": "32",
+                  "right": "0",
+                  "bottom": "0",
+                  "left": "0",
+                  "isLinked": false
+                },
+                "css_classes": "ah-tp-units-footer ah-reveal"
+              },
+              "elements": [
+                {
+                  "id": "30f7450",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 68
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    }
+                  },
+                  "elements": [
+                    {
+                      "id": "ad8881e",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Seluruh lembaga berada di bawah pengelolaan manajemen tunggal Yayasan Al Husniyyah, memastikan kualitas pengasuhan, fasilitas, dan kurikulum berjalan secara berkesinambungan.</p>",
+                        "text_color": "rgba(255,255,255,0.86)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.65
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "ce184d8",
+                  "elType": "widget",
+                  "widgetType": "button",
+                  "settings": {
+                    "text": "Lihat Program Pendidikan",
+                    "link": {
+                      "url": "/program-pendidikan",
+                      "is_external": "",
+                      "nofollow": ""
+                    },
+                    "align": "left",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 15
+                    },
+                    "typography_font_weight": "700",
+                    "button_text_color": "#102A2C",
+                    "background_color": "#F5C43D",
+                    "button_background_hover_color": "#DDA91F",
+                    "hover_color": "#102A2C",
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "10",
+                      "right": "10",
+                      "bottom": "10",
+                      "left": "10",
+                      "isLinked": true
+                    },
+                    "text_padding": {
+                      "unit": "px",
+                      "top": "14",
+                      "right": "26",
+                      "bottom": "14",
+                      "left": "26",
+                      "isLinked": false
+                    },
+                    "selected_icon": {
+                      "value": "fas fa-arrow-right",
+                      "library": "fa-solid"
+                    },
+                    "icon_align": "right",
+                    "icon_indent": {
+                      "unit": "px",
+                      "size": 10
+                    },
+                    "_css_classes": "ah-btn-gold"
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec533f0",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "88",
+          "right": "0",
+          "bottom": "88",
+          "left": "0",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "0",
+          "bottom": "64",
+          "left": "0",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_color": "#F4F8F7",
+        "css_classes": "ah-section ah-tp-section-mint",
+        "_element_id": "pengasuh"
+      },
+      "elements": [
+        {
+          "id": "b9623f8",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 1200
+            },
+            "flex_direction": "column",
+            "flex_gap": {
+              "unit": "px",
+              "size": 36,
+              "column": "36",
+              "row": "36",
+              "isLinked": true
+            },
+            "padding": {
+              "unit": "px",
+              "top": "0",
+              "right": "24",
+              "bottom": "0",
+              "left": "24",
+              "isLinked": false
+            },
+            "padding_mobile": {
+              "unit": "px",
+              "top": "0",
+              "right": "20",
+              "bottom": "0",
+              "left": "20",
+              "isLinked": false
+            }
+          },
+          "elements": [
+            {
+              "id": "e2b818a",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "width": {
+                  "unit": "px",
+                  "size": 680
+                },
+                "width_mobile": {
+                  "unit": "%",
+                  "size": 100
+                },
+                "flex_direction": "column",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 12,
+                  "column": "12",
+                  "row": "12",
+                  "isLinked": true
+                },
+                "css_classes": "ah-reveal"
+              },
+              "elements": [
+                {
+                  "id": "9053792",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "KEPEMIMPINAN & PENGASUHAN",
+                    "header_size": "p",
+                    "title_color": "#236167",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Montserrat",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 12
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.4
+                    },
+                    "_css_classes": "ah-eyebrow"
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "ca7f952",
+                  "elType": "widget",
+                  "widgetType": "heading",
+                  "settings": {
+                    "title": "Struktur Pengasuh Yayasan Al Husniyyah",
+                    "header_size": "h2",
+                    "title_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 38
+                    },
+                    "typography_font_weight": "700",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.18
+                    },
+                    "typography_font_size_tablet": {
+                      "unit": "px",
+                      "size": 32
+                    },
+                    "typography_font_size_mobile": {
+                      "unit": "px",
+                      "size": 28
+                    }
+                  },
+                  "elements": []
+                },
+                {
+                  "id": "8aa8a17",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Jajaran pendiri, pimpinan, dan pengelola pendidikan yang membimbing santri dengan keteladanan serta standar pengasuhan Islami.</p>",
+                    "text_color": "#4A6062",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_font_weight": "400",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            },
+            {
+              "id": "50cc295",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "flex_direction": "row",
+                "flex_wrap": "wrap",
+                "flex_justify_content": "space-between",
+                "flex_align_items": "stretch",
+                "flex_gap": {
+                  "unit": "px",
+                  "size": 20,
+                  "column": "20",
+                  "row": "20",
+                  "isLinked": true
+                }
+              },
+              "elements": [
+                {
+                  "id": "476ef6b",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.2
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-leader-card ah-reveal"
+                  },
+                  "elements": [
+                    {
+                      "id": "e647314",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Pendiri-Yayasan-Al-Husniyyah.webp",
+                          "id": "",
+                          "alt": "Pendiri Yayasan Al Husniyyah"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "%",
+                          "size": 100
+                        },
+                        "_css_classes": "ah-tp-leader-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "c97bdf5",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 6,
+                          "column": "6",
+                          "row": "6",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "20",
+                          "right": "20",
+                          "bottom": "24",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "56f41a9",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Dewan Pendiri",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.45
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-leader-role"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "810815a",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Pendiri Yayasan Al Husniyyah",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "424b2c7",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.2
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-leader-card ah-reveal ah-delay-1"
+                  },
+                  "elements": [
+                    {
+                      "id": "98ec8c5",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Ir.-H.-Djoko-Prayogo-e1789324856691.webp",
+                          "id": "",
+                          "alt": "Ir. H. Djoko Prayogo, Pimpinan Al Husniyyah Islamic Boarding School"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "%",
+                          "size": 100
+                        },
+                        "_css_classes": "ah-tp-leader-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "d447c41",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 6,
+                          "column": "6",
+                          "row": "6",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "20",
+                          "right": "20",
+                          "bottom": "24",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "92527d8",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Pimpinan Al Husniyyah Islamic Boarding School",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.45
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-leader-role"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "edb19cc",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Ir. H. Djoko Prayogo",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "fdedb45",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.2
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-leader-card ah-reveal ah-delay-2"
+                  },
+                  "elements": [
+                    {
+                      "id": "10ffe2e",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Dra.-Hj.-Eka-Susiyanti--e1789324948784.webp",
+                          "id": "",
+                          "alt": "Dra. Hj. Eka Susiyanti, Pimpinan Al Husniyyah Islamic Boarding School"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "%",
+                          "size": 100
+                        },
+                        "_css_classes": "ah-tp-leader-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "0bc5e32",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 6,
+                          "column": "6",
+                          "row": "6",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "20",
+                          "right": "20",
+                          "bottom": "24",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "919d7d6",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Pimpinan Al Husniyyah Islamic Boarding School",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.45
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-leader-role"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "22b8d9e",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Dra. Hj. Eka Susiyanti",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "8d68e1c",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 23.2
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 48
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 0,
+                      "column": "0",
+                      "row": "0",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "left": "0",
+                      "isLinked": true
+                    },
+                    "border_radius": {
+                      "unit": "px",
+                      "top": "16",
+                      "right": "16",
+                      "bottom": "16",
+                      "left": "16",
+                      "isLinked": true
+                    },
+                    "background_background": "classic",
+                    "background_color": "#FFFFFF",
+                    "css_classes": "ah-tp-leader-card ah-reveal ah-delay-3"
+                  },
+                  "elements": [
+                    {
+                      "id": "cec1bc9",
+                      "elType": "widget",
+                      "widgetType": "image",
+                      "settings": {
+                        "image": {
+                          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/09/Zahrotinnisa-S.Si_.-M.Pd_-e1789324969450.webp",
+                          "id": "",
+                          "alt": "Zahrotinnisa, S.Si., M.Pd., Kepala Bidang Pendidikan"
+                        },
+                        "image_size": "full",
+                        "width": {
+                          "unit": "%",
+                          "size": 100
+                        },
+                        "_css_classes": "ah-tp-leader-photo"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "176a985",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 6,
+                          "column": "6",
+                          "row": "6",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "20",
+                          "right": "20",
+                          "bottom": "24",
+                          "left": "20",
+                          "isLinked": false
+                        }
+                      },
+                      "elements": [
+                        {
+                          "id": "aa10dac",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Kepala Bidang Pendidikan",
+                            "header_size": "p",
+                            "title_color": "#236167",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Montserrat",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 11
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.45
+                            },
+                            "typography_text_transform": "uppercase",
+                            "_css_classes": "ah-tp-leader-role"
+                          },
+                          "elements": []
+                        },
+                        {
+                          "id": "eb483b3",
+                          "elType": "widget",
+                          "widgetType": "heading",
+                          "settings": {
+                            "title": "Zahrotinnisa, S.Si., M.Pd.",
+                            "header_size": "h3",
+                            "title_color": "#102A2C",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 17
+                            },
+                            "typography_font_weight": "700",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.35
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "926fda3",
+              "elType": "container",
+              "isInner": true,
+              "settings": {
+                "content_width": "full",
+                "padding": {
+                  "unit": "px",
+                  "top": "24",
+                  "right": "28",
+                  "bottom": "24",
+                  "left": "28",
+                  "isLinked": false
+                },
+                "padding_mobile": {
+                  "unit": "px",
+                  "top": "20",
+                  "right": "20",
+                  "bottom": "20",
+                  "left": "20",
+                  "isLinked": false
+                },
+                "border_radius": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "14",
+                  "bottom": "14",
+                  "left": "14",
+                  "isLinked": true
+                },
+                "background_background": "classic",
+                "background_color": "#FFFFFF",
+                "css_classes": "ah-tp-leaders-quote ah-reveal"
+              },
+              "elements": [
+                {
+                  "id": "4619aab",
+                  "elType": "widget",
+                  "widgetType": "text-editor",
+                  "settings": {
+                    "editor": "<p>Didampingi oleh pimpinan dan jajaran pendidik yang profesional, kompeten, serta berkepribadian Islami untuk membina santri secara utuh dan berakhlak mulia.</p>",
+                    "text_color": "#102A2C",
+                    "typography_typography": "custom",
+                    "typography_font_family": "Plus Jakarta Sans",
+                    "typography_font_size": {
+                      "unit": "px",
+                      "size": 16
+                    },
+                    "typography_font_weight": "500",
+                    "typography_line_height": {
+                      "unit": "em",
+                      "size": 1.7
+                    }
+                  },
+                  "elements": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bda57bb",
+      "elType": "container",
+      "isInner": false,
+      "settings": {
+        "content_width": "full",
+        "padding": {
+          "unit": "px",
+          "top": "84",
+          "right": "24",
+          "bottom": "84",
+          "left": "24",
+          "isLinked": false
+        },
+        "padding_mobile": {
+          "unit": "px",
+          "top": "64",
+          "right": "20",
+          "bottom": "64",
+          "left": "20",
+          "isLinked": false
+        },
+        "background_background": "classic",
+        "background_image": {
+          "url": "https://alhusniyyah.ponpes.id/wp-content/uploads/2026/08/kegiatan-upacara-di-halaman-sekolah.webp",
+          "id": ""
+        },
+        "background_position": "center center",
+        "background_size": "cover",
+        "background_color": "#102A2C",
+        "css_classes": "ah-cta-banner",
+        "_element_id": "pendaftaran"
+      },
+      "elements": [
+        {
+          "id": "985a7c8",
+          "elType": "container",
+          "isInner": true,
+          "settings": {
+            "content_width": "boxed",
+            "boxed_width": {
+              "unit": "px",
+              "size": 760
+            },
+            "flex_direction": "column",
+            "flex_align_items": "center",
+            "flex_gap": {
+              "unit": "px",
+              "size": 16,
+              "column": "16",
+              "row": "16",
+              "isLinked": true
+            },
+            "css_classes": "ah-reveal"
+          },
+          "elements": [
+            {
+              "id": "d3277cf",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "PENERIMAAN SANTRI BARU",
+                "header_size": "p",
+                "title_color": "#F5C43D",
+                "typography_typography": "custom",
+                "typography_font_family": "Montserrat",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 12
+                },
+                "typography_font_weight": "700",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.4
+                },
+                "align": "center",
+                "_css_classes": "ah-eyebrow"
+              },
+              "elements": []
+            },
+            {
+              "id": "f440f8b",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Pendaftaran Santri Baru Tahun Ajaran Baru Telah Dibuka!",
+                "header_size": "h2",
+                "title_color": "#FFFFFF",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 38
+                },
+                "typography_font_weight": "800",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.18
+                },
+                "typography_font_size_tablet": {
+                  "unit": "px",
+                  "size": 32
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 28
+                },
+                "align": "center"
+              },
+              "elements": []
+            },
+            {
+              "id": "f92ded1",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "<p>Siapkan Masa Depan Qur'ani &amp; Berprestasi Putra-Putri Anda Bersama Al Husniyyah</p>",
+                "text_color": "rgba(255,255,255,0.88)",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 17
+                },
+                "typography_font_weight": "400",
+                "typography_line_height": {
+                  "unit": "em",
+                  "size": 1.7
+                },
+                "typography_font_size_mobile": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "align": "center"
+              },
+              "elements": []
+            },
+            {
+              "id": "55722dc",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Daftar PPDB Sekarang",
+                "link": {
+                  "url": "/pendaftaran",
+                  "is_external": "",
+                  "nofollow": ""
+                },
+                "align": "center",
+                "typography_typography": "custom",
+                "typography_font_family": "Plus Jakarta Sans",
+                "typography_font_size": {
+                  "unit": "px",
+                  "size": 15
+                },
+                "typography_font_weight": "700",
+                "button_text_color": "#102A2C",
+                "background_color": "#F5C43D",
+                "button_background_hover_color": "#DDA91F",
+                "hover_color": "#102A2C",
+                "border_radius": {
+                  "unit": "px",
+                  "top": "10",
+                  "right": "10",
+                  "bottom": "10",
+                  "left": "10",
+                  "isLinked": true
+                },
+                "text_padding": {
+                  "unit": "px",
+                  "top": "14",
+                  "right": "26",
+                  "bottom": "14",
+                  "left": "26",
+                  "isLinked": false
+                },
+                "selected_icon": {
+                  "value": "fas fa-arrow-right",
+                  "library": "fa-solid"
+                },
+                "icon_align": "right",
+                "icon_indent": {
+                  "unit": "px",
+                  "size": 10
+                },
+                "_css_classes": "ah-btn-gold"
+              },
+              "elements": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "page_settings": [],
+  "version": "0.4",
+  "title": "Tentang Ponpes — Pondok Pesantren Modern Al Husniyyah (Body Only)",
+  "type": "page"
+}

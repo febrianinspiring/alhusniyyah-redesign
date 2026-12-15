@@ -1,0 +1,190 @@
+/* ==========================================================================
+   Pondok Pesantren Modern Al Husniyyah — CSS Tambahan Halaman Fasilitas
+   Pasang di: WPCode -> Add Snippet -> CSS Snippet -> Site Wide Header
+   (Atau gabungkan ke snippet CSS Al Husniyyah jika diinginkan)
+   Aman untuk Elementor Free & Pro (tanpa wildcard font yang merusak eicon)
+   ========================================================================== */
+
+/* Explicit typography scoping khusus halaman Fasilitas */
+.ah-fas-hero h1, .ah-fas-hero h2, .ah-fas-hero h3, .ah-fas-hero p, .ah-fas-hero a, .ah-fas-hero button {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* 1. Editorial Split Hero (menggunakan pola Rub el Hizb tanpa bentrok slideshow .ah-hero) */
+.ah-fas-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.ah-fas-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.055;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.ah-fas-hero > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* 3-Photo Editorial Collage */
+.ah-fas-collage-main img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 18px 40px rgba(16, 42, 44, 0.28);
+  transition: transform 600ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-fas-collage-thumb img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.24);
+  transition: transform 600ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-fas-collage-main:hover img,
+.ah-fas-collage-thumb:hover img {
+  transform: scale(1.04);
+}
+
+/* 2. Pendidikan Modern Spec Strip */
+.ah-fas-media-inset {
+  align-self: flex-end;
+  margin-top: -54px !important;
+  position: relative;
+  z-index: 2;
+}
+
+.ah-fas-media-inset img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-top: 4px solid #F5C43D;
+  box-shadow: 0 12px 30px rgba(16, 42, 44, 0.12);
+}
+
+.ah-fas-spec-grid {
+  border-top: 1px solid #DCE7E5;
+}
+
+.ah-fas-spec-icon .elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background-color: #F4F8F7;
+  border: 1px solid #DCE7E5;
+}
+
+/* 3. 3 Pilar Fasilitas Cards */
+.ah-fas-pillar-top {
+  border-bottom: 1px solid #DCE7E5;
+}
+
+.ah-fas-pillar-num .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background-color: #F4F8F7;
+  border: 1px solid #DCE7E5;
+  letter-spacing: 0.1em;
+}
+
+.ah-fas-pillar-icon .elementor-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #FEF7E0;
+}
+
+/* 4. Fasilitas Sekolah 4x2 Photo Cards */
+.ah-fas-school-card {
+  overflow: hidden;
+  border: 1px solid #DCE7E5;
+  box-shadow: 0 4px 16px rgba(16, 42, 44, 0.05);
+  transition: transform 300ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)), box-shadow 300ms ease, border-color 300ms ease;
+}
+
+.ah-fas-school-card:hover {
+  transform: translateY(-5px);
+  border-color: #236167;
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.1);
+}
+
+.ah-fas-school-img .elementor-image {
+  overflow: hidden;
+}
+
+.ah-fas-school-img img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 550ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-fas-school-card:hover .ah-fas-school-img img {
+  transform: scale(1.06);
+}
+
+/* 5. Fasilitas Pesantren 2x2 Editorial Cards */
+.ah-fas-pesantren-card {
+  overflow: hidden;
+  border: 1px solid #DCE7E5;
+  transition: transform 300ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)), box-shadow 300ms ease, border-color 300ms ease;
+}
+
+.ah-fas-pesantren-card:hover {
+  transform: translateY(-5px);
+  border-color: #236167;
+  box-shadow: 0 16px 36px rgba(16, 42, 44, 0.1);
+}
+
+.ah-fas-pesantren-img .elementor-image {
+  overflow: hidden;
+}
+
+.ah-fas-pesantren-img img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  width: 100%;
+  transition: transform 600ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-fas-pesantren-card:hover .ah-fas-pesantren-img img {
+  transform: scale(1.04);
+}
+
+/* Responsive Overrides */
+@media (max-width: 767px) {
+  .ah-fas-media-inset {
+    width: 100% !important;
+    margin-top: 0 !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-fas-collage-main img,
+  .ah-fas-collage-thumb img,
+  .ah-fas-school-card,
+  .ah-fas-school-img img,
+  .ah-fas-pesantren-card,
+  .ah-fas-pesantren-img img {
+    transition: none !important;
+    transform: none !important;
+  }
+}

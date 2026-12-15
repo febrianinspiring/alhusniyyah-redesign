@@ -1,0 +1,177 @@
+/* ==========================================================================
+   Halaman Tentang Ponpes — CSS Tambahan Elementor Free (WPCode)
+   Pasang di: WPCode -> Add Snippet -> CSS Snippet (atau gabungkan ke CSS global)
+   Melengkapi alhusniyyah-additional-styles.css tanpa wildcard font (aman eicon)
+   ========================================================================== */
+
+/* Breadcrumb di subpage hero */
+.ah-tp-breadcrumb p,
+.ah-tp-breadcrumb a {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.ah-tp-breadcrumb a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.ah-tp-breadcrumb a:hover {
+  color: var(--ah-gold-500, #F5C43D);
+}
+
+/* Meta divider di bawah paragraf Jejak Langkah */
+.ah-tp-story-meta {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+/* Architectural Timeline (Sejarah Perjalanan Yayasan) */
+.ah-tp-timeline {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-left: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-tp-milestone {
+  position: relative;
+  border-right: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: background-color 280ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-tp-milestone::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background-color: var(--ah-teal-700, #236167);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 320ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-tp-milestone:hover {
+  background-color: #FAFDFC !important;
+}
+
+.ah-tp-milestone:hover::before {
+  transform: scaleX(1);
+}
+
+.ah-tp-step-tag .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background-color: #FEF7E0;
+  letter-spacing: 0.08em;
+}
+
+/* Visi Panel (Dark Teal Manifesto + Rub el Hizb subtle pattern) */
+.ah-tp-vision-panel {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(16, 42, 44, 0.14);
+}
+
+.ah-tp-vision-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.ah-tp-vision-panel > * {
+  position: relative;
+  z-index: 2;
+}
+
+.ah-tp-vision-bar {
+  height: 4px !important;
+  min-height: 4px !important;
+  border-radius: 2px;
+}
+
+.ah-tp-vision-note {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* 5 Misi List (Divided editorial rows) */
+.ah-tp-mission-list {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+.ah-tp-mission-row {
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+  transition: background-color 180ms ease;
+}
+
+.ah-tp-mission-row:hover {
+  background-color: var(--ah-surface-mint, #F4F8F7);
+}
+
+/* Footer strip di dalam section Empat Lembaga */
+.ah-tp-units-footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Struktur Pengasuh Portrait Cards */
+.ah-tp-leader-card {
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  box-shadow: 0 4px 16px rgba(16, 42, 44, 0.05);
+  transition: transform 320ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1)), box-shadow 320ms ease, border-color 220ms ease;
+}
+
+.ah-tp-leader-card:hover {
+  transform: translateY(-5px);
+  border-color: #BFD4D1;
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.10);
+}
+
+.ah-tp-leader-photo .elementor-image {
+  overflow: hidden;
+  background-color: #E7F0EE;
+}
+
+.ah-tp-leader-photo img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: 50% 18%;
+  display: block;
+  transition: transform 550ms var(--ah-ease-expo, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+.ah-tp-leader-card:hover .ah-tp-leader-photo img {
+  transform: scale(1.04);
+}
+
+.ah-tp-leader-role .elementor-heading-title {
+  letter-spacing: 0.08em;
+}
+
+/* Note Quote bawah Struktur Pengasuh */
+.ah-tp-leaders-quote {
+  border: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-left: 4px solid var(--ah-gold-500, #F5C43D);
+}
+
+/* Section Mint border */
+.ah-tp-section-mint {
+  border-top: 1px solid var(--ah-border-subtle, #DCE7E5);
+  border-bottom: 1px solid var(--ah-border-subtle, #DCE7E5);
+}
+
+/* Responsive adjustments */
+@media (max-width: 767px) {
+  .ah-tp-mission-row {
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+  }
+}

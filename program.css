@@ -1,0 +1,722 @@
+/* ==========================================================================
+   Pondok Pesantren Modern Al Husniyyah — Halaman Program Pendidikan
+   Preview CSS terpisah (melengkapi styles.css tanpa mengubahnya)
+   ========================================================================== */
+
+:root {
+  --prog-teal-900: #102A2C;
+  --prog-teal-800: #164247;
+  --prog-teal-700: #236167;
+  --prog-emerald-600: #2E8B6E;
+  --prog-gold-500: #F5C43D;
+  --prog-gold-600: #DDA91F;
+  --prog-gold-100: #FEF7E0;
+  --prog-surface-white: #FFFFFF;
+  --prog-surface-mint: #F4F8F7;
+  --prog-border-subtle: #DCE7E5;
+  --prog-text-muted: #4A6062;
+  --prog-ease-expo: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   1. SUBPAGE HERO (PROGRAM PENDIDIKAN)
+   ========================================================================== */
+.prog-hero {
+  position: relative;
+  min-height: 76vh;
+  padding-top: 74px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  background-color: var(--prog-teal-900);
+  overflow: hidden;
+}
+
+.prog-hero-bg {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center 35%;
+  transform: scale(1.03);
+  z-index: 1;
+}
+
+.prog-hero-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background:
+    linear-gradient(96deg, rgba(16, 42, 44, 0.94) 0%, rgba(22, 66, 71, 0.80) 52%, rgba(16, 42, 44, 0.42) 100%),
+    linear-gradient(180deg, rgba(16, 42, 44, 0.55) 0%, rgba(16, 42, 44, 0.12) 40%, rgba(16, 42, 44, 0.72) 100%);
+}
+
+.prog-hero-inner {
+  position: relative;
+  z-index: 3;
+  padding-block: clamp(3.5rem, 6vw, 5.5rem) clamp(2.5rem, 4vw, 3.75rem);
+}
+
+.prog-hero-copy {
+  max-width: 700px;
+}
+
+.prog-breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 14px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--prog-gold-500);
+}
+
+.prog-breadcrumb a {
+  color: rgba(255, 255, 255, 0.76);
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.prog-breadcrumb a:hover {
+  color: #FFFFFF;
+}
+
+.prog-breadcrumb a:focus-visible {
+  outline: 2px solid var(--prog-gold-500);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.prog-breadcrumb-sep {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.prog-hero-title {
+  margin: 0 0 18px;
+  font-size: clamp(2.25rem, 4.4vw, 3.5rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #FFFFFF;
+}
+
+.prog-hero-lead {
+  margin: 0 0 28px;
+  font-size: clamp(1rem, 1.3vw, 1.125rem);
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 60ch;
+}
+
+.prog-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Proof Strip at Bottom of Hero */
+.prog-hero-strip {
+  position: relative;
+  z-index: 3;
+  background-color: rgba(16, 42, 44, 0.78);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.prog-strip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.prog-strip-item {
+  padding: 20px 24px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.prog-strip-item:first-child {
+  padding-left: 0;
+}
+
+.prog-strip-item:last-child {
+  border-right: 0;
+}
+
+.prog-strip-label {
+  margin: 0 0 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--prog-gold-500);
+}
+
+.prog-strip-value {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ==========================================================================
+   2. PENDIDIKAN HOLISTIK (ASYMMETRIC EDITORIAL SPLIT + 3-PHOTO COLLAGE)
+   ========================================================================== */
+.prog-section {
+  padding-block: clamp(4.5rem, 7vw, 6.5rem);
+  background-color: var(--prog-surface-white);
+}
+
+.prog-section-mint {
+  background-color: var(--prog-surface-mint);
+  border-top: 1px solid var(--prog-border-subtle);
+  border-bottom: 1px solid var(--prog-border-subtle);
+}
+
+.prog-holistik-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.prog-eyebrow {
+  margin: 0 0 10px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--prog-emerald-600);
+}
+
+.prog-eyebrow-gold {
+  color: var(--prog-gold-500);
+}
+
+.prog-heading {
+  margin: 0 0 18px;
+  font-size: clamp(1.75rem, 3vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  color: var(--prog-teal-900);
+}
+
+.prog-heading-white {
+  color: #FFFFFF;
+}
+
+.prog-body {
+  margin: 0 0 16px;
+  font-size: 1rem;
+  line-height: 1.72;
+  color: var(--prog-text-muted);
+  max-width: 60ch;
+}
+
+.prog-body-light {
+  color: rgba(255, 255, 255, 0.84);
+}
+
+/* Structured 3-Pillar Curriculum List (Hairline dividers, no nested cards) */
+.prog-pillars-list {
+  margin-top: 28px;
+  border-top: 1px solid var(--prog-border-subtle);
+}
+
+.prog-pillar-row {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: 16px;
+  align-items: baseline;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--prog-border-subtle);
+}
+
+.prog-pillar-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--prog-teal-700);
+}
+
+.prog-pillar-title {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--prog-teal-900);
+}
+
+.prog-pillar-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: var(--prog-text-muted);
+}
+
+/* 3-Photo Editorial Collage */
+.prog-collage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.prog-collage-main {
+  grid-column: span 2;
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--prog-border-subtle);
+  box-shadow: 0 10px 30px rgba(16, 42, 44, 0.1);
+}
+
+.prog-collage-main::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--prog-teal-700) 0%, var(--prog-emerald-600) 55%, var(--prog-gold-500) 100%);
+}
+
+.prog-collage-main img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 600ms var(--prog-ease-expo);
+}
+
+.prog-collage-sub {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--prog-border-subtle);
+  box-shadow: 0 6px 20px rgba(16, 42, 44, 0.08);
+}
+
+.prog-collage-sub img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 600ms var(--prog-ease-expo);
+}
+
+.prog-collage-main:hover img,
+.prog-collage-sub:hover img {
+  transform: scale(1.04);
+}
+
+.prog-collage-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 24px 14px 10px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: linear-gradient(180deg, rgba(16, 42, 44, 0) 0%, rgba(16, 42, 44, 0.84) 100%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   3. 9 PROGRAM PENDIDIKAN DAN KURIKULUM (EDITORIAL 3x3 GRID)
+   ========================================================================== */
+.prog-section-head {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px 48px;
+  align-items: end;
+  margin-bottom: clamp(2.5rem, 4vw, 3.5rem);
+}
+
+.prog-section-head .prog-heading {
+  margin-bottom: 0;
+}
+
+.prog-section-head .prog-body {
+  margin-bottom: 0;
+}
+
+.prog-grid-9 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.prog-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--prog-surface-white);
+  border: 1px solid var(--prog-border-subtle);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(16, 42, 44, 0.04);
+  transition: transform 320ms var(--prog-ease-expo), box-shadow 320ms ease, border-color 240ms ease;
+}
+
+.prog-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--prog-teal-700), var(--prog-gold-500));
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 3;
+  transition: transform 340ms var(--prog-ease-expo);
+}
+
+.prog-card:hover {
+  transform: translateY(-4px);
+  border-color: #C3D7D4;
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.1);
+}
+
+.prog-card:hover::before {
+  transform: scaleX(1);
+}
+
+.prog-card-media {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--prog-teal-900);
+}
+
+.prog-card-media img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  display: block;
+  transition: transform 550ms var(--prog-ease-expo);
+}
+
+.prog-card:hover .prog-card-media img {
+  transform: scale(1.05);
+}
+
+.prog-card-body {
+  padding: 22px 24px 26px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.prog-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.prog-card-num {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--prog-teal-700);
+  background-color: var(--prog-surface-mint);
+  border: 1px solid var(--prog-border-subtle);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+
+.prog-card-tag {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--prog-emerald-600);
+}
+
+.prog-card-title {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  color: var(--prog-teal-900);
+}
+
+.prog-card-desc {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.66;
+  color: var(--prog-text-muted);
+}
+
+/* ==========================================================================
+   4. 15+ PILIHAN EKSTRAKURIKULER (DEEP TEAL + 4 THEMATIC TRACKS)
+   ========================================================================== */
+.prog-section-teal {
+  position: relative;
+  padding-block: clamp(4.5rem, 7vw, 6.5rem);
+  background: linear-gradient(155deg, var(--prog-teal-800) 0%, var(--prog-teal-900) 100%);
+  overflow: hidden;
+}
+
+.prog-section-teal::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.06;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='1'%3E%3Crect x='22' y='22' width='36' height='36'/%3E%3Crect x='22' y='22' width='36' height='36' transform='rotate(45 40 40)'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 80px 80px;
+}
+
+.prog-section-teal > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.prog-ekskul-tracks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.prog-track-card {
+  position: relative;
+  background-color: var(--prog-surface-white);
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 8px 28px rgba(8, 22, 24, 0.22);
+  display: flex;
+  flex-direction: column;
+}
+
+.prog-track-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--prog-teal-700) 0%, var(--prog-emerald-600) 60%, var(--prog-gold-500) 100%);
+}
+
+.prog-track-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 24px 26px 18px;
+  background-color: var(--prog-surface-mint);
+  border-bottom: 1px solid var(--prog-border-subtle);
+}
+
+.prog-track-badge {
+  flex-shrink: 0;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--prog-teal-700);
+  background-color: var(--prog-surface-white);
+  border: 1px solid var(--prog-border-subtle);
+  padding: 5px 11px;
+  border-radius: 999px;
+}
+
+.prog-track-eyebrow {
+  margin: 0 0 6px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--prog-emerald-600);
+}
+
+.prog-track-title {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: var(--prog-teal-900);
+}
+
+.prog-track-count {
+  margin: 0;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--prog-text-muted);
+}
+
+.prog-track-list {
+  list-style: none;
+  margin: 0;
+  padding: 8px 24px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.prog-track-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--prog-border-subtle);
+}
+
+.prog-track-item:last-child {
+  border-bottom: 0;
+}
+
+.prog-track-item-name {
+  margin: 0 0 3px;
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--prog-teal-900);
+}
+
+.prog-track-item-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.58;
+  color: var(--prog-text-muted);
+}
+
+/* ==========================================================================
+   5. GALERI EKSTRAKURIKULER (4x2 REAL PHOTO SHOWCASE)
+   ========================================================================== */
+.prog-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.prog-gallery-item {
+  position: relative;
+  margin: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--prog-border-subtle);
+  background-color: var(--prog-teal-900);
+}
+
+.prog-gallery-item img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+  transition: transform 550ms var(--prog-ease-expo);
+}
+
+.prog-gallery-item img.obj-top {
+  object-position: center 20%;
+}
+
+.prog-gallery-item:hover img {
+  transform: scale(1.06);
+}
+
+.prog-gallery-item figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 14px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: #FFFFFF;
+  background: linear-gradient(180deg, rgba(16, 42, 44, 0) 0%, rgba(16, 42, 44, 0.88) 100%);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   6. RESPONSIVE BREAKPOINTS (TABLET <= 1024px & MOBILE <= 767px)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .prog-holistik-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-section-head {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .prog-grid-9 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .prog-ekskul-tracks {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 767px) {
+  .prog-hero {
+    min-height: 68vh;
+  }
+
+  .prog-strip-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-strip-item {
+    padding: 14px 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .prog-strip-item:last-child {
+    border-bottom: 0;
+  }
+
+  .prog-grid-9 {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-track-top {
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 20px 16px;
+  }
+
+  .prog-track-list {
+    padding: 6px 20px 16px;
+  }
+
+  .prog-collage {
+    grid-template-columns: 1fr;
+  }
+
+  .prog-collage-main {
+    grid-column: span 1;
+  }
+
+  .prog-gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .prog-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .prog-card,
+  .prog-card::before,
+  .prog-card-media img,
+  .prog-collage-main img,
+  .prog-collage-sub img,
+  .prog-gallery-item img {
+    transition: none;
+    transform: none;
+  }
+}

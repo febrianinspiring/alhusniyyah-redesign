@@ -1,0 +1,189 @@
+/* ==========================================================================
+   Pondok Pesantren Modern Al Husniyyah — CSS Tambahan Halaman Program Pendidikan
+   Melengkapi alhusniyyah-additional-styles.css (WPCode -> Site Wide Header)
+   Aman untuk Elementor Free & Pro (tanpa wildcard font yang merusak eicon)
+   ========================================================================== */
+
+/* Hero subpage lebih proporsional dibanding homepage */
+.ah-prog-hero {
+  min-height: 72vh;
+}
+
+/* Daftar 3 pilar kurikulum (hairline dividers) */
+.ah-prog-pillar-list {
+  border-top: 1px solid var(--ah-border-subtle);
+}
+
+.ah-prog-pillar-row {
+  border-bottom: 1px solid var(--ah-border-subtle);
+}
+
+/* Kolase 3 foto Pendidikan Holistik */
+.ah-prog-collage-main .elementor-image {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle);
+  box-shadow: 0 10px 28px rgba(16, 42, 44, 0.1);
+}
+
+.ah-prog-collage-main .elementor-image::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--ah-teal-700) 0%, var(--ah-emerald-600) 55%, var(--ah-gold-500) 100%);
+}
+
+.ah-prog-collage-main img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 600ms var(--ah-ease-expo);
+}
+
+.ah-prog-collage-sub .elementor-image {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle);
+  box-shadow: 0 6px 20px rgba(16, 42, 44, 0.08);
+}
+
+.ah-prog-collage-sub img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 600ms var(--ah-ease-expo);
+}
+
+.ah-prog-collage-main:hover img,
+.ah-prog-collage-sub:hover img {
+  transform: scale(1.04);
+}
+
+.ah-prog-collage-main .widget-image-caption,
+.ah-prog-collage-sub .widget-image-caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  margin: 0 !important;
+  padding: 24px 14px 10px !important;
+  font-size: 0.8rem !important;
+  font-weight: 600;
+  color: #FFFFFF !important;
+  text-align: left !important;
+  background: linear-gradient(180deg, rgba(16, 42, 44, 0) 0%, rgba(16, 42, 44, 0.84) 100%);
+  pointer-events: none;
+}
+
+/* 9 Kartu Program Pendidikan & Kurikulum */
+.ah-prog-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--ah-border-subtle);
+  box-shadow: 0 2px 10px rgba(16, 42, 44, 0.04);
+  transition: transform 320ms var(--ah-ease-expo), box-shadow 320ms ease, border-color 240ms ease;
+}
+
+.ah-prog-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--ah-teal-700), var(--ah-gold-500));
+  transform: scaleX(0);
+  transform-origin: left;
+  z-index: 3;
+  transition: transform 340ms var(--ah-ease-expo);
+}
+
+.ah-prog-card:hover {
+  transform: translateY(-4px);
+  border-color: #C3D7D4;
+  box-shadow: 0 14px 32px rgba(16, 42, 44, 0.1);
+}
+
+.ah-prog-card:hover::before {
+  transform: scaleX(1);
+}
+
+.ah-prog-card-img .elementor-image {
+  overflow: hidden;
+}
+
+.ah-prog-card-img img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  transition: transform 550ms var(--ah-ease-expo);
+}
+
+.ah-prog-card:hover .ah-prog-card-img img {
+  transform: scale(1.05);
+}
+
+.ah-prog-num .elementor-heading-title {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background-color: var(--ah-surface-mint);
+  border: 1px solid var(--ah-border-subtle);
+  letter-spacing: 0.06em;
+}
+
+/* 4 Kartu Bidang Ekstrakurikuler */
+.ah-prog-track {
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 8px 28px rgba(8, 22, 24, 0.22);
+}
+
+.ah-prog-track::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--ah-teal-700) 0%, var(--ah-emerald-600) 60%, var(--ah-gold-500) 100%);
+  z-index: 2;
+}
+
+.ah-prog-track-head {
+  border-bottom: 1px solid var(--ah-border-subtle);
+}
+
+.ah-prog-track-badge .elementor-heading-title {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--ah-border-subtle);
+  letter-spacing: 0.06em;
+}
+
+.ah-prog-track-item {
+  border-bottom: 1px solid var(--ah-border-subtle);
+}
+
+.ah-prog-track-item:last-child {
+  border-bottom: 0;
+}
+
+/* Penyesuaian framing foto vertikal Qiro'ah */
+.ah-prog-obj-top img {
+  object-position: center 20%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ah-prog-card,
+  .ah-prog-card::before,
+  .ah-prog-card-img img,
+  .ah-prog-collage-main img,
+  .ah-prog-collage-sub img {
+    transition: none;
+    transform: none;
+  }
+}

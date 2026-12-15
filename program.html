@@ -1,0 +1,666 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Program Pendidikan | Pondok Pesantren Modern Al Husniyyah</title>
+  <meta name="description" content="Sistem pendidikan terpadu 24 jam Pondok Pesantren Modern Al Husniyyah Banyuwangi: 9 Program Pendidikan & Kurikulum (Tahfidzul Qur'an, Metode Ummi, Kitab Kuning, 3 Bahasa, Digital Learning) serta 15+ Ekstrakurikuler." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Montserrat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="icon" type="image/webp" href="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./program.css" />
+</head>
+<body>
+  <a class="skip-link" href="#konten-utama">Lewati ke konten utama</a>
+
+  <!-- ================= HEADER / NAVBAR (PREVIEW GLOBAL HEADER) ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand" aria-label="Beranda Pondok Pesantren Modern Al Husniyyah">
+        <img
+          src="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp"
+          alt="Logo Pondok Pesantren Al Husniyyah"
+          class="brand-logo"
+          width="50"
+          height="52"
+        />
+      </a>
+
+      <div class="header-right">
+        <nav class="primary-nav" aria-label="Navigasi utama">
+          <ul class="nav-list">
+            <li><a href="./index.html" class="nav-link">Beranda</a></li>
+            <li><a href="./tentang-ponpes.html" class="nav-link">Tentang Ponpes</a></li>
+            <li><a href="./program.html" class="nav-link is-active" aria-current="page">Program</a></li>
+            <li><a href="./fasilitas.html" class="nav-link">Fasilitas</a></li>
+            <li><a href="https://alhusniyyah.ponpes.id/pusat-informasi" class="nav-link">Pusat Informasi</a></li>
+            <li><a href="https://alhusniyyah.ponpes.id/prestasi-santri" class="nav-link">Prestasi</a></li>
+            <li><a href="https://alhusniyyah.ponpes.id/pendaftaran" class="nav-link">Biaya dan Pendaftaran</a></li>
+            <li><a href="https://alhusniyyah.ponpes.id/kontak" class="nav-link">Kontak</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-socials" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Facebook Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        type="button"
+        aria-label="Buka menu navigasi"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+        <span class="menu-bar"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="./index.html" class="mobile-nav-link">Beranda</a></li>
+          <li><a href="./tentang-ponpes.html" class="mobile-nav-link">Tentang Ponpes</a></li>
+          <li><a href="./program.html" class="mobile-nav-link is-active" aria-current="page">Program</a></li>
+          <li><a href="./fasilitas.html" class="mobile-nav-link">Fasilitas</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/pusat-informasi" class="mobile-nav-link">Pusat Informasi</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/prestasi-santri" class="mobile-nav-link">Prestasi</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/pendaftaran" class="mobile-nav-link">Biaya dan Pendaftaran</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/kontak" class="mobile-nav-link">Kontak</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="konten-utama">
+    <!-- ================= SECTION 1: HERO PROGRAM PENDIDIKAN ================= -->
+    <section class="prog-hero" id="program-hero" aria-labelledby="progHeroHeading">
+      <div class="prog-hero-bg" style="background-image: url('./assets/images/kegiatan%20belajar%20mengajar%20di%20kelas.webp');" aria-hidden="true"></div>
+      <div class="prog-hero-scrim" aria-hidden="true"></div>
+
+      <div class="container prog-hero-inner">
+        <div class="prog-hero-copy" data-reveal>
+          <p class="prog-breadcrumb">
+            <a href="./index.html">Beranda</a>
+            <span class="prog-breadcrumb-sep" aria-hidden="true">/</span>
+            <span>Program Pendidikan</span>
+          </p>
+          <h1 class="prog-hero-title" id="progHeroHeading">Program Pendidikan</h1>
+          <p class="prog-hero-lead">
+            Sistem pendidikan pesantren modern 24 jam yang menyatukan Kurikulum Nasional, Diniyah, dan Madrasah Qur’an (Metode Ummi) untuk melahirkan santri yang cerdas secara akademik, fasih ber-Al-Qur’an, cakap berbahasa, dan terampil teknologi.
+          </p>
+          <div class="prog-hero-actions">
+            <a href="#program-inti" class="btn btn-gold">
+              <span>9 Program Kurikulum</span>
+              <svg class="icon-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#ekstrakurikuler" class="btn btn-glass">
+              <span>15+ Ekstrakurikuler</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="prog-hero-strip">
+        <div class="container prog-strip-grid">
+          <div class="prog-strip-item">
+            <p class="prog-strip-label">Sistem 24 Jam</p>
+            <p class="prog-strip-value">Kurikulum Nasional, Diniyah &amp; Metode Ummi</p>
+          </div>
+          <div class="prog-strip-item">
+            <p class="prog-strip-label">9 Program Inti</p>
+            <p class="prog-strip-value">Al-Qur'an, Kitab Kuning, 3 Bahasa &amp; Digital</p>
+          </div>
+          <div class="prog-strip-item">
+            <p class="prog-strip-label">15+ Ekstrakurikuler</p>
+            <p class="prog-strip-value">Seni Islami, Komunikasi, IT, Olahraga &amp; Kepanduan</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 2: PENDIDIKAN HOLISTIK ================= -->
+    <section class="prog-section" id="holistik" aria-labelledby="holistikHeading">
+      <div class="container prog-holistik-grid">
+        <div class="prog-holistik-copy" data-reveal>
+          <p class="prog-eyebrow">Pendekatan Terpadu 24 Jam</p>
+          <h2 class="prog-heading" id="holistikHeading">Pendidikan Holistik untuk Membentuk Karakter &amp; Akademik Unggul</h2>
+          <p class="prog-body">
+            Pondok Pesantren Al Husniyyah menerapkan sistem pendidikan terpadu 24 jam yang menggabungkan Kurikulum Nasional, Diniyah, dan Madrasah Qur’an (Metode Ummi).
+          </p>
+          <p class="prog-body">
+            Kami berkomitmen mencetak santri yang cerdas secara akademik dan fasih membaca Al-Qur’an, sekaligus menguasai teknologi digital, cakap berbahasa, serta memiliki kemandirian dan sopan santun dalam kehidupan sehari-hari.
+          </p>
+
+          <div class="prog-pillars-list">
+            <div class="prog-pillar-row">
+              <span class="prog-pillar-num">01</span>
+              <div>
+                <h3 class="prog-pillar-title">Kurikulum Nasional</h3>
+                <p class="prog-pillar-desc">Pendidikan formal terpadu di jenjang MTs Al Ishlah, SMP Al Husniyyah, dan MA Al Husniyyah.</p>
+              </div>
+            </div>
+            <div class="prog-pillar-row">
+              <span class="prog-pillar-num">02</span>
+              <div>
+                <h3 class="prog-pillar-title">Kurikulum Diniyah &amp; Kitab Kuning</h3>
+                <p class="prog-pillar-desc">Pembelajaran fiqih, aqidah, dan tata bahasa Arab secara bersanad berlandaskan nilai Ahlussunnah Wal Jamaah.</p>
+              </div>
+            </div>
+            <div class="prog-pillar-row">
+              <span class="prog-pillar-num">03</span>
+              <div>
+                <h3 class="prog-pillar-title">Madrasah Qur’an (Metode Ummi)</h3>
+                <p class="prog-pillar-desc">Pembinaan makhraj, tajwid, dan hafalan Al-Qur’an intensif dengan target minimal Juz 30 dan wisuda resmi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="prog-collage" data-reveal data-delay="120">
+          <div class="prog-collage-main">
+            <img
+              src="./assets/images/wisuda%20santri.webp"
+              alt="Wisuda santri Pondok Pesantren Modern Al Husniyyah"
+              loading="lazy"
+              width="720"
+              height="450"
+            />
+            <span class="prog-collage-caption">Wisuda Tahfidz &amp; Kelulusan Santri</span>
+          </div>
+          <div class="prog-collage-sub">
+            <img
+              src="./assets/images/solat%20berjamaah%20di%20hutan.webp"
+              alt="Santri melaksanakan sholat berjamaah di alam terbuka saat kegiatan pembinaan"
+              loading="lazy"
+              width="400"
+              height="300"
+            />
+            <span class="prog-collage-caption">Pembiasaan Ibadah Harian</span>
+          </div>
+          <div class="prog-collage-sub">
+            <img
+              src="./assets/images/upacara%20di%20lapangan.webp"
+              alt="Kegiatan upacara bendera dan pembinaan kedisiplinan santri di lapangan"
+              loading="lazy"
+              width="400"
+              height="300"
+            />
+            <span class="prog-collage-caption">Kedisiplinan &amp; Kebangsaan</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 3: 9 PROGRAM PENDIDIKAN DAN KURIKULUM ================= -->
+    <section class="prog-section prog-section-mint" id="program-inti" aria-labelledby="programIntiHeading">
+      <div class="container">
+        <div class="prog-section-head" data-reveal>
+          <div>
+            <p class="prog-eyebrow">Kurikulum Unggulan</p>
+            <h2 class="prog-heading" id="programIntiHeading">9 Program Pendidikan dan Kurikulum</h2>
+          </div>
+          <p class="prog-body">
+            Rangkaian program keunggulan yang dirancang untuk memperkuat fondasi keagamaan, penguasaan Al-Qur’an, wawasan teknologi, serta pembentukan karakter mandiri para santri.
+          </p>
+        </div>
+
+        <div class="prog-grid-9">
+          <!-- 01 Tahfidzul Qur'an -->
+          <article class="prog-card" data-reveal>
+            <div class="prog-card-media">
+              <img src="./assets/images/tahfidzul%20quran.webp" alt="Santri mengikuti bimbingan hafalan Tahfidzul Qur'an" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">01</span>
+                <span class="prog-card-tag">Al-Qur'an</span>
+              </div>
+              <h3 class="prog-card-title">Tahfidzul Qur'an</h3>
+              <p class="prog-card-desc">
+                Program hafalan Al-Qur’an intensif untuk mencetak generasi tahfidz muda. Dibimbing secara rutin dengan target pencapaian minimum hafal Juz 30 dan diakhiri dengan wisuda resmi.
+              </p>
+            </div>
+          </article>
+
+          <!-- 02 Madrasah Qur'an -->
+          <article class="prog-card" data-reveal data-delay="60">
+            <div class="prog-card-media">
+              <img src="./assets/images/madrasah%20quran.webp" alt="Pembinaan mengaji Madrasah Qur'an berstandar Metode Ummi" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">02</span>
+                <span class="prog-card-tag">Metode Ummi</span>
+              </div>
+              <h3 class="prog-card-title">Madrasah Qur'an</h3>
+              <p class="prog-card-desc">
+                Pembinaan mengaji intensif berstandar Metode Ummi untuk melatih makhraj dan tajwid secara tertata, mudah, dan menyenangkan agar santri fasih membaca, sekaligus menghidupkan suasana madrasah dengan lantunan ayat suci Al-Qur’an.
+              </p>
+            </div>
+          </article>
+
+          <!-- 03 Kajian Kitab Kuning -->
+          <article class="prog-card" data-reveal data-delay="120">
+            <div class="prog-card-media">
+              <img src="./assets/images/belajar%20agama%20di%20mushola.webp" alt="Kajian Kitab Kuning dan pembelajaran Diniyah santri di mushola" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">03</span>
+                <span class="prog-card-tag">Diniyah</span>
+              </div>
+              <h3 class="prog-card-title">Kajian Kitab Kuning</h3>
+              <p class="prog-card-desc">
+                Pendalaman literatur Islam klasik (Diniyah) untuk membangun pemahaman fiqih, aqidah, dan tata bahasa Arab secara bersanad dan berakar.
+              </p>
+            </div>
+          </article>
+
+          <!-- 04 Program Bahasa -->
+          <article class="prog-card" data-reveal>
+            <div class="prog-card-media">
+              <img src="./assets/images/program%203%20bahasa.webp" alt="Santri berlatih komunikasi aktif dalam Program 3 Bahasa" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">04</span>
+                <span class="prog-card-tag">3 Bahasa</span>
+              </div>
+              <h3 class="prog-card-title">Program Bahasa</h3>
+              <p class="prog-card-desc">
+                Membiasakan santri aktif berkomunikasi dalam bahasa Indonesia, Arab, dan Inggris di kehidupan sehari-hari. Program ini melatih kecakapan bahasa asing secara intensif melalui latihan pidato, kosakata harian, serta ruang praktik santri.
+              </p>
+            </div>
+          </article>
+
+          <!-- 05 Program Bina Karakter -->
+          <article class="prog-card" data-reveal data-delay="60">
+            <div class="prog-card-media">
+              <img src="./assets/images/pembinaan%20kepemimpinan.webp" alt="Pembinaan karakter dan kepemimpinan santri Al Husniyyah" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">05</span>
+                <span class="prog-card-tag">Aswaja</span>
+              </div>
+              <h3 class="prog-card-title">Program Bina Karakter</h3>
+              <p class="prog-card-desc">
+                Program pembentukan karakter siswa berlandaskan nilai-nilai Ahlussunnah Wal Jamaah melalui penempaan sikap mandiri, kedisiplinan, tata krama, dan sopan santun dalam kebiasaan hidup sehari-hari di lingkungan pesantren.
+              </p>
+            </div>
+          </article>
+
+          <!-- 06 Digital Learning -->
+          <article class="prog-card" data-reveal data-delay="120">
+            <div class="prog-card-media">
+              <img src="./assets/images/kegiatan%20belajar%20di%20lab%20komputer.webp" alt="Santri belajar pemrograman dan desain grafis di laboratorium komputer" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">06</span>
+                <span class="prog-card-tag">Teknologi</span>
+              </div>
+              <h3 class="prog-card-title">Digital Learning</h3>
+              <p class="prog-card-desc">
+                Mengajarkan siswa menguasai pemrograman (coding), Microsoft Office, dan desain grafis secara praktis melalui pemanfaatan perangkat Tablet (Tab), proyektor interaktif, serta laboratorium komputer untuk literasi teknologi abad 21.
+              </p>
+            </div>
+          </article>
+
+          <!-- 07 Outbond -->
+          <article class="prog-card" data-reveal>
+            <div class="prog-card-media">
+              <img src="./assets/images/kegiatan%20outbond%20di%20hutan.webp" alt="Kegiatan Outbond santri di alam terbuka untuk melatih kerja sama tim" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">07</span>
+                <span class="prog-card-tag">Alam Terbuka</span>
+              </div>
+              <h3 class="prog-card-title">Outbond</h3>
+              <p class="prog-card-desc">
+                Kegiatan di luar kelas melalui aktivitas ketangkasan dan edukasi terbuka untuk menciptakan suasana belajar yang menyenangkan, segar, serta melatih kerja sama tim.
+              </p>
+            </div>
+          </article>
+
+          <!-- 08 Experiment Learning -->
+          <article class="prog-card" data-reveal data-delay="60">
+            <div class="prog-card-media">
+              <img src="./assets/images/lab%20ipa.webp" alt="Pembelajaran Experiment Learning santri di laboratorium IPA" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">08</span>
+                <span class="prog-card-tag">Sains &amp; Praktik</span>
+              </div>
+              <h3 class="prog-card-title">Experiment Learning</h3>
+              <p class="prog-card-desc">
+                Pembelajaran berbasis praktik dan sains yang mengarahkan santri untuk melakukan eksperimen langsung guna membuktikan teori serta konsep ilmu yang dipelajari.
+              </p>
+            </div>
+          </article>
+
+          <!-- 09 Pramuka -->
+          <article class="prog-card" data-reveal data-delay="120">
+            <div class="prog-card-media">
+              <img src="./assets/images/kegiatan%20pramuka.webp" alt="Pembinaan kepramukaan bertahap Ramu, Rakit, dan Terap" loading="lazy" width="600" height="375" />
+            </div>
+            <div class="prog-card-body">
+              <div class="prog-card-meta">
+                <span class="prog-card-num">09</span>
+                <span class="prog-card-tag">Kepanduan</span>
+              </div>
+              <h3 class="prog-card-title">Pramuka</h3>
+              <p class="prog-card-desc">
+                Pembinaan kepramukaan bertahap (Ramu, Rakit, Terap) untuk membentuk karakter santri yang disiplin, mandiri, peduli sesama, serta mencintai lingkungan.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 4: 15+ PILIHAN EKSTRAKURIKULER ================= -->
+    <section class="prog-section-teal" id="ekstrakurikuler" aria-labelledby="ekskulHeading">
+      <div class="container">
+        <div class="prog-section-head" data-reveal>
+          <div>
+            <p class="prog-eyebrow prog-eyebrow-gold">Pengembangan Bakat &amp; Minat</p>
+            <h2 class="prog-heading prog-heading-white" id="ekskulHeading">15+ Pilihan Ekstrakurikuler</h2>
+          </div>
+          <p class="prog-body prog-body-light">
+            Kami percaya setiap santri memiliki keunikan dan bakat yang luar biasa. Melalui 15 pilihan ekstrakurikuler terpadu, santri dibimbing untuk mengeksplorasi minat di bidang keagamaan, seni, bahasa, teknologi, hingga olahraga.
+          </p>
+        </div>
+
+        <div class="prog-ekskul-tracks">
+          <!-- Bidang 1: Keagamaan & Seni Pertunjukan (4 item) -->
+          <article class="prog-track-card" data-reveal>
+            <div class="prog-track-top">
+              <div>
+                <p class="prog-track-eyebrow">Bidang 01</p>
+                <h3 class="prog-track-title">Keagamaan &amp; Seni Pertunjukan</h3>
+              </div>
+              <span class="prog-track-badge">4 Ekskul</span>
+            </div>
+            <ul class="prog-track-list">
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Hadrah</h4>
+                <p class="prog-track-item-desc">Mengasah keterampilan seni musik islami dan lantunan shalawat.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Qiro'ah</h4>
+                <p class="prog-track-item-desc">Seni membaca Al-Qur’an dengan lagu dan tajwid yang indah.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Saman</h4>
+                <p class="prog-track-item-desc">Pelatihan seni tari tradisional yang mengandalkan kekompakan dan kecepatan gerakan.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Paduan Suara</h4>
+                <p class="prog-track-item-desc">Mengembangkan potensi olah vokal, harmonisasi nada, dan bernyanyi kelompok.</p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Bidang 2: Bahasa, Panggung & Komunikasi (3 item) -->
+          <article class="prog-track-card" data-reveal data-delay="80">
+            <div class="prog-track-top">
+              <div>
+                <p class="prog-track-eyebrow">Bidang 02</p>
+                <h3 class="prog-track-title">Bahasa, Panggung &amp; Komunikasi</h3>
+              </div>
+              <span class="prog-track-badge">3 Ekskul</span>
+            </div>
+            <ul class="prog-track-list">
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Pidato 3 Bahasa</h4>
+                <p class="prog-track-item-desc">Latihan public speaking dan orasi dalam Bahasa Indonesia, Bahasa Inggris, dan Bahasa Arab.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Master of Ceremony (MC)</h4>
+                <p class="prog-track-item-desc">Pelatihan tata cara membawakan dan memandu acara formal maupun non-formal.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Teater</h4>
+                <p class="prog-track-item-desc">Wadah penempaan ekspresi, seni peran, dan kepercayaan diri di atas panggung.</p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Bidang 3: Teknologi & Kreativitas (4 item) -->
+          <article class="prog-track-card" data-reveal>
+            <div class="prog-track-top">
+              <div>
+                <p class="prog-track-eyebrow">Bidang 03</p>
+                <h3 class="prog-track-title">Teknologi &amp; Kreativitas</h3>
+              </div>
+              <span class="prog-track-badge">4 Ekskul</span>
+            </div>
+            <ul class="prog-track-list">
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Pemrograman (Coding)</h4>
+                <p class="prog-track-item-desc">Pembekalan logika komputasi dan dasar-dasar pembuatan program.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Desain Grafis</h4>
+                <p class="prog-track-item-desc">Pelatihan pembuatan media komunikasi visual dan konten digital.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Menggambar</h4>
+                <p class="prog-track-item-desc">Media penyaluran bakat seni rupa, imajinasi visual, dan kreativitas melukis.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Menjahit</h4>
+                <p class="prog-track-item-desc">Penempaan keterampilan tangan dan tata busana untuk kemandirian santri.</p>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Bidang 4: Olahraga, Kesehatan & Kepanduan (4 item) -->
+          <article class="prog-track-card" data-reveal data-delay="80">
+            <div class="prog-track-top">
+              <div>
+                <p class="prog-track-eyebrow">Bidang 04</p>
+                <h3 class="prog-track-title">Olahraga, Kesehatan &amp; Kepanduan</h3>
+              </div>
+              <span class="prog-track-badge">4 Ekskul</span>
+            </div>
+            <ul class="prog-track-list">
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Futsal</h4>
+                <p class="prog-track-item-desc">Olahraga tim untuk melatih ketangkasan, stamina, dan kerja sama.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">PMR (Palang Merah Remaja)</h4>
+                <p class="prog-track-item-desc">Pelatihan kepedulian sosial, kesehatan, dan pertolongan pertama.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Pramuka</h4>
+                <p class="prog-track-item-desc">Pembentukan jiwa kepemimpinan, kemandirian, dan kedisiplinan kepanduan.</p>
+              </li>
+              <li class="prog-track-item">
+                <h4 class="prog-track-item-name">Bela Diri (Taekwondo &amp; Pencak Silat)</h4>
+                <p class="prog-track-item-desc">Cabang olahraga bela diri untuk ketahanan fisik, ketangkasan, dan pertahanan diri.</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 5: DOKUMENTASI KEGIATAN EKSTRAKURIKULER ================= -->
+    <section class="prog-section" id="galeri-ekskul" aria-labelledby="galeriEkskulHeading">
+      <div class="container">
+        <div class="prog-section-head" data-reveal>
+          <div>
+            <p class="prog-eyebrow">Dokumentasi Santri</p>
+            <h2 class="prog-heading" id="galeriEkskulHeading">Potret Aktivitas &amp; Ekstrakurikuler</h2>
+          </div>
+          <p class="prog-body">
+            Kegiatan harian dan pembinaan bakat santri yang aktif berlangsung di lingkungan Pondok Pesantren Modern Al Husniyyah.
+          </p>
+        </div>
+
+        <div class="prog-gallery-grid">
+          <figure class="prog-gallery-item" data-reveal>
+            <img src="./assets/images/hadrah.webp" alt="Grup Hadrah santri Al Husniyyah" loading="lazy" width="480" height="360" />
+            <figcaption>Hadrah &amp; Shalawat</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="60">
+            <img src="./assets/images/qiroah.webp" alt="Santri berlatih seni baca Al-Qur'an Qiro'ah" class="obj-top" loading="lazy" width="480" height="360" />
+            <figcaption>Qiro'ah &amp; Tilawah</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="120">
+            <img src="./assets/images/saman.webp" alt="Penampilan tari tradisional Saman santri" loading="lazy" width="480" height="360" />
+            <figcaption>Tari Tradisional Saman</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="180">
+            <img src="./assets/images/program%20bahasa.webp" alt="Latihan Pidato 3 Bahasa santri" loading="lazy" width="480" height="360" />
+            <figcaption>Pidato 3 Bahasa</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal>
+            <img src="./assets/images/master%20of%20ceremony.webp" alt="Santri bertugas sebagai Master of Ceremony" loading="lazy" width="480" height="360" />
+            <figcaption>Master of Ceremony (MC)</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="60">
+            <img src="./assets/images/futsal.webp" alt="Pertandingan ekstrakurikuler Futsal santri" loading="lazy" width="480" height="360" />
+            <figcaption>Olahraga Futsal</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="120">
+            <img src="./assets/images/pmr.webp" alt="Latihan kepedulian dan pertolongan pertama PMR" loading="lazy" width="480" height="360" />
+            <figcaption>Palang Merah Remaja (PMR)</figcaption>
+          </figure>
+          <figure class="prog-gallery-item" data-reveal data-delay="180">
+            <img src="./assets/images/pramuka.webp" alt="Kegiatan kepanduan Pramuka santri" loading="lazy" width="480" height="360" />
+            <figcaption>Kepanduan Pramuka</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SECTION 6: CTA PENDAFTARAN ================= -->
+    <section class="cta-banner" id="pendaftaran" aria-labelledby="ctaHeading">
+      <div class="cta-bg" style="background-image: url('./assets/images/proses%20penerimaan%20siswa%20baru.webp');" aria-hidden="true"></div>
+      <div class="cta-overlay" aria-hidden="true"></div>
+
+      <div class="container cta-inner" data-reveal>
+        <p class="cta-eyebrow">Penerimaan Santri Baru</p>
+        <h2 class="cta-title" id="ctaHeading">Diskusi Rencana Pendidikan Terbaik untuk Anak</h2>
+        <p class="cta-sub">
+          Kuota pendaftaran terbatas untuk menjaga kualitas pengasuhan dan kenyamanan santri. Daftar sekarang sebelum pendaftaran ditutup.
+        </p>
+        <div class="cta-actions">
+          <a href="https://alhusniyyah.ponpes.id/pendaftaran" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+            <span>Daftar Santri Baru (PPDB Online)</span>
+            <svg class="icon-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="https://alhusniyyah.ponpes.id/kontak" target="_blank" rel="noopener noreferrer" class="btn btn-glass btn-lg">
+            <span>Hubungi Panitia PPDB</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER (PREVIEW GLOBAL FOOTER) ================= -->
+  <footer class="site-footer" id="kontak">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="./index.html" class="brand footer-brand-link">
+          <img
+            src="./assets/images/Pondok%20Pesantren%20Al%20Husniyyah.webp"
+            alt="Logo Pondok Pesantren Al Husniyyah"
+            class="brand-logo"
+            width="52"
+            height="54"
+            loading="lazy"
+          />
+          <div class="brand-text">
+            <span class="brand-name">AL HUSNIYYAH</span>
+            <span class="brand-sub">Pondok Pesantren Modern</span>
+          </div>
+        </a>
+        <p class="footer-address">
+          Jl. Sultan Agung No. 45, Tembokrejo, Muncar, Banyuwangi, Jawa Timur
+        </p>
+        <div class="social-links" aria-label="Media sosial Al Husniyyah">
+          <a href="https://www.instagram.com/ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Instagram PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="TikTok PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+          <a href="https://www.facebook.com/alishlahchannel" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="Facebook Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.youtube.com/@ppmalhusniyyah" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="YouTube PPM Al Husniyyah">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Menu Utama</p>
+        <ul class="footer-links">
+          <li><a href="./index.html">Beranda</a></li>
+          <li><a href="./tentang-ponpes.html">Tentang Ponpes</a></li>
+          <li><a href="./program.html">Program Pendidikan</a></li>
+          <li><a href="./fasilitas.html">Fasilitas &amp; Galeri</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Unit Pendidikan</p>
+        <ul class="footer-links">
+          <li><a href="./index.html#yayasan">PPM Al Husniyyah</a></li>
+          <li><a href="./index.html#yayasan">MTs Al Ishlah</a></li>
+          <li><a href="./index.html#yayasan">SMP Al Husniyyah</a></li>
+          <li><a href="./index.html#yayasan">MA Al Husniyyah</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <p class="footer-heading">Informasi</p>
+        <ul class="footer-links">
+          <li><a href="https://alhusniyyah.ponpes.id/pusat-informasi" target="_blank" rel="noopener noreferrer">Pusat Informasi</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/prestasi-santri" target="_blank" rel="noopener noreferrer">Prestasi Santri</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/pendaftaran" target="_blank" rel="noopener noreferrer">Biaya &amp; Pendaftaran</a></li>
+          <li><a href="https://alhusniyyah.ponpes.id/kontak" target="_blank" rel="noopener noreferrer">Kontak Kami</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 Pondok Pesantren Modern Al Husniyyah. Seluruh hak cipta dilindungi.</p>
+        <a href="#program-hero" class="back-to-top">Kembali ke atas &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
