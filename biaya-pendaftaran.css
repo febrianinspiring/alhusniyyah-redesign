@@ -400,6 +400,18 @@
   gap: 14px;
 }
 
+.ah-bp-total-single {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ah-bp-total-val--gold {
+  font-size: 1.25rem;
+  color: var(--gold-500);
+}
+
 .ah-bp-total-cell {
   display: flex;
   flex-direction: column;

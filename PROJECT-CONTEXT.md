@@ -32,7 +32,7 @@ Dokumen ini adalah acuan utama untuk setiap percakapan baru di workspace `/Users
 4. **Fasilitas** (`/fasilitas`)
 5. **Pusat Informasi** (`/pusat-informasi`)
 6. **Prestasi** (`/prestasi-santri`)
-7. **Biaya dan Pendaftaran** (`/pendaftaran`)
+7. **Biaya dan Pendaftaran** (`/biaya-pendaftaran`)
 8. **Kontak** (`/kontak`)
 
 ## 5. Aset Gambar

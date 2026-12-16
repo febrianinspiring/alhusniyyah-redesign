@@ -34,10 +34,17 @@
       });
     }
 
-    // Sementara 7 halaman lain belum dibuat, cegah lompatan saat diklik
-    document.querySelectorAll('.ah-placeholder-link a').forEach(function (link) {
-      link.addEventListener('click', function (e) {
-        e.preventDefault();
+    // Highlight menu aktif otomatis sesuai URL halaman saat ini
+    var currentPath = window.location.pathname.replace(/\/+$/, '') || '/';
+    document.querySelectorAll('.ah-nav-link').forEach(function (navItem) {
+      var link = navItem.querySelector('a');
+      if (!link) return;
+      try {
+        var linkPath = new URL(link.href, window.location.origin).pathname.replace(/\/+$/, '') || '/';
+        navItem.classList.toggle('is-active', linkPath === currentPath);
+      } catch (err) {}
+
+      link.addEventListener('click', function () {
         if (headerRight) headerRight.classList.remove('is-open');
       });
     });

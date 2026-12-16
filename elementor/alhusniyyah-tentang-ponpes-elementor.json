@@ -4242,7 +4242,7 @@
               "settings": {
                 "text": "Daftar PPDB Sekarang",
                 "link": {
-                  "url": "/pendaftaran",
+                  "url": "/biaya-pendaftaran",
                   "is_external": "",
                   "nofollow": ""
                 },

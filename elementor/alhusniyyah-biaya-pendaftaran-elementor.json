@@ -659,7 +659,7 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "3 Gelombang (Diskon di Gelombang 1 & 2)",
+                        "title": "3 Gelombang (Sep 2026 - Jun 2027)",
                         "header_size": "p",
                         "title_color": "#FFFFFF",
                         "typography_typography": "custom",
@@ -685,7 +685,7 @@
       ]
     },
     {
-      "id": "a67b8ca",
+      "id": "32813ce",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -713,7 +713,7 @@
       },
       "elements": [
         {
-          "id": "5b89c91",
+          "id": "94e35dd",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -854,7 +854,7 @@
               ]
             },
             {
-              "id": "c245a42",
+              "id": "9f256e7",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -881,7 +881,7 @@
               },
               "elements": [
                 {
-                  "id": "4039e53",
+                  "id": "659f36b",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -1728,7 +1728,7 @@
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
-                                "editor": "<p>Dibayarkan per bulan</p>",
+                                "editor": "<p>Dibayarkan per bulan (Rp1.800.000/tahun)</p>",
                                 "text_color": "#4A6062",
                                 "typography_typography": "custom",
                                 "typography_font_family": "Plus Jakarta Sans",
@@ -2029,11 +2029,142 @@
                           ]
                         }
                       ]
+                    },
+                    {
+                      "id": "35830e5",
+                      "elType": "container",
+                      "isInner": true,
+                      "settings": {
+                        "content_width": "full",
+                        "flex_direction": "column",
+                        "flex_gap": {
+                          "unit": "px",
+                          "size": 8,
+                          "column": "8",
+                          "row": "8",
+                          "isLinked": true
+                        },
+                        "padding": {
+                          "unit": "px",
+                          "top": "18",
+                          "right": "28",
+                          "bottom": "20",
+                          "left": "28",
+                          "isLinked": false
+                        },
+                        "padding_mobile": {
+                          "unit": "px",
+                          "top": "16",
+                          "right": "20",
+                          "bottom": "18",
+                          "left": "20",
+                          "isLinked": false
+                        },
+                        "background_background": "classic",
+                        "background_color": "#102A2C",
+                        "css_classes": "ah-bp-total-strip"
+                      },
+                      "elements": [
+                        {
+                          "id": "f5471e6",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "row",
+                            "flex_justify_content": "space-between",
+                            "flex_align_items": "center",
+                            "flex_gap": {
+                              "unit": "px",
+                              "size": 16,
+                              "column": "16",
+                              "row": "16",
+                              "isLinked": true
+                            },
+                            "padding": {
+                              "unit": "px",
+                              "top": "0",
+                              "right": "0",
+                              "bottom": "0",
+                              "left": "0",
+                              "isLinked": true
+                            }
+                          },
+                          "elements": [
+                            {
+                              "id": "4039e53",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "TOTAL BIAYA TAHUNAN",
+                                "header_size": "p",
+                                "title_color": "rgba(255,255,255,0.78)",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 11
+                                },
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.3
+                                }
+                              },
+                              "elements": []
+                            },
+                            {
+                              "id": "55e437d",
+                              "elType": "widget",
+                              "widgetType": "heading",
+                              "settings": {
+                                "title": "Rp4.114.000",
+                                "header_size": "p",
+                                "title_color": "#F5C43D",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
+                                  "unit": "px",
+                                  "size": 20
+                                },
+                                "typography_font_weight": "800",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.25
+                                },
+                                "align": "right"
+                              },
+                              "elements": []
+                            }
+                          ]
+                        },
+                        {
+                          "id": "286dae8",
+                          "elType": "widget",
+                          "widgetType": "text-editor",
+                          "settings": {
+                            "editor": "<p>Di luar Biaya Bulanan (makan, listrik, laundry).</p>",
+                            "text_color": "rgba(255,255,255,0.74)",
+                            "typography_typography": "custom",
+                            "typography_font_family": "Plus Jakarta Sans",
+                            "typography_font_size": {
+                              "unit": "px",
+                              "size": 12
+                            },
+                            "typography_font_weight": "400",
+                            "typography_line_height": {
+                              "unit": "em",
+                              "size": 1.45
+                            }
+                          },
+                          "elements": []
+                        }
+                      ]
                     }
                   ]
                 },
                 {
-                  "id": "df78f31",
+                  "id": "fa1a31c",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -2069,7 +2200,7 @@
                   },
                   "elements": [
                     {
-                      "id": "58c2bd5",
+                      "id": "2c3b9f7",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -2104,7 +2235,7 @@
                       },
                       "elements": [
                         {
-                          "id": "35830e5",
+                          "id": "8eb760e",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -2139,7 +2270,7 @@
                           },
                           "elements": [
                             {
-                              "id": "55e437d",
+                              "id": "62e25f7",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -2162,7 +2293,7 @@
                               "elements": []
                             },
                             {
-                              "id": "f5471e6",
+                              "id": "c5c0b56",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -2184,7 +2315,7 @@
                               "elements": []
                             },
                             {
-                              "id": "286dae8",
+                              "id": "c8d364f",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
@@ -2207,7 +2338,7 @@
                           ]
                         },
                         {
-                          "id": "27276a5",
+                          "id": "b727f3a",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -2246,7 +2377,7 @@
                           },
                           "elements": [
                             {
-                              "id": "c5c0b56",
+                              "id": "7f637c4",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -2278,7 +2409,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "659f36b",
+                                  "id": "a05571e",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2300,7 +2431,7 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "62e25f7",
+                                  "id": "27276a5",
                                   "elType": "widget",
                                   "widgetType": "text-editor",
                                   "settings": {
@@ -2323,7 +2454,7 @@
                               ]
                             },
                             {
-                              "id": "a05571e",
+                              "id": "2a03d0a",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -2357,7 +2488,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "c8d364f",
+                                  "id": "ecf8efb",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2380,7 +2511,7 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "8eb760e",
+                                  "id": "d087224",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2407,7 +2538,7 @@
                           ]
                         },
                         {
-                          "id": "37f09a0",
+                          "id": "df78f31",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -2446,7 +2577,7 @@
                           },
                           "elements": [
                             {
-                              "id": "d087224",
+                              "id": "58c2bd5",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -2478,7 +2609,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "7f637c4",
+                                  "id": "230fe47",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2500,11 +2631,11 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "ecf8efb",
+                                  "id": "37f09a0",
                                   "elType": "widget",
                                   "widgetType": "text-editor",
                                   "settings": {
-                                    "editor": "<p>Dibayarkan per bulan</p>",
+                                    "editor": "<p>Dibayarkan per bulan (Rp1.800.000/tahun)</p>",
                                     "text_color": "#4A6062",
                                     "typography_typography": "custom",
                                     "typography_font_family": "Plus Jakarta Sans",
@@ -2523,7 +2654,7 @@
                               ]
                             },
                             {
-                              "id": "230fe47",
+                              "id": "45f8a59",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -2557,7 +2688,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "2a03d0a",
+                                  "id": "4548ed3",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2580,7 +2711,7 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "b727f3a",
+                                  "id": "1d768d1",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -2605,11 +2736,121 @@
                               ]
                             }
                           ]
+                        },
+                        {
+                          "id": "6b84056",
+                          "elType": "container",
+                          "isInner": true,
+                          "settings": {
+                            "content_width": "full",
+                            "flex_direction": "column",
+                            "flex_gap": {
+                              "unit": "px",
+                              "size": 8,
+                              "column": "8",
+                              "row": "8",
+                              "isLinked": true
+                            },
+                            "padding": {
+                              "unit": "px",
+                              "top": "18",
+                              "right": "28",
+                              "bottom": "20",
+                              "left": "28",
+                              "isLinked": false
+                            },
+                            "padding_mobile": {
+                              "unit": "px",
+                              "top": "16",
+                              "right": "20",
+                              "bottom": "18",
+                              "left": "20",
+                              "isLinked": false
+                            },
+                            "background_background": "classic",
+                            "background_color": "#102A2C",
+                            "css_classes": "ah-bp-total-strip"
+                          },
+                          "elements": [
+                            {
+                              "id": "a67b8ca",
+                              "elType": "container",
+                              "isInner": true,
+                              "settings": {
+                                "content_width": "full",
+                                "flex_direction": "row",
+                                "flex_justify_content": "space-between",
+                                "flex_align_items": "center",
+                                "flex_gap": {
+                                  "unit": "px",
+                                  "size": 16,
+                                  "column": "16",
+                                  "row": "16",
+                                  "isLinked": true
+                                },
+                                "padding": {
+                                  "unit": "px",
+                                  "top": "0",
+                                  "right": "0",
+                                  "bottom": "0",
+                                  "left": "0",
+                                  "isLinked": true
+                                }
+                              },
+                              "elements": [
+                                {
+                                  "id": "c245a42",
+                                  "elType": "widget",
+                                  "widgetType": "heading",
+                                  "settings": {
+                                    "title": "TOTAL BIAYA TAHUNAN",
+                                    "header_size": "p",
+                                    "title_color": "rgba(255,255,255,0.78)",
+                                    "typography_typography": "custom",
+                                    "typography_font_family": "Montserrat",
+                                    "typography_font_size": {
+                                      "unit": "px",
+                                      "size": 11
+                                    },
+                                    "typography_font_weight": "700",
+                                    "typography_line_height": {
+                                      "unit": "em",
+                                      "size": 1.3
+                                    }
+                                  },
+                                  "elements": []
+                                },
+                                {
+                                  "id": "5b89c91",
+                                  "elType": "widget",
+                                  "widgetType": "heading",
+                                  "settings": {
+                                    "title": "Rp2.838.000",
+                                    "header_size": "p",
+                                    "title_color": "#F5C43D",
+                                    "typography_typography": "custom",
+                                    "typography_font_family": "Plus Jakarta Sans",
+                                    "typography_font_size": {
+                                      "unit": "px",
+                                      "size": 20
+                                    },
+                                    "typography_font_weight": "800",
+                                    "typography_line_height": {
+                                      "unit": "em",
+                                      "size": 1.25
+                                    },
+                                    "align": "right"
+                                  },
+                                  "elements": []
+                                }
+                              ]
+                            }
+                          ]
                         }
                       ]
                     },
                     {
-                      "id": "45f8a59",
+                      "id": "755a882",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -2644,7 +2885,7 @@
                       },
                       "elements": [
                         {
-                          "id": "4548ed3",
+                          "id": "ee247ab",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -2666,11 +2907,11 @@
                           "elements": []
                         },
                         {
-                          "id": "1d768d1",
+                          "id": "bfefa43",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<ul><li>Daftar ulang termasuk seragam, atribut, buku Ummi, dan LKS 1 tahun (belum termasuk kerudung siswi).</li><li>Biaya khusus pesantren dibayar 1 kali dalam 3 tahun.</li><li>Potongan biaya spesial tersedia bagi pendaftar gelombang awal.</li></ul>",
+                            "editor": "<ul><li>Daftar ulang termasuk seragam, atribut, buku Ummi, dan LKS 1 tahun (belum termasuk kerudung siswi).</li><li>Biaya khusus pesantren dibayar 1 kali dalam 3 tahun.</li></ul>",
                             "text_color": "#364B4D",
                             "typography_typography": "custom",
                             "typography_font_family": "Plus Jakarta Sans",
@@ -2698,7 +2939,7 @@
       ]
     },
     {
-      "id": "39dd051",
+      "id": "e376d87",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -2726,7 +2967,7 @@
       },
       "elements": [
         {
-          "id": "7c69bf1",
+          "id": "f119a44",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -2754,7 +2995,7 @@
           },
           "elements": [
             {
-              "id": "bfefa43",
+              "id": "8a89479",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -2787,7 +3028,7 @@
               },
               "elements": [
                 {
-                  "id": "6b84056",
+                  "id": "af65dff",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -2810,7 +3051,7 @@
                   "elements": []
                 },
                 {
-                  "id": "2c3b9f7",
+                  "id": "ad826ec",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -2844,11 +3085,11 @@
                   "elements": []
                 },
                 {
-                  "id": "ee247ab",
+                  "id": "16b5447",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Tersedia pilihan Pondok Pesantren (mukim) dan Reguler (non-mukim) dengan potongan hingga Rp500.000 pada Gelombang I.</p>",
+                    "editor": "<p>Pilih Program Pondok Pesantren (mukim) atau Reguler (non-mukim). Daftar ulang mencakup seragam, kaos olahraga, atribut, dan buku LKS selama 1 tahun.</p>",
                     "text_color": "#4A6062",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
@@ -2867,7 +3108,7 @@
               ]
             },
             {
-              "id": "c800c7a",
+              "id": "f5b663e",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -2894,7 +3135,7 @@
               },
               "elements": [
                 {
-                  "id": "fd5b72b",
+                  "id": "440c2f4",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -2941,7 +3182,7 @@
                   },
                   "elements": [
                     {
-                      "id": "94e35dd",
+                      "id": "9e0afdf",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -2976,7 +3217,7 @@
                       },
                       "elements": [
                         {
-                          "id": "755a882",
+                          "id": "e2779c4",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -2999,7 +3240,7 @@
                           "elements": []
                         },
                         {
-                          "id": "fa1a31c",
+                          "id": "e4790c1",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -3021,7 +3262,7 @@
                           "elements": []
                         },
                         {
-                          "id": "9f256e7",
+                          "id": "e24a3c6",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -3044,7 +3285,7 @@
                       ]
                     },
                     {
-                      "id": "e4790c1",
+                      "id": "ba71b0c",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3083,7 +3324,7 @@
                       },
                       "elements": [
                         {
-                          "id": "ad826ec",
+                          "id": "0b85d73",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3115,7 +3356,7 @@
                           },
                           "elements": [
                             {
-                              "id": "32813ce",
+                              "id": "ee664ab",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3137,11 +3378,11 @@
                               "elements": []
                             },
                             {
-                              "id": "af65dff",
+                              "id": "7bbab65",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
-                                "editor": "<p>Kain seragam 4 stell (Rp880rb), kaos olahraga (Rp150rb), atribut* (Rp50rb), LKS 1 thn (Rp500rb), kitab pesantren (Rp200rb)</p>",
+                                "editor": "<p>Seragam, kaos olahraga, atribut*, buku LKS, dan kitab pesantren</p>",
                                 "text_color": "#4A6062",
                                 "typography_typography": "custom",
                                 "typography_font_family": "Plus Jakarta Sans",
@@ -3160,7 +3401,7 @@
                           ]
                         },
                         {
-                          "id": "e2779c4",
+                          "id": "7ee467b",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3194,7 +3435,7 @@
                           },
                           "elements": [
                             {
-                              "id": "16b5447",
+                              "id": "290fd50",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3217,7 +3458,7 @@
                               "elements": []
                             },
                             {
-                              "id": "8a89479",
+                              "id": "d8282c0",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3244,7 +3485,7 @@
                       ]
                     },
                     {
-                      "id": "d8282c0",
+                      "id": "077d79f",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3283,7 +3524,7 @@
                       },
                       "elements": [
                         {
-                          "id": "ee664ab",
+                          "id": "fdb9f27",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3315,7 +3556,7 @@
                           },
                           "elements": [
                             {
-                              "id": "e24a3c6",
+                              "id": "7ec771a",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3337,11 +3578,11 @@
                               "elements": []
                             },
                             {
-                              "id": "9e0afdf",
+                              "id": "f2c21d9",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
-                                "editor": "<p>Baju + almamater (Rp500rb), sewa dipan/kasur/lemari (Rp1,4jt), pengembangan (Rp1jt), pengembangan digital (Rp500rb), kartu pondok (Rp50rb)</p>",
+                                "editor": "<p>Baju & almamater, fasilitas asrama, pengembangan, dan kartu pondok</p>",
                                 "text_color": "#4A6062",
                                 "typography_typography": "custom",
                                 "typography_font_family": "Plus Jakarta Sans",
@@ -3360,7 +3601,7 @@
                           ]
                         },
                         {
-                          "id": "290fd50",
+                          "id": "7b8ff9b",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3394,7 +3635,7 @@
                           },
                           "elements": [
                             {
-                              "id": "7bbab65",
+                              "id": "9791fc4",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3417,7 +3658,7 @@
                               "elements": []
                             },
                             {
-                              "id": "0b85d73",
+                              "id": "3e0cbb5",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3444,7 +3685,7 @@
                       ]
                     },
                     {
-                      "id": "3e0cbb5",
+                      "id": "712b777",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3483,7 +3724,7 @@
                       },
                       "elements": [
                         {
-                          "id": "7ec771a",
+                          "id": "3d4a4c8",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3515,7 +3756,7 @@
                           },
                           "elements": [
                             {
-                              "id": "7ee467b",
+                              "id": "07db611",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3537,11 +3778,11 @@
                               "elements": []
                             },
                             {
-                              "id": "ba71b0c",
+                              "id": "8ea1aeb",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
-                                "editor": "<p>Rp150.000 × 12 bulan</p>",
+                                "editor": "<p>Dibayarkan per bulan (Rp150.000/bulan)</p>",
                                 "text_color": "#4A6062",
                                 "typography_typography": "custom",
                                 "typography_font_family": "Plus Jakarta Sans",
@@ -3560,7 +3801,7 @@
                           ]
                         },
                         {
-                          "id": "9791fc4",
+                          "id": "f5eb7f6",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3594,7 +3835,7 @@
                           },
                           "elements": [
                             {
-                              "id": "f2c21d9",
+                              "id": "d7e1e4f",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3617,7 +3858,7 @@
                               "elements": []
                             },
                             {
-                              "id": "fdb9f27",
+                              "id": "9a32c23",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3644,7 +3885,7 @@
                       ]
                     },
                     {
-                      "id": "9a32c23",
+                      "id": "e5f4650",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3683,7 +3924,7 @@
                       },
                       "elements": [
                         {
-                          "id": "07db611",
+                          "id": "a8ced53",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3715,7 +3956,7 @@
                           },
                           "elements": [
                             {
-                              "id": "7b8ff9b",
+                              "id": "7d87a10",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3737,11 +3978,11 @@
                               "elements": []
                             },
                             {
-                              "id": "077d79f",
+                              "id": "2152c14",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
-                                "editor": "<p>Makan Rp450rb, listrik Rp100rb, laundry Rp100rb (di luar total tahunan)</p>",
+                                "editor": "<p>Makan, listrik, dan laundry (di luar total tahunan)</p>",
                                 "text_color": "#4A6062",
                                 "typography_typography": "custom",
                                 "typography_font_family": "Plus Jakarta Sans",
@@ -3760,7 +4001,7 @@
                           ]
                         },
                         {
-                          "id": "d7e1e4f",
+                          "id": "e9965e2",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -3794,7 +4035,7 @@
                           },
                           "elements": [
                             {
-                              "id": "8ea1aeb",
+                              "id": "5395c54",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3817,7 +4058,7 @@
                               "elements": []
                             },
                             {
-                              "id": "3d4a4c8",
+                              "id": "49755bc",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -3844,7 +4085,7 @@
                       ]
                     },
                     {
-                      "id": "c108539",
+                      "id": "866f2c9",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -3879,18 +4120,19 @@
                       },
                       "elements": [
                         {
-                          "id": "6555b51",
+                          "id": "c108539",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
                             "content_width": "full",
                             "flex_direction": "row",
-                            "flex_direction_mobile": "column",
+                            "flex_justify_content": "space-between",
+                            "flex_align_items": "center",
                             "flex_gap": {
                               "unit": "px",
-                              "size": 14,
-                              "column": "14",
-                              "row": "14",
+                              "size": 16,
+                              "column": "16",
+                              "row": "16",
                               "isLinked": true
                             },
                             "padding": {
@@ -3904,243 +4146,54 @@
                           },
                           "elements": [
                             {
-                              "id": "7d87a10",
-                              "elType": "container",
-                              "isInner": true,
+                              "id": "6555b51",
+                              "elType": "widget",
+                              "widgetType": "heading",
                               "settings": {
-                                "content_width": "full",
-                                "width": {
-                                  "unit": "%",
-                                  "size": 33.33
-                                },
-                                "width_mobile": {
-                                  "unit": "%",
-                                  "size": 100
-                                },
-                                "flex_direction": "column",
-                                "flex_gap": {
+                                "title": "TOTAL BIAYA TAHUNAN",
+                                "header_size": "p",
+                                "title_color": "rgba(255,255,255,0.78)",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Montserrat",
+                                "typography_font_size": {
                                   "unit": "px",
-                                  "size": 2,
-                                  "column": "2",
-                                  "row": "2",
-                                  "isLinked": true
+                                  "size": 11
                                 },
-                                "padding": {
-                                  "unit": "px",
-                                  "top": "0",
-                                  "right": "0",
-                                  "bottom": "0",
-                                  "left": "0",
-                                  "isLinked": true
+                                "typography_font_weight": "700",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.3
                                 }
                               },
-                              "elements": [
-                                {
-                                  "id": "f5eb7f6",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "GELOMBANG I",
-                                    "header_size": "p",
-                                    "title_color": "#F5C43D",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Montserrat",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 11
-                                    },
-                                    "typography_font_weight": "700",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.3
-                                    }
-                                  },
-                                  "elements": []
-                                },
-                                {
-                                  "id": "712b777",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "Rp6.480.000",
-                                    "header_size": "p",
-                                    "title_color": "#F5C43D",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Plus Jakarta Sans",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 17
-                                    },
-                                    "typography_font_weight": "800",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.25
-                                    }
-                                  },
-                                  "elements": []
-                                }
-                              ]
+                              "elements": []
                             },
                             {
-                              "id": "5395c54",
-                              "elType": "container",
-                              "isInner": true,
+                              "id": "fbd5a30",
+                              "elType": "widget",
+                              "widgetType": "heading",
                               "settings": {
-                                "content_width": "full",
-                                "width": {
-                                  "unit": "%",
-                                  "size": 33.33
-                                },
-                                "width_mobile": {
-                                  "unit": "%",
-                                  "size": 100
-                                },
-                                "flex_direction": "column",
-                                "flex_gap": {
+                                "title": "Rp6.980.000",
+                                "header_size": "p",
+                                "title_color": "#F5C43D",
+                                "typography_typography": "custom",
+                                "typography_font_family": "Plus Jakarta Sans",
+                                "typography_font_size": {
                                   "unit": "px",
-                                  "size": 2,
-                                  "column": "2",
-                                  "row": "2",
-                                  "isLinked": true
+                                  "size": 20
                                 },
-                                "padding": {
-                                  "unit": "px",
-                                  "top": "0",
-                                  "right": "0",
-                                  "bottom": "0",
-                                  "left": "0",
-                                  "isLinked": true
-                                }
+                                "typography_font_weight": "800",
+                                "typography_line_height": {
+                                  "unit": "em",
+                                  "size": 1.25
+                                },
+                                "align": "right"
                               },
-                              "elements": [
-                                {
-                                  "id": "2152c14",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "GELOMBANG II",
-                                    "header_size": "p",
-                                    "title_color": "rgba(255,255,255,0.72)",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Montserrat",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 11
-                                    },
-                                    "typography_font_weight": "700",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.3
-                                    }
-                                  },
-                                  "elements": []
-                                },
-                                {
-                                  "id": "a8ced53",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "Rp6.730.000",
-                                    "header_size": "p",
-                                    "title_color": "#FFFFFF",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Plus Jakarta Sans",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 17
-                                    },
-                                    "typography_font_weight": "800",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.25
-                                    }
-                                  },
-                                  "elements": []
-                                }
-                              ]
-                            },
-                            {
-                              "id": "e5f4650",
-                              "elType": "container",
-                              "isInner": true,
-                              "settings": {
-                                "content_width": "full",
-                                "width": {
-                                  "unit": "%",
-                                  "size": 33.33
-                                },
-                                "width_mobile": {
-                                  "unit": "%",
-                                  "size": 100
-                                },
-                                "flex_direction": "column",
-                                "flex_gap": {
-                                  "unit": "px",
-                                  "size": 2,
-                                  "column": "2",
-                                  "row": "2",
-                                  "isLinked": true
-                                },
-                                "padding": {
-                                  "unit": "px",
-                                  "top": "0",
-                                  "right": "0",
-                                  "bottom": "0",
-                                  "left": "0",
-                                  "isLinked": true
-                                }
-                              },
-                              "elements": [
-                                {
-                                  "id": "49755bc",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "TOTAL NORMAL",
-                                    "header_size": "p",
-                                    "title_color": "rgba(255,255,255,0.72)",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Montserrat",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 11
-                                    },
-                                    "typography_font_weight": "700",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.3
-                                    }
-                                  },
-                                  "elements": []
-                                },
-                                {
-                                  "id": "e9965e2",
-                                  "elType": "widget",
-                                  "widgetType": "heading",
-                                  "settings": {
-                                    "title": "Rp6.980.000",
-                                    "header_size": "p",
-                                    "title_color": "#FFFFFF",
-                                    "typography_typography": "custom",
-                                    "typography_font_family": "Plus Jakarta Sans",
-                                    "typography_font_size": {
-                                      "unit": "px",
-                                      "size": 17
-                                    },
-                                    "typography_font_weight": "800",
-                                    "typography_line_height": {
-                                      "unit": "em",
-                                      "size": 1.25
-                                    }
-                                  },
-                                  "elements": []
-                                }
-                              ]
+                              "elements": []
                             }
                           ]
                         },
                         {
-                          "id": "fbd5a30",
+                          "id": "fd5b72b",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
@@ -4165,7 +4218,7 @@
                   ]
                 },
                 {
-                  "id": "37ad874",
+                  "id": "e271016",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -4201,7 +4254,7 @@
                   },
                   "elements": [
                     {
-                      "id": "f5b663e",
+                      "id": "ff14127",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -4236,7 +4289,7 @@
                       },
                       "elements": [
                         {
-                          "id": "b9052f1",
+                          "id": "416569f",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -4271,7 +4324,7 @@
                           },
                           "elements": [
                             {
-                              "id": "866f2c9",
+                              "id": "387b40a",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -4294,7 +4347,7 @@
                               "elements": []
                             },
                             {
-                              "id": "440c2f4",
+                              "id": "b9052f1",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -4316,7 +4369,7 @@
                               "elements": []
                             },
                             {
-                              "id": "387b40a",
+                              "id": "2359179",
                               "elType": "widget",
                               "widgetType": "text-editor",
                               "settings": {
@@ -4339,7 +4392,7 @@
                           ]
                         },
                         {
-                          "id": "40954ed",
+                          "id": "8bb60c3",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -4378,7 +4431,7 @@
                           },
                           "elements": [
                             {
-                              "id": "d10e71a",
+                              "id": "eaa7eb5",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -4410,7 +4463,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "2359179",
+                                  "id": "d10e71a",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4432,11 +4485,11 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "416569f",
+                                  "id": "5d1573a",
                                   "elType": "widget",
                                   "widgetType": "text-editor",
                                   "settings": {
-                                    "editor": "<p>Kain seragam 4 stell (Rp880rb), kaos olahraga (Rp150rb), atribut* (Rp50rb), buku LKS 1 thn (Rp500rb)</p>",
+                                    "editor": "<p>Seragam, kaos olahraga, atribut*, dan buku LKS 1 tahun</p>",
                                     "text_color": "#4A6062",
                                     "typography_typography": "custom",
                                     "typography_font_family": "Plus Jakarta Sans",
@@ -4455,7 +4508,7 @@
                               ]
                             },
                             {
-                              "id": "1549f81",
+                              "id": "a9327fc",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -4489,7 +4542,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "5d1573a",
+                                  "id": "1549f81",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4512,7 +4565,7 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "eaa7eb5",
+                                  "id": "40954ed",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4539,7 +4592,7 @@
                           ]
                         },
                         {
-                          "id": "f69c99e",
+                          "id": "4dbbe91",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -4578,7 +4631,7 @@
                           },
                           "elements": [
                             {
-                              "id": "7fceff3",
+                              "id": "e5a3516",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -4610,7 +4663,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "a9327fc",
+                                  "id": "7fceff3",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4632,11 +4685,11 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "8bb60c3",
+                                  "id": "d492ce9",
                                   "elType": "widget",
                                   "widgetType": "text-editor",
                                   "settings": {
-                                    "editor": "<p>Rp150.000 × 12 bulan</p>",
+                                    "editor": "<p>Dibayarkan per bulan (Rp150.000/bulan)</p>",
                                     "text_color": "#4A6062",
                                     "typography_typography": "custom",
                                     "typography_font_family": "Plus Jakarta Sans",
@@ -4655,7 +4708,7 @@
                               ]
                             },
                             {
-                              "id": "9e6cc4a",
+                              "id": "a167ec4",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
@@ -4689,7 +4742,7 @@
                               },
                               "elements": [
                                 {
-                                  "id": "d492ce9",
+                                  "id": "9e6cc4a",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4712,7 +4765,7 @@
                                   "elements": []
                                 },
                                 {
-                                  "id": "e5a3516",
+                                  "id": "f69c99e",
                                   "elType": "widget",
                                   "widgetType": "heading",
                                   "settings": {
@@ -4739,7 +4792,7 @@
                           ]
                         },
                         {
-                          "id": "e271016",
+                          "id": "dd55093",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -4774,18 +4827,19 @@
                           },
                           "elements": [
                             {
-                              "id": "b246d20",
+                              "id": "5efceba",
                               "elType": "container",
                               "isInner": true,
                               "settings": {
                                 "content_width": "full",
                                 "flex_direction": "row",
-                                "flex_direction_mobile": "column",
+                                "flex_justify_content": "space-between",
+                                "flex_align_items": "center",
                                 "flex_gap": {
                                   "unit": "px",
-                                  "size": 14,
-                                  "column": "14",
-                                  "row": "14",
+                                  "size": 16,
+                                  "column": "16",
+                                  "row": "16",
                                   "isLinked": true
                                 },
                                 "padding": {
@@ -4800,237 +4854,48 @@
                               "elements": [
                                 {
                                   "id": "77bb46a",
-                                  "elType": "container",
-                                  "isInner": true,
+                                  "elType": "widget",
+                                  "widgetType": "heading",
                                   "settings": {
-                                    "content_width": "full",
-                                    "width": {
-                                      "unit": "%",
-                                      "size": 33.33
-                                    },
-                                    "width_mobile": {
-                                      "unit": "%",
-                                      "size": 100
-                                    },
-                                    "flex_direction": "column",
-                                    "flex_gap": {
+                                    "title": "TOTAL BIAYA TAHUNAN",
+                                    "header_size": "p",
+                                    "title_color": "rgba(255,255,255,0.78)",
+                                    "typography_typography": "custom",
+                                    "typography_font_family": "Montserrat",
+                                    "typography_font_size": {
                                       "unit": "px",
-                                      "size": 2,
-                                      "column": "2",
-                                      "row": "2",
-                                      "isLinked": true
+                                      "size": 11
                                     },
-                                    "padding": {
-                                      "unit": "px",
-                                      "top": "0",
-                                      "right": "0",
-                                      "bottom": "0",
-                                      "left": "0",
-                                      "isLinked": true
+                                    "typography_font_weight": "700",
+                                    "typography_line_height": {
+                                      "unit": "em",
+                                      "size": 1.3
                                     }
                                   },
-                                  "elements": [
-                                    {
-                                      "id": "a167ec4",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "GELOMBANG I",
-                                        "header_size": "p",
-                                        "title_color": "#F5C43D",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Montserrat",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 11
-                                        },
-                                        "typography_font_weight": "700",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.3
-                                        }
-                                      },
-                                      "elements": []
-                                    },
-                                    {
-                                      "id": "4dbbe91",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "Rp2.880.000",
-                                        "header_size": "p",
-                                        "title_color": "#F5C43D",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Plus Jakarta Sans",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 17
-                                        },
-                                        "typography_font_weight": "800",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.25
-                                        }
-                                      },
-                                      "elements": []
-                                    }
-                                  ]
+                                  "elements": []
                                 },
                                 {
-                                  "id": "dd55093",
-                                  "elType": "container",
-                                  "isInner": true,
+                                  "id": "254fb67",
+                                  "elType": "widget",
+                                  "widgetType": "heading",
                                   "settings": {
-                                    "content_width": "full",
-                                    "width": {
-                                      "unit": "%",
-                                      "size": 33.33
-                                    },
-                                    "width_mobile": {
-                                      "unit": "%",
-                                      "size": 100
-                                    },
-                                    "flex_direction": "column",
-                                    "flex_gap": {
+                                    "title": "Rp3.380.000",
+                                    "header_size": "p",
+                                    "title_color": "#F5C43D",
+                                    "typography_typography": "custom",
+                                    "typography_font_family": "Plus Jakarta Sans",
+                                    "typography_font_size": {
                                       "unit": "px",
-                                      "size": 2,
-                                      "column": "2",
-                                      "row": "2",
-                                      "isLinked": true
+                                      "size": 20
                                     },
-                                    "padding": {
-                                      "unit": "px",
-                                      "top": "0",
-                                      "right": "0",
-                                      "bottom": "0",
-                                      "left": "0",
-                                      "isLinked": true
-                                    }
+                                    "typography_font_weight": "800",
+                                    "typography_line_height": {
+                                      "unit": "em",
+                                      "size": 1.25
+                                    },
+                                    "align": "right"
                                   },
-                                  "elements": [
-                                    {
-                                      "id": "254fb67",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "GELOMBANG II",
-                                        "header_size": "p",
-                                        "title_color": "rgba(255,255,255,0.72)",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Montserrat",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 11
-                                        },
-                                        "typography_font_weight": "700",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.3
-                                        }
-                                      },
-                                      "elements": []
-                                    },
-                                    {
-                                      "id": "5efceba",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "Rp3.130.000",
-                                        "header_size": "p",
-                                        "title_color": "#FFFFFF",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Plus Jakarta Sans",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 17
-                                        },
-                                        "typography_font_weight": "800",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.25
-                                        }
-                                      },
-                                      "elements": []
-                                    }
-                                  ]
-                                },
-                                {
-                                  "id": "e9cc109",
-                                  "elType": "container",
-                                  "isInner": true,
-                                  "settings": {
-                                    "content_width": "full",
-                                    "width": {
-                                      "unit": "%",
-                                      "size": 33.33
-                                    },
-                                    "width_mobile": {
-                                      "unit": "%",
-                                      "size": 100
-                                    },
-                                    "flex_direction": "column",
-                                    "flex_gap": {
-                                      "unit": "px",
-                                      "size": 2,
-                                      "column": "2",
-                                      "row": "2",
-                                      "isLinked": true
-                                    },
-                                    "padding": {
-                                      "unit": "px",
-                                      "top": "0",
-                                      "right": "0",
-                                      "bottom": "0",
-                                      "left": "0",
-                                      "isLinked": true
-                                    }
-                                  },
-                                  "elements": [
-                                    {
-                                      "id": "ff14127",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "TOTAL NORMAL",
-                                        "header_size": "p",
-                                        "title_color": "rgba(255,255,255,0.72)",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Montserrat",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 11
-                                        },
-                                        "typography_font_weight": "700",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.3
-                                        }
-                                      },
-                                      "elements": []
-                                    },
-                                    {
-                                      "id": "b729446",
-                                      "elType": "widget",
-                                      "widgetType": "heading",
-                                      "settings": {
-                                        "title": "Rp3.380.000",
-                                        "header_size": "p",
-                                        "title_color": "#FFFFFF",
-                                        "typography_typography": "custom",
-                                        "typography_font_family": "Plus Jakarta Sans",
-                                        "typography_font_size": {
-                                          "unit": "px",
-                                          "size": 17
-                                        },
-                                        "typography_font_weight": "800",
-                                        "typography_line_height": {
-                                          "unit": "em",
-                                          "size": 1.25
-                                        }
-                                      },
-                                      "elements": []
-                                    }
-                                  ]
+                                  "elements": []
                                 }
                               ]
                             }
@@ -5039,7 +4904,7 @@
                       ]
                     },
                     {
-                      "id": "8baee0e",
+                      "id": "b246d20",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -5074,7 +4939,7 @@
                       },
                       "elements": [
                         {
-                          "id": "f119a44",
+                          "id": "b729446",
                           "elType": "widget",
                           "widgetType": "heading",
                           "settings": {
@@ -5096,11 +4961,11 @@
                           "elements": []
                         },
                         {
-                          "id": "e376d87",
+                          "id": "e9cc109",
                           "elType": "widget",
                           "widgetType": "text-editor",
                           "settings": {
-                            "editor": "<ul><li>*Atribut sekolah belum termasuk kerudung bagi santri/siswa putri.</li><li>Santri pondok wajib melunasi Biaya Daftar Ulang + Biaya Hidup Bulanan.</li><li>Mendaftar di Gelombang I hemat Rp500.000; Gelombang II hemat Rp250.000.</li></ul>",
+                            "editor": "<ul><li>*Atribut sekolah belum termasuk kerudung bagi santri/siswa putri.</li><li>Santri pondok wajib melunasi Biaya Daftar Ulang + Biaya Hidup Bulanan.</li></ul>",
                             "text_color": "#364B4D",
                             "typography_typography": "custom",
                             "typography_font_family": "Plus Jakarta Sans",
@@ -5128,7 +4993,7 @@
       ]
     },
     {
-      "id": "b98a2b9",
+      "id": "1ee414c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -5161,7 +5026,7 @@
       },
       "elements": [
         {
-          "id": "c905b32",
+          "id": "c8c34fd",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -5189,7 +5054,7 @@
           },
           "elements": [
             {
-              "id": "df374b2",
+              "id": "ac857e5",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -5222,7 +5087,7 @@
               },
               "elements": [
                 {
-                  "id": "c8c34fd",
+                  "id": "3594b8b",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -5245,7 +5110,7 @@
                   "elements": []
                 },
                 {
-                  "id": "1ee414c",
+                  "id": "985bf52",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -5279,11 +5144,11 @@
                   "elements": []
                 },
                 {
-                  "id": "7522193",
+                  "id": "53b763d",
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p>Berlaku untuk seluruh jenjang (MTs, SMP, dan MA). Daftar lebih awal untuk potongan biaya terbaik.</p>",
+                    "editor": "<p>Berlaku untuk seluruh jenjang (MTs, SMP, dan MA). Pilih jadwal seleksi sesuai kesiapan keluarga.</p>",
                     "text_color": "rgba(255,255,255,0.84)",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
@@ -5302,7 +5167,7 @@
               ]
             },
             {
-              "id": "93dd658",
+              "id": "0ac227f",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -5329,7 +5194,7 @@
               },
               "elements": [
                 {
-                  "id": "105ffbc",
+                  "id": "39dd051",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -5376,11 +5241,11 @@
                   },
                   "elements": [
                     {
-                      "id": "c4b6ac2",
+                      "id": "8baee0e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "GELOMBANG AWAL · POTONGAN TERBESAR",
+                        "title": "GELOMBANG 01",
                         "header_size": "p",
                         "title_color": "#102A2C",
                         "typography_typography": "custom",
@@ -5399,7 +5264,7 @@
                       "elements": []
                     },
                     {
-                      "id": "aa0b89c",
+                      "id": "37ad874",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -5421,7 +5286,7 @@
                       "elements": []
                     },
                     {
-                      "id": "e5fcc64",
+                      "id": "c800c7a",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -5443,11 +5308,148 @@
                       "elements": []
                     },
                     {
+                      "id": "7c69bf1",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<p>Periode seleksi pertama dan prioritas penempatan kuota asrama.</p>",
+                        "text_color": "rgba(255,255,255,0.82)",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 14
+                        },
+                        "typography_font_weight": "400",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.55
+                        }
+                      },
+                      "elements": []
+                    }
+                  ]
+                },
+                {
+                  "id": "105ffbc",
+                  "elType": "container",
+                  "isInner": true,
+                  "settings": {
+                    "content_width": "full",
+                    "width": {
+                      "unit": "%",
+                      "size": 33.33
+                    },
+                    "width_tablet": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "width_mobile": {
+                      "unit": "%",
+                      "size": 100
+                    },
+                    "flex_direction": "column",
+                    "flex_gap": {
+                      "unit": "px",
+                      "size": 8,
+                      "column": "8",
+                      "row": "8",
+                      "isLinked": true
+                    },
+                    "padding": {
+                      "unit": "px",
+                      "top": "28",
+                      "right": "26",
+                      "bottom": "28",
+                      "left": "26",
+                      "isLinked": false
+                    },
+                    "padding_mobile": {
+                      "unit": "px",
+                      "top": "22",
+                      "right": "20",
+                      "bottom": "22",
+                      "left": "20",
+                      "isLinked": false
+                    },
+                    "background_background": "classic",
+                    "background_color": "rgba(255, 255, 255, 0.04)",
+                    "css_classes": "ah-bp-wave-card"
+                  },
+                  "elements": [
+                    {
+                      "id": "c4b6ac2",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "GELOMBANG 02",
+                        "header_size": "p",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Montserrat",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 11
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        },
+                        "_css_classes": "ah-bp-wave-badge"
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "aa0b89c",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Tes Gelombang 2",
+                        "header_size": "h3",
+                        "title_color": "#FFFFFF",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 19
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.3
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
+                      "id": "e5fcc64",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "01 Jan 2027 - 31 Mar 2027",
+                        "header_size": "p",
+                        "title_color": "#F5C43D",
+                        "typography_typography": "custom",
+                        "typography_font_family": "Plus Jakarta Sans",
+                        "typography_font_size": {
+                          "unit": "px",
+                          "size": 16
+                        },
+                        "typography_font_weight": "700",
+                        "typography_line_height": {
+                          "unit": "em",
+                          "size": 1.35
+                        }
+                      },
+                      "elements": []
+                    },
+                    {
                       "id": "8e92b1d",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
-                        "editor": "<p>Potongan biaya spesial dan prioritas kuota asrama.</p>",
+                        "editor": "<p>Periode seleksi tahap kedua sesuai ketersediaan kuota.</p>",
                         "text_color": "rgba(255,255,255,0.82)",
                         "typography_typography": "custom",
                         "typography_font_family": "Plus Jakarta Sans",
@@ -5517,7 +5519,7 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "GELOMBANG 02",
+                        "title": "GELOMBANG 03",
                         "header_size": "p",
                         "title_color": "#FFFFFF",
                         "typography_typography": "custom",
@@ -5540,7 +5542,7 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "Tes Gelombang 2",
+                        "title": "Tes Gelombang 3",
                         "header_size": "h3",
                         "title_color": "#FFFFFF",
                         "typography_typography": "custom",
@@ -5562,143 +5564,6 @@
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
-                        "title": "01 Jan 2027 - 31 Mar 2027",
-                        "header_size": "p",
-                        "title_color": "#F5C43D",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Plus Jakarta Sans",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 16
-                        },
-                        "typography_font_weight": "700",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.35
-                        }
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "0b1993b",
-                      "elType": "widget",
-                      "widgetType": "text-editor",
-                      "settings": {
-                        "editor": "<p>Seleksi tahap kedua dengan potongan biaya gelombang 2.</p>",
-                        "text_color": "rgba(255,255,255,0.82)",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Plus Jakarta Sans",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 14
-                        },
-                        "typography_font_weight": "400",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.55
-                        }
-                      },
-                      "elements": []
-                    }
-                  ]
-                },
-                {
-                  "id": "0ac227f",
-                  "elType": "container",
-                  "isInner": true,
-                  "settings": {
-                    "content_width": "full",
-                    "width": {
-                      "unit": "%",
-                      "size": 33.33
-                    },
-                    "width_tablet": {
-                      "unit": "%",
-                      "size": 100
-                    },
-                    "width_mobile": {
-                      "unit": "%",
-                      "size": 100
-                    },
-                    "flex_direction": "column",
-                    "flex_gap": {
-                      "unit": "px",
-                      "size": 8,
-                      "column": "8",
-                      "row": "8",
-                      "isLinked": true
-                    },
-                    "padding": {
-                      "unit": "px",
-                      "top": "28",
-                      "right": "26",
-                      "bottom": "28",
-                      "left": "26",
-                      "isLinked": false
-                    },
-                    "padding_mobile": {
-                      "unit": "px",
-                      "top": "22",
-                      "right": "20",
-                      "bottom": "22",
-                      "left": "20",
-                      "isLinked": false
-                    },
-                    "background_background": "classic",
-                    "background_color": "rgba(255, 255, 255, 0.04)",
-                    "css_classes": "ah-bp-wave-card"
-                  },
-                  "elements": [
-                    {
-                      "id": "3594b8b",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "settings": {
-                        "title": "GELOMBANG 03",
-                        "header_size": "p",
-                        "title_color": "#FFFFFF",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Montserrat",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 11
-                        },
-                        "typography_font_weight": "700",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.3
-                        },
-                        "_css_classes": "ah-bp-wave-badge"
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "985bf52",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "settings": {
-                        "title": "Tes Gelombang 3",
-                        "header_size": "h3",
-                        "title_color": "#FFFFFF",
-                        "typography_typography": "custom",
-                        "typography_font_family": "Plus Jakarta Sans",
-                        "typography_font_size": {
-                          "unit": "px",
-                          "size": 19
-                        },
-                        "typography_font_weight": "700",
-                        "typography_line_height": {
-                          "unit": "em",
-                          "size": 1.3
-                        }
-                      },
-                      "elements": []
-                    },
-                    {
-                      "id": "53b763d",
-                      "elType": "widget",
-                      "widgetType": "heading",
-                      "settings": {
                         "title": "01 April 2027 - 30 Juni 2027",
                         "header_size": "p",
                         "title_color": "#F5C43D",
@@ -5717,7 +5582,7 @@
                       "elements": []
                     },
                     {
-                      "id": "ac857e5",
+                      "id": "0b1993b",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -5746,7 +5611,7 @@
       ]
     },
     {
-      "id": "6a67db6",
+      "id": "6b26d8c",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -5774,7 +5639,7 @@
       },
       "elements": [
         {
-          "id": "b7787c4",
+          "id": "de26d13",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -5802,7 +5667,7 @@
           },
           "elements": [
             {
-              "id": "2f864dd",
+              "id": "389ed41",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -5835,7 +5700,7 @@
               },
               "elements": [
                 {
-                  "id": "cb4de4f",
+                  "id": "f161127",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -5858,7 +5723,7 @@
                   "elements": []
                 },
                 {
-                  "id": "98c1b3e",
+                  "id": "9619424",
                   "elType": "widget",
                   "widgetType": "heading",
                   "settings": {
@@ -5894,7 +5759,7 @@
               ]
             },
             {
-              "id": "881dd6e",
+              "id": "0f8555b",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -5920,7 +5785,7 @@
               },
               "elements": [
                 {
-                  "id": "0701886",
+                  "id": "c905b32",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -5959,7 +5824,7 @@
                   },
                   "elements": [
                     {
-                      "id": "628885b",
+                      "id": "7522193",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -5981,7 +5846,7 @@
                       "elements": []
                     },
                     {
-                      "id": "daca11e",
+                      "id": "df374b2",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6003,7 +5868,7 @@
                       "elements": []
                     },
                     {
-                      "id": "e1e8118",
+                      "id": "93dd658",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -6026,7 +5891,7 @@
                   ]
                 },
                 {
-                  "id": "6d34713",
+                  "id": "e1e8118",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -6065,7 +5930,7 @@
                   },
                   "elements": [
                     {
-                      "id": "2b619f8",
+                      "id": "b98a2b9",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6087,7 +5952,7 @@
                       "elements": []
                     },
                     {
-                      "id": "61ee222",
+                      "id": "628885b",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6109,7 +5974,7 @@
                       "elements": []
                     },
                     {
-                      "id": "8895653",
+                      "id": "daca11e",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -6132,7 +5997,7 @@
                   ]
                 },
                 {
-                  "id": "71be97e",
+                  "id": "8895653",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -6171,7 +6036,7 @@
                   },
                   "elements": [
                     {
-                      "id": "f9f1da0",
+                      "id": "0701886",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6193,7 +6058,7 @@
                       "elements": []
                     },
                     {
-                      "id": "7ea5879",
+                      "id": "2b619f8",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6215,7 +6080,7 @@
                       "elements": []
                     },
                     {
-                      "id": "d77e94b",
+                      "id": "61ee222",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -6238,7 +6103,7 @@
                   ]
                 },
                 {
-                  "id": "4e99df5",
+                  "id": "d77e94b",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -6277,7 +6142,7 @@
                   },
                   "elements": [
                     {
-                      "id": "cd8472d",
+                      "id": "6d34713",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6299,7 +6164,7 @@
                       "elements": []
                     },
                     {
-                      "id": "f578007",
+                      "id": "f9f1da0",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6321,7 +6186,7 @@
                       "elements": []
                     },
                     {
-                      "id": "ee4d05b",
+                      "id": "7ea5879",
                       "elType": "widget",
                       "widgetType": "text-editor",
                       "settings": {
@@ -6346,7 +6211,7 @@
               ]
             },
             {
-              "id": "04ad063",
+              "id": "d983ab7",
               "elType": "container",
               "isInner": true,
               "settings": {
@@ -6374,7 +6239,7 @@
               },
               "elements": [
                 {
-                  "id": "d983ab7",
+                  "id": "cb4de4f",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -6421,7 +6286,7 @@
                   },
                   "elements": [
                     {
-                      "id": "97f2570",
+                      "id": "a81edb6",
                       "elType": "widget",
                       "widgetType": "image",
                       "settings": {
@@ -6441,7 +6306,7 @@
                   ]
                 },
                 {
-                  "id": "e40e8df",
+                  "id": "97f2570",
                   "elType": "container",
                   "isInner": true,
                   "settings": {
@@ -6478,7 +6343,7 @@
                   },
                   "elements": [
                     {
-                      "id": "de26d13",
+                      "id": "98c1b3e",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6501,7 +6366,7 @@
                       "elements": []
                     },
                     {
-                      "id": "6b26d8c",
+                      "id": "2f864dd",
                       "elType": "widget",
                       "widgetType": "heading",
                       "settings": {
@@ -6535,7 +6400,7 @@
                       "elements": []
                     },
                     {
-                      "id": "7391f1e",
+                      "id": "881dd6e",
                       "elType": "container",
                       "isInner": true,
                       "settings": {
@@ -6561,7 +6426,7 @@
                       },
                       "elements": [
                         {
-                          "id": "7194c67",
+                          "id": "f578007",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -6605,7 +6470,7 @@
                           },
                           "elements": [
                             {
-                              "id": "9758c8f",
+                              "id": "71be97e",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6628,7 +6493,7 @@
                               "elements": []
                             },
                             {
-                              "id": "859ee12",
+                              "id": "cd8472d",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6652,7 +6517,7 @@
                           ]
                         },
                         {
-                          "id": "adb5225",
+                          "id": "9758c8f",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -6696,7 +6561,7 @@
                           },
                           "elements": [
                             {
-                              "id": "14dc68e",
+                              "id": "ee4d05b",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6719,7 +6584,7 @@
                               "elements": []
                             },
                             {
-                              "id": "a2676cd",
+                              "id": "4e99df5",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6743,7 +6608,7 @@
                           ]
                         },
                         {
-                          "id": "3ef9931",
+                          "id": "14dc68e",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -6787,7 +6652,7 @@
                           },
                           "elements": [
                             {
-                              "id": "aafdb26",
+                              "id": "859ee12",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6810,7 +6675,7 @@
                               "elements": []
                             },
                             {
-                              "id": "f8a32ca",
+                              "id": "7194c67",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6834,7 +6699,7 @@
                           ]
                         },
                         {
-                          "id": "6ab4425",
+                          "id": "aafdb26",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -6878,7 +6743,7 @@
                           },
                           "elements": [
                             {
-                              "id": "6f436bc",
+                              "id": "a2676cd",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6901,7 +6766,7 @@
                               "elements": []
                             },
                             {
-                              "id": "3d53703",
+                              "id": "adb5225",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6925,7 +6790,7 @@
                           ]
                         },
                         {
-                          "id": "9619424",
+                          "id": "6f436bc",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -6969,7 +6834,7 @@
                           },
                           "elements": [
                             {
-                              "id": "f93f2a8",
+                              "id": "f8a32ca",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -6992,7 +6857,7 @@
                               "elements": []
                             },
                             {
-                              "id": "f161127",
+                              "id": "3ef9931",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -7016,7 +6881,7 @@
                           ]
                         },
                         {
-                          "id": "a81edb6",
+                          "id": "f93f2a8",
                           "elType": "container",
                           "isInner": true,
                           "settings": {
@@ -7060,7 +6925,7 @@
                           },
                           "elements": [
                             {
-                              "id": "389ed41",
+                              "id": "3d53703",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -7083,7 +6948,7 @@
                               "elements": []
                             },
                             {
-                              "id": "0f8555b",
+                              "id": "6ab4425",
                               "elType": "widget",
                               "widgetType": "heading",
                               "settings": {
@@ -7117,7 +6982,7 @@
       ]
     },
     {
-      "id": "77e0199",
+      "id": "f37a86b",
       "elType": "container",
       "isInner": false,
       "settings": {
@@ -7151,7 +7016,7 @@
       },
       "elements": [
         {
-          "id": "e261b51",
+          "id": "6a67db6",
           "elType": "container",
           "isInner": true,
           "settings": {
@@ -7181,7 +7046,7 @@
           },
           "elements": [
             {
-              "id": "f37a86b",
+              "id": "7391f1e",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -7205,7 +7070,7 @@
               "elements": []
             },
             {
-              "id": "37102a9",
+              "id": "e40e8df",
               "elType": "widget",
               "widgetType": "heading",
               "settings": {
@@ -7240,7 +7105,7 @@
               "elements": []
             },
             {
-              "id": "be5eb91",
+              "id": "04ad063",
               "elType": "widget",
               "widgetType": "text-editor",
               "settings": {
@@ -7262,7 +7127,7 @@
               "elements": []
             },
             {
-              "id": "fda63a4",
+              "id": "b7787c4",
               "elType": "widget",
               "widgetType": "button",
               "settings": {

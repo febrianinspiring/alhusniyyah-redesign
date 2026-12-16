@@ -51,7 +51,7 @@
             },
             "link_to": "custom",
             "link": {
-              "url": "#beranda",
+              "url": "https://alhusniyyah.ponpes.id/",
               "is_external": "",
               "nofollow": ""
             },
@@ -103,7 +103,7 @@
                   "settings": {
                     "text": "Beranda",
                     "link": {
-                      "url": "#beranda",
+                      "url": "https://alhusniyyah.ponpes.id/",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -145,7 +145,7 @@
                   "settings": {
                     "text": "Tentang Ponpes",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/tentang-ponpes-al-husniyyah/",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -176,7 +176,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -187,7 +187,7 @@
                   "settings": {
                     "text": "Program",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/program-pendidikan",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -218,7 +218,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -229,7 +229,7 @@
                   "settings": {
                     "text": "Fasilitas",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/fasilitas",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -260,7 +260,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -271,7 +271,7 @@
                   "settings": {
                     "text": "Pusat Informasi",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/pusat-informasi",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -302,7 +302,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -313,7 +313,7 @@
                   "settings": {
                     "text": "Prestasi",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/prestasi-santri",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -344,7 +344,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -355,7 +355,7 @@
                   "settings": {
                     "text": "Biaya dan Pendaftaran",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/biaya-pendaftaran",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -386,7 +386,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 },
@@ -397,7 +397,7 @@
                   "settings": {
                     "text": "Kontak",
                     "link": {
-                      "url": "#",
+                      "url": "https://alhusniyyah.ponpes.id/kontak",
                       "is_external": "",
                       "nofollow": ""
                     },
@@ -428,7 +428,7 @@
                       "left": "9",
                       "isLinked": false
                     },
-                    "_css_classes": "ah-nav-link ah-placeholder-link"
+                    "_css_classes": "ah-nav-link"
                   },
                   "elements": []
                 }

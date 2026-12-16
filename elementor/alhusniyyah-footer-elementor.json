@@ -113,7 +113,7 @@
                         },
                         "link_to": "custom",
                         "link": {
-                          "url": "#beranda",
+                          "url": "https://alhusniyyah.ponpes.id/",
                           "is_external": "",
                           "nofollow": ""
                         }
@@ -339,7 +339,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<ul><li><a href=\"#beranda\">Beranda</a></li><li><a href=\"#yayasan\">Tentang Ponpes</a></li><li><a href=\"#ekosistem\">Program Pendidikan</a></li><li><a href=\"#galeri\">Fasilitas & Galeri</a></li></ul>",
+                    "editor": "<ul><li><a href=\"https://alhusniyyah.ponpes.id/\">Beranda</a></li><li><a href=\"https://alhusniyyah.ponpes.id/tentang-ponpes-al-husniyyah/\">Tentang Ponpes</a></li><li><a href=\"https://alhusniyyah.ponpes.id/program-pendidikan\">Program Pendidikan</a></li><li><a href=\"https://alhusniyyah.ponpes.id/fasilitas\">Fasilitas & Galeri</a></li></ul>",
                     "text_color": "rgba(255,255,255,0.78)",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
@@ -418,7 +418,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<ul><li><a href=\"#yayasan\">PPM Al Husniyyah</a></li><li><a href=\"#yayasan\">MTs Al Ishlah</a></li><li><a href=\"#yayasan\">SMP Al Husniyyah</a></li><li><a href=\"#yayasan\">MA Al Husniyyah</a></li></ul>",
+                    "editor": "<ul><li><a href=\"https://alhusniyyah.ponpes.id/#yayasan\">PPM Al Husniyyah</a></li><li><a href=\"https://alhusniyyah.ponpes.id/#yayasan\">MTs Al Ishlah</a></li><li><a href=\"https://alhusniyyah.ponpes.id/#yayasan\">SMP Al Husniyyah</a></li><li><a href=\"https://alhusniyyah.ponpes.id/#yayasan\">MA Al Husniyyah</a></li></ul>",
                     "text_color": "rgba(255,255,255,0.78)",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
@@ -497,7 +497,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<ul><li><a href=\"https://alhusniyyah.ponpes.id/pusat-informasi\">Pusat Informasi</a></li><li><a href=\"https://alhusniyyah.ponpes.id/prestasi-santri\">Prestasi Santri</a></li><li><a href=\"https://alhusniyyah.ponpes.id/pendaftaran\">Biaya & Pendaftaran</a></li><li><a href=\"https://alhusniyyah.ponpes.id/kontak\">Kontak Kami</a></li></ul>",
+                    "editor": "<ul><li><a href=\"https://alhusniyyah.ponpes.id/pusat-informasi\">Pusat Informasi</a></li><li><a href=\"https://alhusniyyah.ponpes.id/prestasi-santri\">Prestasi Santri</a></li><li><a href=\"https://alhusniyyah.ponpes.id/biaya-pendaftaran\">Biaya & Pendaftaran</a></li><li><a href=\"https://alhusniyyah.ponpes.id/kontak\">Kontak Kami</a></li></ul>",
                     "text_color": "rgba(255,255,255,0.78)",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
@@ -584,7 +584,7 @@
                   "elType": "widget",
                   "widgetType": "text-editor",
                   "settings": {
-                    "editor": "<p><a href=\"#beranda\">Kembali ke atas &uarr;</a></p>",
+                    "editor": "<p><a href=\"#\">Kembali ke atas &uarr;</a></p>",
                     "text_color": "#F5C43D",
                     "typography_typography": "custom",
                     "typography_font_family": "Plus Jakarta Sans",
